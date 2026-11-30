@@ -7,48 +7,19 @@ import { EDITORIAL_TODAY } from '../../utils/priceWatch.js';
 
 // Daily rotation uses products already in the site's catalog. Before each date goes live,
 // verify the current Amazon price/discount, rating, seller, ASIN, and image.
-const dealSchedule = [
-  { date: '2026-10-13', slug: 'noco-boost-gb40' },
-  { date: '2026-10-14', slug: 'ring-battery-doorbell-2k-plus' },
-  { date: '2026-10-15', slug: 'logitech-mx-master-3s' },
-  { date: '2026-10-16', slug: 'ninja-af101' },
-  { date: '2026-10-17', slug: 'hydro-flask-32oz-wide-mouth-flex-straw' },
-  { date: '2026-10-18', slug: 'dewalt-dcd771c2-drill-driver-kit' },
-  { date: '2026-10-19', slug: 'bowflex-selecttech-552' },
-  { date: '2026-10-20', slug: 'lego-botanicals-tiny-plants' },
-  { date: '2026-10-21', slug: 'petlibro-automatic-pet-feeder' },
-  { date: '2026-10-22', slug: 'astroai-l7-inflator' },
-  { date: '2026-10-23', slug: 'instant-vortex-plus' },
-  { date: '2026-10-24', slug: 'fresh-step-clumping-cat-litter' },
-  { date: '2026-10-25', slug: 'lego-botanicals-lucky-bamboo' },
-  { date: '2026-10-26', slug: 'tp-link-ep40m' },
-  { date: '2026-10-27', slug: 'klein-tools-32500-11-in-1-screwdriver' },
-  { date: '2026-10-28', slug: 'amazon-basics-neoprene-dumbbells' },
-  { date: '2026-10-29', slug: 'veken-cat-water-fountain-95oz' },
-  { date: '2026-10-30', slug: 'etekcity-el11-luggage-scale' },
-  { date: '2026-10-31', slug: 'yes4all-cast-iron-kettlebell' },
-  { date: '2026-11-01', slug: 'solo-stove-bonfire-2' },
-  { date: '2026-11-02', slug: 'bitzee-interactive-digital-pet' },
-  { date: '2026-11-03', slug: 'fit-simplify-resistance-bands' },
-  { date: '2026-11-04', slug: 'rove-r2-4k-dual-dash-cam' },
-  { date: '2026-11-05', slug: 'crayola-light-up-tracing-pad' },
-  { date: '2026-11-06', slug: 'mqrw-push-up-board' },
-  { date: '2026-11-07', slug: 'magna-tiles-clear-32' },
-  { date: '2026-11-08', slug: 'earth-rated-unscented-waste-bags' },
-  { date: '2026-11-09', slug: 'klein-tools-ncvt1p-voltage-tester' },
-  { date: '2026-11-10', slug: 'lego-botanicals-plum-blossom' },
-  { date: '2026-11-11', slug: 'noco-boost-gb70' },
-];
-
-const scheduledEntry = dealSchedule.find((entry) => entry.date === EDITORIAL_TODAY);
-const scheduledProduct = scheduledEntry
-  ? products.find((product) => product?.slug === scheduledEntry.slug)
-  : null;
-const deals = products.filter((product) => product && product.dailyDealDate)
-  .sort((a, b) => b.dailyDealDate.localeCompare(a.dailyDealDate));
-const currentDeal = scheduledProduct
-  ? { ...scheduledProduct, dailyDealDate: scheduledEntry.date }
-  : (deals.find((product) => product.dailyDealDate === EDITORIAL_TODAY) ?? deals[0] ?? null);
+const rotationPool = products.filter((product) =>
+  product?.slug && product?.image &&
+  (product.amazonAsin || (product.amazonUrl && product.amazonUrl.includes('amazon.com/dp/'))) &&
+  !product.weeklyPick && !product.excludeFromDailyDealRotation
+);
+const currentDeal = rotationPool[0] ?? products.find((product) => product && product.dailyDealDate) ?? null;
+const dailyDealProducts = rotationPool.map((product) => ({
+  name: product.name, image: product.amazonImage || product.image,
+  imageAlt: product.imageAlt || product.name, category: product.category,
+  why: product.why, bestFor: product.bestFor, slug: product.slug,
+  score: product.score,
+  amazonUrl: product.amazonUrl || (product.amazonAsin ? amazonProductUrl(product.amazonAsin) : '')
+}));
 const recommendation = currentDeal ? getRecommendation(currentDeal) : null;
 
 // Only link to a direct Amazon product page. Never fall back to Amazon search results.
@@ -64,7 +35,31 @@ const amazonUrl = currentDeal
   title="Deal of the Day | Buy Better Finds"
   description="See today's featured Buy Better Finds deal, why we recommend it, and where to check the current price."
 >
-  <section class="section">
+  <script is:inline define:vars={{ dailyDealProducts }}>
+  (() => {
+    const today = new Intl.DateTimeFormat('en-CA', { year:'numeric', month:'2-digit', day:'2-digit', timeZone:'America/New_York' }).format(new Date());
+    if (!dailyDealProducts.length) return;
+    const [year, month, day] = today.split('-').map(Number);
+    const [anchorYear, anchorMonth, anchorDay] = '2026-10-14'.split('-').map(Number);
+    const dayNumber = Math.floor((Date.UTC(year, month - 1, day) - Date.UTC(anchorYear, anchorMonth - 1, anchorDay)) / 86400000);
+    const current = dailyDealProducts[((dayNumber % dailyDealProducts.length) + dailyDealProducts.length) % dailyDealProducts.length];
+    const apply = () => {
+      const root = document.querySelector('.deal-card'); if (!root) return;
+      const setText = (selector, value) => { const el = root.querySelector(selector); if (el && value != null) el.textContent = value; };
+      const heading = document.querySelector('h1'); if (heading) heading.textContent = current.name;
+      const img = root.querySelector('.product-image img'); if (img) { img.src = current.image; img.alt = current.imageAlt || current.name; }
+      setText('.tag', current.category); setText('.content h2', current.name);
+      const reason = root.querySelector('.content > p');
+      if (reason) reason.textContent = current.why || '';
+      const score = root.querySelector('.score strong'); if (score && current.score != null) score.textContent = current.score;
+      const links = root.querySelectorAll('.actions a');
+      if (links[0]) links[0].href = '/products/' + encodeURIComponent(current.slug) + '/';
+      if (links[1] && current.amazonUrl) links[1].href = current.amazonUrl;
+    };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', apply, { once:true }); else apply();
+  })();
+</script>
+<section class="section">
     <div class="container">
       {currentDeal ? (
         <>
