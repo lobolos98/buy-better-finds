@@ -33,16 +33,17 @@ const guides = [
 ];
 const featured = validCatalog.find((product) => product.weeklyPick) ?? validCatalog[0];
 const rotationStart = '2026-10-14';
-const rotationStartMs = Date.parse(rotationStart + 'T12:00:00Z');
-const alreadyScheduled = new Set(validCatalog.filter(p => p.dailyDealDate).map(p => p.slug));
-const rotationCandidates = validCatalog.filter(p => p.slug && p.image && (p.amazonAsin || (p.amazonUrl && p.amazonUrl.includes('/dp/'))) && !alreadyScheduled.has(p.slug) && !p.weeklyPick && !p.excludeFromDailyDealRotation);
-const rotation = rotationCandidates.slice(0, 30).map((p, i) => ({
-  ...p,
-  dailyDealDate: new Date(rotationStartMs + i * 86400000).toISOString().slice(0, 10)
+const dailyDealProducts = validCatalog.filter(p =>
+  p.slug && p.image &&
+  (p.amazonAsin || (p.amazonUrl && p.amazonUrl.includes('amazon.com/dp/'))) &&
+  !p.weeklyPick && !p.excludeFromDailyDealRotation
+);
+const deal = dailyDealProducts[0] ?? validCatalog[0];
+const dailyDealSchedule = dailyDealProducts.map((p) => ({
+  name: p.name, image: p.image, imageAlt: p.imageAlt, category: p.category,
+  why: p.why, bestFor: p.bestFor, slug: p.slug, score: p.score,
+  amazonUrl: p.amazonUrl || (p.amazonAsin ? amazonProductUrl(p.amazonAsin) : '')
 }));
-const allScheduledDeals = [...validCatalog.filter(p => p.dailyDealDate && p.dailyDealDate < rotationStart), ...rotation];
-const deal = getDealOfTheDay(allScheduledDeals) ?? validCatalog[0];
-const dailyDealSchedule = allScheduledDeals.filter((p) => p.dailyDealDate && p.image && p.slug).map((p) => ({ date: p.dailyDealDate, name: p.name, image: p.image, imageAlt: p.imageAlt, category: p.category, why: p.why, bestFor: p.bestFor, slug: p.slug, amazonUrl: p.amazonUrl || (p.amazonAsin ? amazonProductUrl(p.amazonAsin) : '') }));
 const editorChoices = ['sony-wh-1000xm5-tech','dewalt-dck240c2','garmin-forerunner-265'].map((slug) => validCatalog.find((p) => p?.slug === slug)).filter(Boolean);
 const dealAlternates = [validCatalog.find((p) => p?.slug === 'apple-airpods-4'), validCatalog.find((p) => p?.slug === 'lego-botanicals-mushrooms'), validCatalog.find((p) => p?.slug === 'disney-stitch-plush')].filter(Boolean);
 const trending = trendingProducts.slice(0, 4).map((trend) => ({ ...trend, product: validCatalog.find((p) => p?.slug === trend.slug) })).filter((item) => item.product);
@@ -266,9 +267,12 @@ const trending = trendingProducts.slice(0, 4).map((trend) => ({ ...trend, produc
   <script is:inline define:vars={{ dailyDealSchedule }}>
   (() => {
     const today = new Intl.DateTimeFormat('en-CA', { year:'numeric', month:'2-digit', day:'2-digit', timeZone:'America/New_York' }).format(new Date());
-    const deals = dailyDealSchedule.slice().sort((a,b) => a.date.localeCompare(b.date));
-    const current = deals.find(p => p.date === today) || deals.find(p => p.date > today) || deals[deals.length-1];
-    if (!current) return;
+    const deals = dailyDealSchedule;
+    if (!deals.length) return;
+    const [year, month, day] = today.split('-').map(Number);
+    const [anchorYear, anchorMonth, anchorDay] = '2026-10-14'.split('-').map(Number);
+    const dayNumber = Math.floor((Date.UTC(year, month - 1, day) - Date.UTC(anchorYear, anchorMonth - 1, anchorDay)) / 86400000);
+    const current = deals[((dayNumber % deals.length) + deals.length) % deals.length];
     const apply = () => {
       const root = document.getElementById('daily-deal');
       if (!root) return;
