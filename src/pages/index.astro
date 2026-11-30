@@ -4,7 +4,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { products as catalog } from '../data/products.js';
 import { trendingProducts, trendingUpdated } from '../data/trending.js';
 import { amazonProductUrl, amazonSearchUrl } from '../utils/amazon.js';
-import { getDealOfTheDay } from '../utils/priceWatch.js';
+import { EDITORIAL_TODAY } from '../utils/priceWatch.js';
 const validCatalog = catalog.filter((product) => product?.slug);
 const products = validCatalog.slice(0, 8);
 const exactDealAmazonUrl = 'https://www.amazon.com/dp/B0C6XJNKP8/ref=cm_sw_r_as_gl_apa_gl_i_TT11G26RB9T7ADWVK57N?linkCode=ml1&tag=buybetterfi06-20&linkId=e9bec15ede862289c17773f1aff94a3f&gaOptInStatus=true';
@@ -38,7 +38,11 @@ const dailyDealProducts = validCatalog.filter(p =>
   (p.amazonAsin || (p.amazonUrl && p.amazonUrl.includes('amazon.com/dp/'))) &&
   !p.weeklyPick && !p.excludeFromDailyDealRotation
 );
-const deal = dailyDealProducts[0] ?? validCatalog[0];
+const [editorialYear, editorialMonth, editorialDay] = EDITORIAL_TODAY.split('-').map(Number);
+const anchorDayNumber = Math.floor((Date.UTC(editorialYear, editorialMonth - 1, editorialDay) - Date.UTC(2026, 9, 14)) / 86400000);
+const deal = dailyDealProducts.length
+  ? dailyDealProducts[((anchorDayNumber % dailyDealProducts.length) + dailyDealProducts.length) % dailyDealProducts.length]
+  : validCatalog[0];
 const dailyDealSchedule = dailyDealProducts.map((p) => ({
   name: p.name, image: p.image, imageAlt: p.imageAlt, category: p.category,
   why: p.why, bestFor: p.bestFor, slug: p.slug, score: p.score,
