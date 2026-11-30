@@ -18,7 +18,7 @@ const dailyDealProducts = rotationPool.map((product) => ({
   imageAlt: product.imageAlt || product.name, category: product.category,
   why: product.why, bestFor: product.bestFor, slug: product.slug,
   score: product.score,
-  amazonUrl: product.amazonUrl || (product.amazonAsin ? amazonProductUrl(product.amazonAsin) : '')
+  amazonUrl: (product.amazonUrl && product.amazonUrl.includes('amazon.com/dp/')) ? product.amazonUrl : (product.amazonAsin ? amazonProductUrl(product.amazonAsin) : '')
 }));
 const recommendation = currentDeal ? getRecommendation(currentDeal) : null;
 
