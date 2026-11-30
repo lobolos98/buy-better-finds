@@ -12,7 +12,11 @@ const rotationPool = products.filter((product) =>
   (product.amazonAsin || (product.amazonUrl && product.amazonUrl.includes('amazon.com/dp/'))) &&
   !product.weeklyPick && !product.excludeFromDailyDealRotation
 );
-const currentDeal = rotationPool[0] ?? products.find((product) => product && product.dailyDealDate) ?? null;
+const [editorialYear, editorialMonth, editorialDay] = EDITORIAL_TODAY.split('-').map(Number);
+const anchorDayNumber = Math.floor((Date.UTC(editorialYear, editorialMonth - 1, editorialDay) - Date.UTC(2026, 9, 14)) / 86400000);
+const currentDeal = rotationPool.length
+  ? rotationPool[((anchorDayNumber % rotationPool.length) + rotationPool.length) % rotationPool.length]
+  : products.find((product) => product && product.dailyDealDate) ?? null;
 const dailyDealProducts = rotationPool.map((product) => ({
   name: product.name, image: product.amazonImage || product.image,
   imageAlt: product.imageAlt || product.name, category: product.category,
