@@ -42,7 +42,7 @@ const deal = dailyDealProducts[0] ?? validCatalog[0];
 const dailyDealSchedule = dailyDealProducts.map((p) => ({
   name: p.name, image: p.image, imageAlt: p.imageAlt, category: p.category,
   why: p.why, bestFor: p.bestFor, slug: p.slug, score: p.score,
-  amazonUrl: p.amazonUrl || (p.amazonAsin ? amazonProductUrl(p.amazonAsin) : '')
+  amazonUrl: (p.amazonUrl && p.amazonUrl.includes('amazon.com/dp/')) ? p.amazonUrl : (p.amazonAsin ? amazonProductUrl(p.amazonAsin) : '')
 }));
 const editorChoices = ['sony-wh-1000xm5-tech','dewalt-dck240c2','garmin-forerunner-265'].map((slug) => validCatalog.find((p) => p?.slug === slug)).filter(Boolean);
 const dealAlternates = [validCatalog.find((p) => p?.slug === 'apple-airpods-4'), validCatalog.find((p) => p?.slug === 'lego-botanicals-mushrooms'), validCatalog.find((p) => p?.slug === 'disney-stitch-plush')].filter(Boolean);
