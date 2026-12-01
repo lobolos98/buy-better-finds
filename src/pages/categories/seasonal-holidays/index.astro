@@ -3,7 +3,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 
 const currentMonth = new Date().getMonth();
 const seasonalWindow = currentMonth >= 8 && currentMonth <= 10
-  ? { season: 'Fall', headline: 'Fall, Halloween & Christmas Shopping', intro: 'Shop the season in one place—from fall favorites and Halloween finds to Christmas gifts, festive home picks, and upcoming holiday deals.', events: ['Fall finds', 'Halloween favorites', 'Christmas gifts & decor', 'Black Friday & Cyber Monday'] }
+  ? { season: 'Fall', headline: 'Fall, Halloween & Christmas Shopping', intro: 'Shop the season in one place—from fall favorites and Halloween finds to Christmas gifts, festive home picks, and upcoming holiday deals.', events: ['Fall finds', 'Halloween favorites', 'Christmas gifts & decor', 'Seasonal shopping events'] }
   : currentMonth >= 11 || currentMonth <= 1
     ? { season: 'Winter', headline: 'Winter & Holiday Shopping', intro: 'Find timely gift ideas, winter essentials, clearance opportunities, and the next big shopping events.', events: ['Holiday gifts', 'Winter essentials', 'Last-minute gifts', 'New Year deals'] }
     : currentMonth >= 2 && currentMonth <= 4
@@ -48,7 +48,7 @@ const hubs = [
   },
   {
     title: 'Major Shopping Events',
-    text: 'Prepare for high-interest events such as Black Friday and Cyber Monday.',
+    text: 'Prepare for high-interest events such as major seasonal shopping events.',
     href: '/deals/',
     image: 'https://www.lego.com/cdn/cs/set/assets/blta1405340d716cd20/21351_Prod.png?dpr=1&fit=bounds&format=jpg&height=900&quality=80&width=900',
     alt: 'LEGO Disney Tim Burton’s The Nightmare Before Christmas'
@@ -118,7 +118,7 @@ const hubs = [
         <div><strong>Jan–Mar</strong><span>New Year • Valentine’s • Winter clearance • Spring refresh</span></div>
         <div><strong>Apr–Jun</strong><span>Easter • Mother’s Day • Father’s Day • Memorial Day • Summer</span></div>
         <div><strong>Jul–Sep</strong><span>July 4th • Summer deals • Back to school • Fall prep</span></div>
-        <div><strong>Oct–Dec</strong><span>Halloween • Holiday gifts • Black Friday • Cyber Monday • Christmas</span></div>
+        <div><strong>Oct–Dec</strong><span>Halloween • Holiday gifts • Seasonal shopping • Christmas • Christmas</span></div>
       </div>
     </div>
   </section>
