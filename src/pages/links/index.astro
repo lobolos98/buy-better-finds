@@ -11,11 +11,11 @@ const links = [
     featured: true
   },
   {
-    eyebrow: 'SEASONAL SAVINGS',
-    title: 'Black Friday Deals',
-    description: 'Browse current offers and shopping finds for the holiday season.',
-    href: '/weekly-finds/',
-    label: 'Shop the Deals'
+    eyebrow: 'HOLIDAY GIFT IDEAS',
+    title: 'Christmas Gift Finds',
+    description: 'Explore thoughtful gifts, festive finds, and ideas for everyone on your list.',
+    href: '/gifts/',
+    label: 'Explore Gift Ideas'
   },
   {
     eyebrow: 'FRAGRANCE FAVORITES',
@@ -23,14 +23,6 @@ const links = [
     description: 'Discover popular designer scents and gift-worthy fragrance picks.',
     href: 'https://www.kqzyfj.com/click-101914897-17358170',
     label: 'Shop Perfumania Bestsellers',
-    external: true
-  },
-  {
-    eyebrow: 'LIMITED-TIME OFFER',
-    title: 'Perfumania Black Friday Fragrance Deals',
-    description: 'Explore fragrance savings and limited-time offers at Perfumania.',
-    href: 'https://www.kqzyfj.com/click-101914897-17325429',
-    label: 'Explore Fragrance Deals',
     external: true
   },
   {
@@ -140,7 +132,7 @@ const links = [
               target={link.external ? '_blank' : undefined}
               rel={link.external ? 'sponsored nofollow noopener noreferrer' : undefined}
             >
-              <span class="link-visual" aria-hidden="true">{link.title.includes('Perfumania') ? '🌸' : link.title.includes('Black Friday') ? '🛍️' : link.title.includes('Categories') ? '🧭' : link.title.includes('Gift') ? '🎁' : link.title.includes('Coupons') ? '🏷️' : link.title.includes('Reviews') ? '⭐' : link.title.includes('Guides') ? '📚' : link.title.includes('Products') ? '✨' : link.title.includes('Choose') ? '🔎' : link.title.includes('Brand') ? '💎' : '🔥'}</span>
+              <span class="link-visual" aria-hidden="true">{link.title.includes('Perfumania') ? '🌸' : link.title.includes('Categories') ? '🧭' : link.title.includes('Gift') ? '🎁' : link.title.includes('Coupons') ? '🏷️' : link.title.includes('Reviews') ? '⭐' : link.title.includes('Guides') ? '📚' : link.title.includes('Products') ? '✨' : link.title.includes('Choose') ? '🔎' : link.title.includes('Brand') ? '💎' : '🔥'}</span>
               <span class="link-copy">
                 <span class="link-eyebrow">{link.eyebrow}</span>
                 <strong>{link.title}</strong>
