@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const title = 'The Buy Better Finds Edit | Free Shopping Newsletter';
+const description = 'Subscribe free to The Buy Better Finds Edit for smart shopping tips, product discoveries, gift ideas, and finds worth knowing about.';
+const structuredData = { '@context': 'https://schema.org', '@type': 'WebPage', name: title, description, url: 'https://buybetterfinds.com/newsletter/', isPartOf: { '@id': 'https://buybetterfinds.com/#website' }, publisher: { '@id': 'https://buybetterfinds.com/#organization' } };
+---
+<BaseLayout title={title} description={description} structuredData={structuredData}>
+  <main class="newsletter-page">
+    <section class="newsletter-hero">
+      <div class="newsletter-copy">
+        <p class="eyebrow">THE BUY BETTER FINDS EDIT</p>
+        <h1>Smart shopping.<br /><span>Better finds.</span></h1>
+        <p class="intro">A little inspiration for your inbox. Discover thoughtful product finds, practical shopping tips, gift ideas, and deals worth knowing about.</p>
+        <div class="newsletter-points"><span>✓ Product discoveries</span><span>✓ Gift ideas &amp; seasonal finds</span><span>✓ Shopping tips worth saving</span></div>
+        <p class="free-note">Free to subscribe. Unsubscribe anytime.</p>
+      </div>
+      <div class="signup-card">
+        <div class="signup-card-top"><span class="signup-icon" aria-hidden="true">✉</span><div><p class="signup-kicker">GET THE EDIT</p><h2>Find your next favorite.</h2></div></div>
+        <p class="signup-intro">Join The Buy Better Finds Edit and get the latest finds delivered straight to your inbox.</p>
+        <iframe src="https://thebuybetterfindsedit.substack.com/embed" title="Subscribe to The Buy Better Finds Edit" loading="lazy" width="100%" height="320" frameborder="0" scrolling="no"></iframe>
+        <p class="signup-privacy">Your inbox, your choice. Subscribe free and manage your email preferences through Substack.</p>
+      </div>
+    </section>
+    <section class="newsletter-latest"><div><p class="eyebrow">FROM THE EDIT</p><h2>Good reads. Better finds.</h2><p>Explore the latest stories and recommendations from our Substack publication.</p></div><a class="newsletter-button" href="https://thebuybetterfindsedit.substack.com/" target="_blank" rel="noopener noreferrer">Read The Buy Better Finds Edit ↗</a></section>
+  </main>
+</BaseLayout>
+<style>
+.newsletter-page{color:#222;background:#fff}.newsletter-hero{max-width:1160px;margin:0 auto;padding:clamp(42px,7vw,84px) 22px;display:grid;grid-template-columns:1fr minmax(340px,.82fr);gap:clamp(32px,6vw,76px);align-items:center}
+.newsletter-copy .eyebrow,.newsletter-latest .eyebrow{margin:0 0 16px;color:#c8102e;font-size:.76rem;font-weight:800;letter-spacing:.14em}.newsletter-copy h1{margin:0;color:#102b4e;font-size:clamp(2.8rem,6vw,5rem);line-height:.98;letter-spacing:-.055em}.newsletter-copy h1 span{color:#c8102e}
+.intro{max-width:570px;margin:24px 0;color:#4b5563;font-size:1.13rem;line-height:1.75}.newsletter-points{display:grid;gap:12px;margin:28px 0;color:#26384b;font-weight:650}.free-note{margin-top:26px;color:#687586;font-size:.9rem}
+.signup-card{padding:clamp(22px,3vw,34px);border:1px solid #e2e8f0;border-radius:18px;background:#fff;box-shadow:0 18px 50px rgba(16,43,78,.09)}.signup-card-top{display:flex;gap:15px;align-items:center}.signup-icon{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#fff1f2;color:#c8102e;font-size:1.35rem}.signup-kicker{margin:0 0 4px;color:#c8102e;font-size:.7rem;font-weight:800;letter-spacing:.12em}.signup-card h2{margin:0;color:#102b4e;font-size:1.55rem}.signup-intro{color:#586474;line-height:1.6}.signup-card iframe{display:block;width:100%;max-width:100%;border:1px solid #e5e7eb;border-radius:8px;background:#fff}.signup-privacy{margin:12px 0 0;color:#7b8490;font-size:.78rem;line-height:1.5}
+.newsletter-latest{max-width:1116px;margin:0 auto 64px;padding:28px 30px;border-radius:16px;background:#f5f7fa;display:flex;justify-content:space-between;align-items:center;gap:24px}.newsletter-latest .eyebrow{margin-bottom:8px}.newsletter-latest h2{margin:0 0 8px;color:#102b4e;font-size:1.65rem}.newsletter-latest p:not(.eyebrow){margin:0;color:#586474;line-height:1.6}.newsletter-button{display:inline-flex;justify-content:center;align-items:center;padding:14px 20px;border-radius:8px;background:#c8102e;color:#fff;text-decoration:none;font-weight:750;white-space:nowrap}.newsletter-button:hover{background:#a80d26}
+@media(max-width:760px){.newsletter-hero{grid-template-columns:1fr;padding-top:42px}.newsletter-latest{margin:0 16px 42px;flex-direction:column;align-items:flex-start}.newsletter-button{width:100%;box-sizing:border-box}.signup-card{padding:22px}}
+</style>
