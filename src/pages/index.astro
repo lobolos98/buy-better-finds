@@ -121,7 +121,22 @@ const trending = trendingProducts.slice(0, 4).map((trend) => ({ ...trend, produc
     .affiliate-banner-disclosure{margin:12px 0 0;text-align:center;font-size:.72rem;color:#5b6670}
     @media(max-width:700px){.affiliate-banner-card{flex-basis:var(--affiliate-viewport-width, 320px);padding:14px}.affiliate-banner-card a{height:180px}.affiliate-carousel-controls{gap:6px}.affiliate-arrow{flex-basis:30px}}
     @media(prefers-reduced-motion:reduce){.affiliate-banner-track{animation:none}}
-  </style>
+  
+.home-newsletter{padding:54px 0;background:linear-gradient(120deg,#f4f7fb 0%,#fff 58%,#fff5f5 100%);border-top:1px solid #e7edf3;border-bottom:1px solid #e7edf3}
+.home-newsletter-inner{display:grid;grid-template-columns:1fr minmax(330px,.78fr);gap:clamp(28px,5vw,70px);align-items:center}
+.home-newsletter-copy .eyebrow{color:#c8102e;font-weight:900;letter-spacing:.13em}
+.home-newsletter-copy h2{margin:8px 0 16px;color:#102b4e;font-size:clamp(30px,4vw,46px);line-height:1.05}
+.home-newsletter-copy h2 span{color:#c8102e}
+.home-newsletter-copy>p:not(.eyebrow){max-width:590px;color:#526174;line-height:1.7;font-size:15px}
+.home-newsletter-more{display:inline-flex;margin-top:12px;color:#102b4e;font-size:13px;font-weight:850;text-decoration:none}
+.home-newsletter-more:hover{color:#c8102e}
+.home-newsletter-form{padding:24px 26px;background:#fff;border:1px solid #e2e8f0;border-radius:16px;box-shadow:0 12px 32px rgba(16,43,78,.08)}
+.home-newsletter-label{margin:0 0 5px;color:#c8102e;font-size:10px;font-weight:900;letter-spacing:.14em}
+.home-newsletter-form h3{margin:0 0 12px;color:#102b4e;font-size:23px}
+.home-newsletter-form iframe{display:block;width:100%;max-width:100%;border:1px solid #e5e7eb;border-radius:8px;background:#fff}
+.home-newsletter-form small{display:block;margin-top:10px;color:#758092;font-size:11px;line-height:1.5}
+@media(max-width:760px){.home-newsletter{padding:38px 0}.home-newsletter-inner{grid-template-columns:1fr;gap:22px}.home-newsletter-form{padding:20px}.home-newsletter-copy h2{font-size:34px}}
+</style>
   <script is:inline>
     (() => {
       const init = () => {
@@ -248,6 +263,23 @@ const trending = trendingProducts.slice(0, 4).map((trend) => ({ ...trend, produc
             <a class="blog-home-secondary" href="/blog/christmas-gift-ideas-under-25/">Explore Christmas gifts under $25 ↗</a>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="home-newsletter" aria-labelledby="home-newsletter-title">
+    <div class="container home-newsletter-inner">
+      <div class="home-newsletter-copy">
+        <p class="eyebrow">THE BUY BETTER FINDS EDIT</p>
+        <h2 id="home-newsletter-title">Smart shopping.<br /><span>Better finds.</span></h2>
+        <p>Get thoughtful product discoveries, practical shopping tips, gift ideas, and finds worth knowing about—delivered straight to your inbox.</p>
+        <a class="home-newsletter-more" href="/newsletter/">Explore the newsletter →</a>
+      </div>
+      <div class="home-newsletter-form">
+        <p class="home-newsletter-label">JOIN THE EDIT</p>
+        <h3>Subscribe free.</h3>
+        <iframe src="https://thebuybetterfindsedit.substack.com/embed" title="Subscribe free to The Buy Better Finds Edit" loading="lazy" width="100%" height="320" frameborder="0" scrolling="no"></iframe>
+        <small>No cost to subscribe. Unsubscribe anytime.</small>
       </div>
     </div>
   </section>
