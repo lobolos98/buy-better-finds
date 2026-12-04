@@ -276,6 +276,25 @@ const links = [
       </div>
     </section>
   </div>
+  <script is:inline>
+    document.addEventListener('click', (event) => {
+      const link = event.target.closest('.latest-finds-grid a[rel*="sponsored"]');
+      if (!link || typeof window.gtag !== 'function') return;
+
+      const card = link.closest('.latest-find-card');
+      const partner = card?.querySelector('h3')?.textContent?.trim() || 'Unknown partner';
+      const offer = card?.querySelector('.latest-find-image > span')?.textContent?.trim() || '';
+      const clickLocation = link.classList.contains('latest-find-image') ? 'latest_finds_image' : 'latest_finds_cta';
+
+      window.gtag('event', 'affiliate_click', {
+        partner,
+        offer,
+        click_location: clickLocation,
+        link_url: link.href,
+        page_path: window.location.pathname
+      });
+    });
+  </script>
 </BaseLayout>
 
 <style>
