@@ -3,89 +3,46 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 
 const links = [
   {
-    eyebrow: 'START HERE',
-    title: "Today's Best Finds",
-    description: 'Fresh discoveries, useful products, and deals worth a closer look.',
+    eyebrow: 'SHOP THE LATEST',
+    title: 'Weekly Finds',
+    description: 'Fresh product discoveries, seasonal picks, and recommendations worth a closer look.',
     href: '/weekly-finds/',
     label: 'Explore Weekly Finds',
     featured: true
   },
   {
-    eyebrow: 'HOLIDAY GIFT IDEAS',
-    title: 'Christmas Gift Finds',
-    description: 'Explore thoughtful gifts, festive finds, and ideas for everyone on your list.',
-    href: '/gifts/',
-    label: 'Explore Gift Ideas'
-  },
-  {
-    eyebrow: 'FRAGRANCE FAVORITES',
-    title: 'Perfumania Bestselling Fragrances',
-    description: 'Discover popular designer scents and gift-worthy fragrance picks.',
-    href: 'https://www.kqzyfj.com/click-101914897-17358170',
-    label: 'Shop Perfumania Bestsellers',
-    external: true
-  },
-  {
     eyebrow: 'DISCOVER OUR PARTNERS',
-    title: 'Brand Pages',
-    description: 'Explore dedicated brand guides, featured products, shopping details, and official-store links.',
+    title: 'Brand Guides',
+    description: 'Explore featured brands, product highlights, shopping details, and official-store links.',
     href: '/brands/',
-    label: 'Explore All Brand Pages'
-  },
-  {
-    eyebrow: 'SHOP BY INTEREST',
-    title: 'Browse Categories',
-    description: 'Find products and recommendations by the way you shop.',
-    href: '/categories/',
-    label: 'Explore Categories'
-  },
-  {
-    eyebrow: 'GIFT INSPIRATION',
-    title: 'The Gift Edit',
-    description: 'Discover gift ideas and useful finds for the people on your list.',
-    href: '/gifts/',
-    label: 'Browse Gift Ideas'
+    label: 'Explore Brand Guides'
   },
   {
     eyebrow: 'SAVE WHILE YOU SHOP',
     title: 'Coupons & Offers',
-    description: 'Check current offers and ways to save on featured finds.',
+    description: 'Find current promo codes, partner offers, and ways to save on selected finds.',
     href: '/coupons/',
-    label: 'View Offers'
+    label: 'View Coupons & Offers'
   },
   {
     eyebrow: 'RESEARCH BEFORE YOU BUY',
     title: 'Product Reviews',
-    description: 'Read our product research, hands-on testing updates, and practical evaluations.',
+    description: 'Explore product research, practical evaluations, features, and tradeoffs.',
     href: '/reviews/',
-    label: 'Read Reviews'
+    label: 'Read Product Reviews'
   },
   {
     eyebrow: 'MAKE A SMARTER CHOICE',
-    title: 'Buying Guides & Comparisons',
-    description: 'Understand features, tradeoffs, and what matters before you spend.',
+    title: 'Buying Guides',
+    description: 'Compare options and understand what matters before you make a purchase.',
     href: '/guides/',
     label: 'Explore Buying Guides'
-  },
-  {
-    eyebrow: 'MORE TO DISCOVER',
-    title: 'Browse All Products',
-    description: 'Explore products and recommendations across categories.',
-    href: '/products/',
-    label: 'Browse Products'
-  },
-  {
-    eyebrow: 'OUR APPROACH',
-    title: 'How We Choose',
-    description: 'Learn about our research standards and how we evaluate recommendations.',
-    href: '/why-we-recommend/',
-    label: 'Our Standards'
   }
 ];
 ---
 <BaseLayout
   title="Buy Better Finds Links | Deals, Reviews & Buying Guides"
-  description="Shop the latest finds, explore fragrance deals, read product reviews, and browse buying guides from Buy Better Finds."
+  description="Shop flash deals and featured finds, explore trusted brand guides, browse coupons, and read product research from Buy Better Finds."
   canonicalUrl="https://buybetterfinds.com/links/"
 >
   <div class="links-page">
@@ -96,11 +53,12 @@ const links = [
           <span>BUY BETTER FINDS</span>
         </div>
         <p class="tagline">Smart shopping. Better finds.</p>
-        <h1>Your next great find starts here.</h1>
-        <p class="intro">Explore useful products, current offers, honest product research, and practical buying advice—all in one place.</p>
+        <h1>Smart shopping starts with a better find.</h1>
+        <p class="intro">Shop rotating promotions and featured products, then explore brand guides, product reviews, and practical buying advice—all in one place.</p>
         <div class="hero-actions">
-          <a class="hero-button primary" href="/weekly-finds/">🛍️ Shop This Week's Finds <span>→</span></a>
-          <a class="hero-button secondary" href="/brands/">🏷️ Explore All Brands <span>→</span></a>
+          <a class="hero-button primary" href="#latest-finds">🔥 Shop Flash Deals & Featured Finds <span>→</span></a>
+          <a class="hero-button secondary" href="/weekly-finds/">🛍️ Explore Weekly Finds <span>→</span></a>
+          <a class="hero-button secondary" href="/brands/">🏷️ Browse Brand Guides <span>→</span></a>
         </div>
         <div class="hero-product-strip" aria-label="A preview of products featured on Buy Better Finds">
           <img src="/images/products/apple-airpods-4.svg" alt="Wireless earbuds" loading="lazy" />
@@ -120,9 +78,9 @@ const links = [
         <section class="latest-finds" aria-labelledby="latest-finds-title">
           <div class="latest-finds-heading">
             <div>
-              <span class="link-eyebrow">FRESH FROM BUY BETTER FINDS</span>
-              <h2 id="latest-finds-title">Latest Finds</h2>
-              <p>New seasonal promotions and partner picks, gathered in one easy place. Check each retailer for current offers, exclusions, and availability.</p>
+              <span class="link-eyebrow">ROTATING PROMOTIONS & PRODUCT SPOTLIGHTS</span>
+              <h2 id="latest-finds-title">Flash Deals & Featured Finds</h2>
+              <p>Shop current partner promotions, limited-time offers, and handpicked products. This is our rotating spotlight—check back for new deals and always confirm offer terms with the retailer.</p>
             </div>
             <span class="latest-updated">UPDATED DEC 4, 2026</span>
           </div>
@@ -252,12 +210,12 @@ const links = [
         </section>
 
         <div class="quick-category-grid" aria-label="Quick shopping links">
-          <a href="/weekly-finds/" class="quick-category deal"><span>🔥</span><strong>Weekly Finds</strong><small>Fresh picks & deals</small></a>
-          <a href="/brands/" class="quick-category"><span>🏷️</span><strong>Brand Guides</strong><small>Explore our partners</small></a>
-          <a href="/reviews/" class="quick-category"><span>⭐</span><strong>Reviews</strong><small>Research before buying</small></a>
-          <a href="/gifts/" class="quick-category"><span>🎁</span><strong>Gift Ideas</strong><small>Find something special</small></a>
+          <a href="/weekly-finds/" class="quick-category deal"><span>🛍️</span><strong>Weekly Finds</strong><small>Fresh picks & recommendations</small></a>
+          <a href="/brands/" class="quick-category"><span>🏷️</span><strong>Brand Guides</strong><small>Explore featured partners</small></a>
+          <a href="/coupons/" class="quick-category"><span>💸</span><strong>Coupons & Offers</strong><small>Find ways to save</small></a>
+          <a href="/reviews/" class="quick-category"><span>⭐</span><strong>Product Reviews</strong><small>Research before buying</small></a>
         </div>
-        <div class="section-label destination-label"><span></span> EXPLORE MORE <span></span></div>
+        <div class="section-label destination-label"><span></span> EXPLORE BUY BETTER FINDS <span></span></div>
         <div class="link-list">
           {links.map((link) => (
             <a
@@ -337,6 +295,7 @@ const links = [
   .hero-button:hover{transform:translateY(-2px);box-shadow:0 9px 20px #10233f22}
   .hero-button.primary{background:#c8102e;color:#fff}
   .hero-button.secondary{background:#10233f;color:#fff}
+  .hero-button:focus-visible,.latest-find-cta:focus-visible,.link-card:focus-visible{outline:3px solid #ef5368;outline-offset:3px}
   .hero-product-strip{display:flex;align-items:center;justify-content:center;gap:12px;margin:22px auto 0}
   .hero-product-strip img{width:54px;height:54px;padding:5px;border:1px solid #e2e8f0;border-radius:12px;background:#fff;object-fit:contain;box-shadow:0 5px 14px #10233f0d}
   .hero-product-strip span{color:#64748b;font-size:11px;font-weight:750}
