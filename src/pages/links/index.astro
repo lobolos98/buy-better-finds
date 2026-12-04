@@ -117,6 +117,44 @@ const links = [
     <section class="links-content" aria-label="Buy Better Finds destinations">
       <div class="links-wrap">
         <div class="section-label"><span></span> FIND YOUR NEXT FAVORITE <span></span></div>
+        <section class="latest-finds" aria-labelledby="latest-finds-title">
+          <div class="latest-finds-heading">
+            <div>
+              <span class="link-eyebrow">FRESH FROM BUY BETTER FINDS</span>
+              <h2 id="latest-finds-title">Latest Finds</h2>
+              <p>New seasonal promotions and partner picks, gathered in one easy place. Check each retailer for current offers, exclusions, and availability.</p>
+            </div>
+            <span class="latest-updated">UPDATED DEC 4, 2026</span>
+          </div>
+          <div class="latest-finds-grid">
+            <article class="latest-find-card">
+              <a class="latest-find-image" href="https://www.awin1.com/cread.php?awinmid=100401&awinaffid=3119041&ued=https%3A%2F%2Fflikeze.com%2Fpages%2Fchristmas-sale&platform=ma" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="Shop FliKEZE Christmas sale">
+                <img src="https://flikeze.com/cdn/shop/files/BASIC78_6.jpg?v=1769421162&width=900" alt="FliKEZE red light therapy panel" loading="lazy" />
+                <span>CHRISTMAS SALE</span>
+              </a>
+              <div class="latest-find-copy">
+                <span class="latest-find-category">BEAUTY & WELLNESS TECH</span>
+                <h3>FliKEZE Christmas Sale</h3>
+                <p>Explore FliKEZE beauty and wellness technology in its seasonal Christmas promotion.</p>
+                <a class="latest-find-cta" href="https://www.awin1.com/cread.php?awinmid=100401&awinaffid=3119041&ued=https%3A%2F%2Fflikeze.com%2Fpages%2Fchristmas-sale&platform=ma" target="_blank" rel="sponsored nofollow noopener noreferrer">Shop FliKEZE ↗</a>
+              </div>
+            </article>
+            <article class="latest-find-card">
+              <a class="latest-find-image" href="https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3119041&ued=https%3A%2F%2Fwww.tidewe.com%2Fcollections%2Fblack-friday-cyber-monday&platform=ma" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="Shop TIDEWE outdoor gear collection">
+                <img src="https://www.tidewe.com/cdn/shop/files/WD018-VA-07-TE_6d90e871-320c-4b39-8c1f-79965f8540dd.png?v=1787738670&width=1000" alt="TIDEWE outdoor and hunting gear" loading="lazy" />
+                <span>OUTDOOR GEAR</span>
+              </a>
+              <div class="latest-find-copy">
+                <span class="latest-find-category">HUNTING & OUTDOOR</span>
+                <h3>TIDEWE Outdoor Gear Deals</h3>
+                <p>Browse hunting gear, heated apparel, waders, and outdoor essentials for cold-weather adventures.</p>
+                <a class="latest-find-cta" href="https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3119041&ued=https%3A%2F%2Fwww.tidewe.com%2Fcollections%2Fblack-friday-cyber-monday&platform=ma" target="_blank" rel="sponsored nofollow noopener noreferrer">Explore TIDEWE ↗</a>
+              </div>
+            </article>
+          </div>
+          <p class="latest-finds-disclosure">Some links are affiliate links. Buy Better Finds may earn a commission from qualifying purchases at no additional cost to you.</p>
+        </section>
+
         <div class="quick-category-grid" aria-label="Quick shopping links">
           <a href="/weekly-finds/" class="quick-category deal"><span>🔥</span><strong>Weekly Finds</strong><small>Fresh picks & deals</small></a>
           <a href="/brands/" class="quick-category"><span>🏷️</span><strong>Brand Guides</strong><small>Explore our partners</small></a>
@@ -206,6 +244,22 @@ const links = [
   .hero-product-strip{display:flex;align-items:center;justify-content:center;gap:12px;margin:22px auto 0}
   .hero-product-strip img{width:54px;height:54px;padding:5px;border:1px solid #e2e8f0;border-radius:12px;background:#fff;object-fit:contain;box-shadow:0 5px 14px #10233f0d}
   .hero-product-strip span{color:#64748b;font-size:11px;font-weight:750}
+  .latest-finds{margin:0 0 28px;padding:22px;border:1px solid #dce3eb;border-radius:15px;background:linear-gradient(145deg,#fff 0%,#f8fafc 100%);box-shadow:0 5px 16px #10233f08}
+  .latest-finds-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:16px}
+  .latest-finds-heading h2{margin:5px 0;color:#10233f;font-size:27px;line-height:1.15;letter-spacing:-.025em}
+  .latest-finds-heading p{max-width:620px;margin:6px 0 0;color:#64748b;font-size:12px;line-height:1.6}
+  .latest-updated{flex:0 0 auto;padding:7px 10px;border-radius:999px;background:#fcebed;color:#a50e27;font-size:9px;font-weight:950;letter-spacing:.08em}
+  .latest-finds-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .latest-find-card{display:grid;grid-template-columns:minmax(115px, .85fr) minmax(0,1.15fr);min-width:0;overflow:hidden;border:1px solid #e1e7ef;border-radius:12px;background:#fff}
+  .latest-find-image{position:relative;display:block;min-height:185px;overflow:hidden;background:#f3f5f8}
+  .latest-find-image img{display:block;width:100%;height:100%;min-height:185px;object-fit:contain;padding:12px;box-sizing:border-box}
+  .latest-find-image>span{position:absolute;left:9px;bottom:9px;padding:6px 8px;border-radius:5px;background:#10233f;color:#fff;font-size:8px;font-weight:950;letter-spacing:.08em}
+  .latest-find-copy{display:flex;min-width:0;flex-direction:column;align-items:flex-start;justify-content:center;padding:15px}
+  .latest-find-category{color:#c8102e;font-size:8px;font-weight:950;letter-spacing:.12em}
+  .latest-find-copy h3{margin:6px 0;color:#10233f;font-size:17px;line-height:1.2}
+  .latest-find-copy p{margin:0;color:#64748b;font-size:11px;line-height:1.55}
+  .latest-find-cta{display:inline-flex;align-items:center;margin-top:12px;padding:8px 11px;border-radius:7px;background:#c8102e;color:#fff;font-size:10px;font-weight:900}
+  .latest-finds-disclosure{margin:13px 0 0;color:#778394;font-size:9px;line-height:1.5}
   .quick-category-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:27px}
   .quick-category{display:flex;min-height:118px;flex-direction:column;align-items:flex-start;justify-content:center;gap:5px;padding:15px;border:1px solid #dce3eb;border-radius:13px;background:#fff;box-shadow:0 4px 12px #10233f08;transition:transform .18s ease,border-color .18s ease}
   .quick-category:hover{transform:translateY(-3px);border-color:#c8102e}
