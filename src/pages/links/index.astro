@@ -128,17 +128,6 @@ const links = [
           </div>
           <div class="latest-finds-grid">
             <article class="latest-find-card">
-              <a class="latest-find-image" href="https://www.awin1.com/cread.php?awinmid=89509&awinaffid=3119041&ued=https%3A%2F%2Fwww.piscifun.com%2Fcollections%2Fdeals&platform=ma" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="Shop Piscifun deals">
-                <img src="https://www.piscifun.com/cdn/shop/files/Frame7.jpg?v=1790064177&width=1200" alt="Piscifun fishing rod and reel combo" loading="lazy" />
-                <span>FISHING GEAR DEALS</span>
-              </a>
-              <div class="latest-find-copy">
-                <span class="latest-find-category">FISHING & OUTDOOR</span>
-                <h3>Piscifun Deals</h3>
-                <p>Explore fishing reels, rods, and outdoor gear in Piscifun's deals collection.</p>
-                <a class="latest-find-cta" href="https://www.awin1.com/cread.php?awinmid=89509&awinaffid=3119041&ued=https%3A%2F%2Fwww.piscifun.com%2Fcollections%2Fdeals&platform=ma" target="_blank" rel="sponsored nofollow noopener noreferrer">Shop Piscifun ↗</a>
-              </div>
-            </article>
               <a class="latest-find-image" href="https://www.awin1.com/cread.php?awinmid=100401&awinaffid=3119041&ued=https%3A%2F%2Fflikeze.com%2Fpages%2Fchristmas-sale&platform=ma" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="Shop FliKEZE Christmas sale">
                 <img src="https://flikeze.com/cdn/shop/files/BASIC78_6.jpg?v=1769421162&width=900" alt="FliKEZE red light therapy panel" loading="lazy" />
                 <span>CHRISTMAS SALE</span>
@@ -160,6 +149,18 @@ const links = [
                 <h3>TIDEWE Outdoor Gear Deals</h3>
                 <p>Browse hunting gear, heated apparel, waders, and outdoor essentials for cold-weather adventures.</p>
                 <a class="latest-find-cta" href="https://www.awin1.com/cread.php?awinmid=78182&awinaffid=3119041&ued=https%3A%2F%2Fwww.tidewe.com%2Fcollections%2Fblack-friday-cyber-monday&platform=ma" target="_blank" rel="sponsored nofollow noopener noreferrer">Explore TIDEWE ↗</a>
+              </div>
+            </article>
+            <article class="latest-find-card">
+              <a class="latest-find-image" href="https://www.awin1.com/cread.php?awinmid=89509&awinaffid=3119041&ued=https%3A%2F%2Fwww.piscifun.com%2Fcollections%2Fdeals&platform=ma" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="Shop Piscifun deals">
+                <img src="https://www.piscifun.com/cdn/shop/files/Frame7.jpg?v=1790064177&width=1200" alt="Piscifun fishing rod and reel combo" loading="lazy" />
+                <span>FISHING GEAR DEALS</span>
+              </a>
+              <div class="latest-find-copy">
+                <span class="latest-find-category">FISHING & OUTDOOR</span>
+                <h3>Piscifun Deals</h3>
+                <p>Explore fishing reels, rods, and outdoor gear in Piscifun's deals collection.</p>
+                <a class="latest-find-cta" href="https://www.awin1.com/cread.php?awinmid=89509&awinaffid=3119041&ued=https%3A%2F%2Fwww.piscifun.com%2Fcollections%2Fdeals&platform=ma" target="_blank" rel="sponsored nofollow noopener noreferrer">Shop Piscifun ↗</a>
               </div>
             </article>
           </div>
@@ -260,16 +261,16 @@ const links = [
   .latest-finds-heading h2{margin:5px 0;color:#10233f;font-size:27px;line-height:1.15;letter-spacing:-.025em}
   .latest-finds-heading p{max-width:620px;margin:6px 0 0;color:#64748b;font-size:12px;line-height:1.6}
   .latest-updated{flex:0 0 auto;padding:7px 10px;border-radius:999px;background:#fcebed;color:#a50e27;font-size:9px;font-weight:950;letter-spacing:.08em}
-  .latest-finds-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-  .latest-find-card{display:grid;grid-template-columns:minmax(115px, .85fr) minmax(0,1.15fr);min-width:0;overflow:hidden;border:1px solid #e1e7ef;border-radius:12px;background:#fff}
-  .latest-find-image{position:relative;display:block;min-height:185px;overflow:hidden;background:#f3f5f8}
-  .latest-find-image img{display:block;width:100%;height:100%;min-height:185px;object-fit:contain;padding:12px;box-sizing:border-box}
+  .latest-finds-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:14px}
+  .latest-find-card{display:flex;min-width:0;min-height:100%;flex-direction:column;overflow:hidden;border:1px solid #e1e7ef;border-radius:12px;background:#fff}
+  .latest-find-image{position:relative;display:block;width:100%;height:auto;aspect-ratio:16/10;flex:0 0 auto;overflow:hidden;background:#f3f5f8}
+  .latest-find-image img{display:block;width:100%;height:100%;object-fit:contain;padding:12px;box-sizing:border-box}
   .latest-find-image>span{position:absolute;left:9px;bottom:9px;padding:6px 8px;border-radius:5px;background:#10233f;color:#fff;font-size:8px;font-weight:950;letter-spacing:.08em}
-  .latest-find-copy{display:flex;min-width:0;flex-direction:column;align-items:flex-start;justify-content:center;padding:15px}
+  .latest-find-copy{display:flex;min-width:0;flex:1;flex-direction:column;align-items:flex-start;padding:15px}
   .latest-find-category{color:#c8102e;font-size:8px;font-weight:950;letter-spacing:.12em}
   .latest-find-copy h3{margin:6px 0;color:#10233f;font-size:17px;line-height:1.2}
   .latest-find-copy p{margin:0;color:#64748b;font-size:11px;line-height:1.55}
-  .latest-find-cta{display:inline-flex;align-items:center;margin-top:12px;padding:8px 11px;border-radius:7px;background:#c8102e;color:#fff;font-size:10px;font-weight:900}
+  .latest-find-cta{display:inline-flex;align-items:center;margin-top:auto;padding-top:12px;padding:8px 11px;border-radius:7px;background:#c8102e;color:#fff;font-size:10px;font-weight:900}
   .latest-finds-disclosure{margin:13px 0 0;color:#778394;font-size:9px;line-height:1.5}
   .quick-category-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:27px}
   .quick-category{display:flex;min-height:118px;flex-direction:column;align-items:flex-start;justify-content:center;gap:5px;padding:15px;border:1px solid #dce3eb;border-radius:13px;background:#fff;box-shadow:0 4px 12px #10233f08;transition:transform .18s ease,border-color .18s ease}
@@ -321,8 +322,8 @@ const links = [
   .disclosure{margin:20px 4px 0;color:#778394;font-size:10px;line-height:1.65;text-align:center}
   .contact{display:flex;justify-content:center;gap:10px;margin-top:11px;color:#94a3b8;font-size:10px}
   .contact a{color:#52647b;font-weight:750}
-  @media(max-width:760px){.latest-finds-grid{grid-template-columns:1fr}.latest-find-image,.latest-find-image img{min-height:170px}}
-  @media(max-width:480px){.latest-finds{padding:15px}.latest-finds-heading{align-items:flex-start;flex-direction:column;gap:9px}.latest-finds-heading h2{font-size:24px}.latest-find-card{grid-template-columns:112px minmax(0,1fr)}.latest-find-image,.latest-find-image img{min-height:160px}.latest-find-copy{padding:11px}.latest-find-copy h3{font-size:15px}.latest-find-copy p{font-size:10px}}
+  @media(max-width:900px){.latest-finds-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:600px){.latest-finds-grid{grid-template-columns:1fr}.latest-finds{padding:15px}.latest-finds-heading{align-items:flex-start;flex-direction:column;gap:9px}.latest-finds-heading h2{font-size:24px}.latest-find-image{aspect-ratio:16/9}.latest-find-copy{padding:14px}.latest-find-copy h3{font-size:16px}.latest-find-copy p{font-size:11px}}
   @media(max-width:900px){.brand-shortcut-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
   @media screen and (max-width: 900px){.links-page .links-content .link-list{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:14px!important}.links-page .links-content .link-list>.link-card{display:flex!important;width:100%!important;max-width:100%!important;box-sizing:border-box!important;flex:0 0 auto!important}} 
   @media(max-width:760px){.links-wrap{width:min(100% - 32px,560px)}.link-list{grid-template-columns:minmax(0,1fr)}.link-card{width:100%;min-width:0;box-sizing:border-box}.quick-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.quick-category{min-height:108px}.brand-shortcut-list{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-product-strip img{width:45px;height:45px}.hero-product-strip{gap:8px}.hero-product-strip span{max-width:95px;line-height:1.35}}
