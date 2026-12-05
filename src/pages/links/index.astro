@@ -97,15 +97,17 @@ const links = [
 
         <section class="featured-reel" aria-labelledby="featured-reel-title">
           <div class="featured-reel-copy">
-            <span class="link-eyebrow">WATCH OUR LATEST SPOTLIGHT</span>
-            <h2 id="featured-reel-title">Featured Reel</h2>
-            <p>Catch the latest Buy Better Finds moment on Instagram. Watch the Reel here, then follow us for more fun finds and fresh features.</p>
-            <a class="featured-reel-cta" href="https://www.instagram.com/reel/Dga2r4OTGYk/" target="_blank" rel="noopener noreferrer">Watch on Instagram ↗</a>
+            <span class="link-eyebrow">THIS WEEK'S PRODUCT SPOTLIGHT</span>
+            <h2 id="featured-reel-title">The Elf on the Shelf</h2>
+            <p>Bring a little holiday magic and mischief home with this classic Christmas tradition. Watch our featured Reel, then explore the Elf on the Shelf for your own seasonal fun.</p>
+            <a class="featured-reel-cta" href="https://www.amazon.com/dp/B0GLVBWT92?tag=buybetterfi06-20" target="_blank" rel="sponsored nofollow noopener noreferrer">Explore Now ↗</a>
+            <a class="featured-reel-social-link" href="https://www.instagram.com/reel/Dga2r4OTGYk/" target="_blank" rel="noopener noreferrer">Watch the Reel on Instagram ↗</a>
+            <p class="featured-reel-disclosure">As an Amazon Associate, Buy Better Finds earns from qualifying purchases.</p>
           </div>
           <div class="featured-reel-embed">
             <iframe
               src="https://www.instagram.com/reel/Dga2r4OTGYk/embed/"
-              title="Featured Buy Better Finds Instagram Reel"
+              title="The Elf on the Shelf featured product spotlight by Buy Better Finds"
               loading="lazy"
               allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
               allowfullscreen
@@ -353,7 +355,10 @@ const links = [
   .featured-reel{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,360px);align-items:center;gap:24px;margin:0 0 28px;padding:22px;border:1px solid #dce3eb;border-radius:15px;background:linear-gradient(145deg,#fff 0%,#f8fafc 100%);box-shadow:0 5px 16px #10233f08}
   .featured-reel-copy h2{margin:6px 0;color:#10233f;font-size:27px;line-height:1.15;letter-spacing:-.025em}
   .featured-reel-copy p{max-width:470px;margin:8px 0 15px;color:#64748b;font-size:12px;line-height:1.65}
-  .featured-reel-cta{display:inline-flex;align-items:center;padding:9px 13px;border-radius:7px;background:#c8102e;color:#fff;font-size:11px;font-weight:900}
+  .featured-reel-cta{display:inline-flex;align-items:center;padding:10px 16px;border-radius:7px;background:#c8102e;color:#fff;font-size:12px;font-weight:900;box-shadow:0 3px 9px #c8102e25;transition:transform .18s ease,background .18s ease}
+  .featured-reel-cta:hover{transform:translateY(-2px);background:#a90d27}
+  .featured-reel-social-link{display:block;width:fit-content;margin-top:11px;color:#10233f;font-size:11px;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+  .featured-reel-disclosure{margin:12px 0 0!important;color:#64748b!important;font-size:10px!important;line-height:1.5!important}
   .featured-reel-embed{width:100%;max-width:360px;justify-self:center;overflow:hidden;border:1px solid #e1e7ef;border-radius:12px;background:#111;box-shadow:0 8px 22px #10233f18;aspect-ratio:9/16}
   .featured-reel-embed iframe{display:block;width:100%;height:100%;border:0}
   .quick-category-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:27px}
