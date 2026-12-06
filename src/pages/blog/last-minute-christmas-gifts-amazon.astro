@@ -1,0 +1,89 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = '5 Last-Minute Christmas Gifts on Amazon | Buy Better Finds';
+const description = 'Still need a Christmas gift? Explore five practical and fun Amazon gift ideas, from a water bottle and LEGO Botanicals to a tire inflator, travel organizer and portable speaker.';
+const heroImage = 'https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=1600&q=85';
+const gifts = [
+  { name: 'Owala FreeSip Water Bottle', category: 'EVERYDAY FAVORITE', image: 'https://m.media-amazon.com/images/P/B0C59BYVTQ.01._SCLZZZZZZZ_.jpg', alt: 'Owala FreeSip water bottle', description: 'A reusable bottle with a versatile drinking design for work, school, workouts and everyday errands.', why: 'A useful everyday gift with plenty of personality.', url: 'https://www.amazon.com/dp/B0C59BYVTQ/ref=cm_sw_r_as_gl_apa_gl_i_D8X5C832WY8H9X09QDK8?linkCode=ml1&tag=buybetterfi06-20&linkId=8e36e0fa5f739e47047ad2236a3e33e1&gaOptInStatus=true' },
+  { name: 'LEGO Botanicals Sunflowers', category: 'CREATIVE & THOUGHTFUL', image: 'https://m.media-amazon.com/images/P/B0FNRXHL41.01._SCLZZZZZZZ_.jpg', alt: 'LEGO Botanicals Sunflowers building set', description: 'A build-and-display gift that brings a little creative time and a cheerful floral accent together.', why: 'A fun activity that becomes a display piece.', url: 'https://www.amazon.com/dp/B0FNRXHL41/ref=cm_sw_r_as_gl_apa_gl_i_J8QZ7ZSVF406P2T7BTSQ?linkCode=ml1&tag=buybetterfi06-20&linkId=fff8f86c07358437b6d3cc8b95a3519a&gaOptInStatus=true' },
+  { name: 'Fanttik X8 Apex Tire Inflator', category: 'PRACTICAL PICK', image: 'https://m.media-amazon.com/images/P/B0CQYQ42PR.01._SCLZZZZZZZ_.jpg', alt: 'Fanttik X8 Apex portable tire inflator', description: 'A compact cordless tire-inflation option for drivers who like keeping useful tools close at hand.', why: 'A practical surprise for the person who already has everything.', url: 'https://www.amazon.com/dp/B0CQYQ42PR/ref=cm_sw_r_as_gl_apa_gl_i_QEXH3HPHT8BTEVR1RPY0?linkCode=ml1&tag=buybetterfi06-20&linkId=997e6539378fd20234c1d51d302a39d4&gaOptInStatus=true' },
+  { name: 'BAGSMART Hanging Toiletry Bag', category: 'TRAVEL READY', image: 'https://m.media-amazon.com/images/P/B0CKYZBRDV.01._SCLZZZZZZZ_.jpg', alt: 'BAGSMART hanging toiletry organizer', description: 'A travel organizer designed to keep toiletries together and easy to reach on trips and overnight stays.', why: 'A handy upgrade for frequent travelers and weekend explorers.', url: 'https://www.amazon.com/dp/B0CKYZBRDV/ref=cm_sw_r_as_gl_apa_gl_i_HY6BNYT44CPD7YAW63QP?linkCode=ml1&tag=buybetterfi06-20&linkId=0a1b862dc55d967c12a69ce7110678a5&gaOptInStatus=true' },
+  { name: 'JBL Go 4 Portable Bluetooth Speaker', category: 'TECH GIFT', image: 'https://m.media-amazon.com/images/P/B0CTNTFBNX.01._SCLZZZZZZZ_.jpg', alt: 'JBL Go 4 portable Bluetooth speaker', description: 'A compact speaker for music at home, on the go or while traveling.', why: 'A small tech gift that is easy to enjoy in lots of settings.', url: 'https://www.amazon.com/dp/B0CTNTFBNX/ref=cm_sw_r_as_gl_apa_gl_i_dl_6K78CNARJCZZDEZ1V2FZ?linkCode=ml1&tag=buybetterfi06-20&linkId=626a5623785e2864a0d243ac81731265&gaOptInStatus=true' }
+];
+---
+<BaseLayout title={title} description={description} image={heroImage}>
+  <main class="last-minute-wrap">
+    <section class="last-minute-hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE HOLIDAY GIFT EDIT · 2026</p>
+        <h1>5 Last-Minute Christmas Gifts on Amazon</h1>
+        <p class="dek">Still checking names off your list? These five finds bring together everyday usefulness, creative fun, travel convenience and portable tech.</p>
+        <a class="hero-cta" href="#gift-picks">Explore the five gifts ↓</a>
+        <p class="delivery-note">Before ordering, check the delivery estimate for your address. Christmas arrival dates vary by item and location.</p>
+      </div>
+      <img src={heroImage} alt="Thoughtfully wrapped Christmas gifts with seasonal greenery" fetchpriority="high" />
+    </section>
+
+    <section class="intro">
+      <p class="eyebrow">FIVE FINDS, FIVE GIFTING ANGLES</p>
+      <h2>Useful gifts can still feel special.</h2>
+      <p>Last-minute shopping is easier when you focus on gifts people can use, enjoy or take along. We chose a mix of practical everyday products, a creative building set, a travel organizer and a compact tech pick. Check each listing for the exact model, options and current delivery availability.</p>
+    </section>
+
+    <section id="gift-picks" class="gift-grid" aria-label="Five last-minute Amazon gift ideas">
+      {gifts.map((gift, index) => (
+        <article class="gift-card">
+          <a class="product-image" href={gift.url} target="_blank" rel="sponsored nofollow noopener" aria-label={`View ${gift.name} on Amazon`}>
+            <img src={gift.image} alt={gift.alt} loading="lazy" />
+          </a>
+          <div class="card-copy">
+            <p class="gift-category">{gift.category} <span>· GIFT {index + 1}</span></p>
+            <h2>{gift.name}</h2>
+            <p>{gift.description}</p>
+            <p class="why"><strong>Why it makes a good gift:</strong> {gift.why}</p>
+            <a class="shop-link" href={gift.url} target="_blank" rel="sponsored nofollow noopener">Check it out on Amazon ↗</a>
+          </div>
+        </article>
+      ))}
+    </section>
+
+    <section class="last-minute-tip">
+      <p class="eyebrow">ONE LAST-MINUTE SHOPPING TIP</p>
+      <h2>Check the arrival date before you check out.</h2>
+      <p>Shipping speed can vary by product, seller, delivery address and order time. Look for the estimated arrival date on the Amazon listing and again at checkout. If a gift will not arrive in time, consider an alternative with a confirmed delivery window.</p>
+    </section>
+
+    <p class="affiliate-disclosure">Affiliate disclosure: As an Amazon Associate, Buy Better Finds earns from qualifying purchases. We may receive a commission when you shop through links in this article, at no additional cost to you. Product descriptions are based on published listing information; we have not personally tested these products. Product details, availability and delivery estimates can change.</p>
+    <a class="back-link" href="/blog/">← Back to The Finds Edit</a>
+  </main>
+  <style>
+    .last-minute-wrap{max-width:1160px;margin:0 auto;padding:42px 22px 82px;color:#26313b;font-family:Arial,Helvetica,sans-serif}
+    .last-minute-hero{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center;background:#fff5ef;border-radius:22px;overflow:hidden;padding:34px}
+    .last-minute-hero img{width:100%;height:340px;object-fit:cover;border-radius:15px}
+    .eyebrow,.gift-category{font-size:.7rem;letter-spacing:.16em;font-weight:900;color:#c8102e}
+    .last-minute-hero h1{font:500 clamp(2.3rem,5vw,4.1rem)/1.05 Georgia,serif;letter-spacing:-.045em;color:#142b45;margin:12px 0 16px}
+    .dek{font:1.12rem/1.7 Georgia,serif;color:#505b65}
+    .hero-cta,.shop-link{display:inline-block;background:#c8102e;color:#fff!important;text-decoration:none;padding:13px 18px;border-radius:8px;font-weight:800;margin-top:10px}
+    .delivery-note{font-size:.82rem;line-height:1.6;color:#5c6570;margin-top:18px}
+    .intro{max-width:780px;margin:54px auto 28px;text-align:center}
+    .intro h2,.last-minute-tip h2{font:500 clamp(1.8rem,3.5vw,2.5rem)/1.15 Georgia,serif;color:#142b45;margin:10px 0}
+    .intro p:last-child,.last-minute-tip p:last-child{line-height:1.75;color:#56616b}
+    .gift-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+    .gift-card{display:grid;grid-template-columns:minmax(135px,.78fr) 1.22fr;gap:18px;align-items:center;border:1px solid #e5e8ec;border-radius:16px;padding:16px;background:#fff;box-shadow:0 8px 24px rgba(20,43,69,.05)}
+    .product-image{display:flex;align-items:center;justify-content:center;min-height:205px;background:#f7f8fa;border-radius:12px;padding:10px}
+    .product-image img{width:100%;height:190px;object-fit:contain}
+    .gift-category{font-size:.62rem;letter-spacing:.12em;margin:0 0 8px}
+    .gift-category span{color:#7b8792}
+    .gift-card h2{font:500 1.45rem/1.18 Georgia,serif;color:#142b45;margin:0 0 9px}
+    .gift-card p{font-size:.9rem;line-height:1.6;color:#56616b}
+    .gift-card .why{font-size:.83rem}
+    .gift-card .why strong{color:#24364a}
+    .shop-link{font-size:.82rem;padding:11px 14px}
+    .last-minute-tip{margin:48px 0 24px;padding:26px 30px;background:#f2f5f8;border-left:5px solid #c8102e;border-radius:12px}
+    .affiliate-disclosure{font-size:.76rem;line-height:1.65;color:#68737d;margin-top:28px}
+    .back-link{display:inline-block;color:#9e2637;font-weight:700;margin-top:12px}
+    @media(max-width:760px){.last-minute-hero{grid-template-columns:1fr;padding:22px}.last-minute-hero img{height:230px}.gift-grid{grid-template-columns:1fr}.gift-card{grid-template-columns:120px 1fr;gap:13px;padding:12px}.product-image{min-height:160px}.product-image img{height:145px}.gift-card h2{font-size:1.2rem}.gift-card p{font-size:.83rem}}
+    @media(max-width:420px){.gift-card{grid-template-columns:1fr}.product-image{min-height:185px}.product-image img{height:170px}}
+  </style>
+</BaseLayout>
