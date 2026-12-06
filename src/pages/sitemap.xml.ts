@@ -77,6 +77,7 @@ const blogPages = [
   'best-dehumidifiers-basements-crawl-spaces',
   'best-lego-light-kits',
   'christmas-gift-ideas-under-25',
+  'last-minute-christmas-gifts-amazon',
   'everblog-smart-family-calendars',
   'grundig-s04-vs-s08-tpms-comparison',
   'halloween-decorations-for-your-front-yard',
