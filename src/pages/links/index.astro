@@ -95,6 +95,19 @@ const links = [
           </div>
         </div>
 
+        <section class="last-minute-gift-feature" aria-labelledby="last-minute-gift-title">
+          <a class="last-minute-gift-image" href="/blog/last-minute-christmas-gifts-amazon/" aria-label="Explore five last-minute Christmas gift ideas">
+            <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=1200&q=85" alt="Thoughtfully wrapped Christmas gifts with seasonal greenery" loading="lazy" />
+            <span>HOLIDAY GIFT GUIDE</span>
+          </a>
+          <div class="last-minute-gift-copy">
+            <span class="link-eyebrow">JUST IN · CHRISTMAS 2026</span>
+            <h2 id="last-minute-gift-title">5 Last-Minute Christmas Gifts on Amazon</h2>
+            <p>Still need a gift? Explore five easy-to-gift finds, from everyday favorites and creative fun to travel essentials and portable tech.</p>
+            <a class="last-minute-gift-cta" href="/blog/last-minute-christmas-gifts-amazon/">Explore Gift Ideas →</a>
+          </div>
+        </section>
+
         <section class="featured-reel" aria-labelledby="featured-reel-title">
           <div class="featured-reel-copy">
             <span class="link-eyebrow">THIS WEEK'S PRODUCT SPOTLIGHT</span>
@@ -352,6 +365,15 @@ const links = [
   .all-offers-link{display:inline-flex;align-items:center;gap:7px;margin-top:12px;padding:9px 12px;border:1px solid #dce3eb;border-radius:8px;background:#fff;color:#10233f;font-size:11px;font-weight:850}
   .all-offers-link span{color:#c8102e;font-size:15px}
   .all-offers-link:hover{border-color:#c8102e;color:#c8102e}
+  .last-minute-gift-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:0;margin:22px 0 26px;overflow:hidden;border:1px solid #e5c7a9;border-radius:15px;background:linear-gradient(115deg,#fff 0%,#fff9f5 100%);box-shadow:0 7px 20px #10233f0c}
+  .last-minute-gift-image{position:relative;display:block;min-height:220px;height:100%;overflow:hidden;background:#f6eee7}
+  .last-minute-gift-image img{display:block;width:100%;height:100%;min-height:220px;object-fit:cover}
+  .last-minute-gift-image span{position:absolute;left:13px;bottom:13px;padding:7px 10px;border-radius:5px;background:#10233f;color:#fff;font-size:9px;font-weight:950;letter-spacing:.1em}
+  .last-minute-gift-copy{padding:24px 26px;text-align:left}
+  .last-minute-gift-copy h2{margin:6px 0 8px;color:#10233f;font-size:clamp(22px,3vw,30px);line-height:1.12;letter-spacing:-.03em}
+  .last-minute-gift-copy p{max-width:490px;margin:0 0 15px;color:#64748b;font-size:12px;line-height:1.65}
+  .last-minute-gift-cta{display:inline-flex;align-items:center;padding:10px 15px;border-radius:7px;background:#c8102e;color:#fff;font-size:11px;font-weight:900;box-shadow:0 3px 9px #c8102e20}
+  .last-minute-gift-cta:hover{background:#a90d27}
   .featured-reel{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,360px);align-items:center;gap:24px;margin:0 0 28px;padding:22px;border:1px solid #dce3eb;border-radius:15px;background:linear-gradient(145deg,#fff 0%,#f8fafc 100%);box-shadow:0 5px 16px #10233f08}
   .featured-reel-copy h2{margin:6px 0;color:#10233f;font-size:27px;line-height:1.15;letter-spacing:-.025em}
   .featured-reel-copy p{max-width:470px;margin:8px 0 15px;color:#64748b;font-size:12px;line-height:1.65}
@@ -411,7 +433,7 @@ const links = [
   .disclosure{margin:20px 4px 0;color:#778394;font-size:10px;line-height:1.65;text-align:center}
   .contact{display:flex;justify-content:center;gap:10px;margin-top:11px;color:#94a3b8;font-size:10px}
   .contact a{color:#52647b;font-weight:750}
-  @media(max-width:760px){.featured-reel{grid-template-columns:1fr;gap:16px;padding:16px}.featured-reel-copy h2{font-size:24px}.featured-reel-embed{max-width:340px}}
+  @media(max-width:760px){.last-minute-gift-feature{grid-template-columns:1fr}.last-minute-gift-image,.last-minute-gift-image img{min-height:170px;max-height:210px}.last-minute-gift-copy{padding:18px}.last-minute-gift-copy h2{font-size:24px}.featured-reel{grid-template-columns:1fr;gap:16px;padding:16px}.featured-reel-copy h2{font-size:24px}.featured-reel-embed{max-width:340px}}
   @media(max-width:900px){.latest-finds-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
   @media(max-width:600px){.latest-finds-grid{grid-template-columns:1fr}.latest-finds{padding:15px}.latest-finds-heading{align-items:flex-start;flex-direction:column;gap:9px}.latest-finds-heading h2{font-size:24px}.latest-find-image{aspect-ratio:16/9}.latest-find-copy{padding:14px}.latest-find-copy h3{font-size:16px}.latest-find-copy p{font-size:11px}}
   @media(max-width:900px){.brand-shortcut-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
