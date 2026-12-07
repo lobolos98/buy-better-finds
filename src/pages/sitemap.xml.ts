@@ -24,6 +24,7 @@ const staticPages = [
   '/gifts/',
   '/gifts/stocking-stuffers/',
   '/weekly-finds/',
+  '/weekly-finds/2026-11-30/',
   '/reviews/',
   '/review-submissions/',
   '/trending/',
