@@ -21,11 +21,18 @@ const intro = 'HOSHANHO is a kitchenware brand whose catalog centers on kitchen 
 
 const offers = [];
 
-const couponBanner = {
-  image: 'https://www.awin1.com/cshow.php?s=5035116&v=124972&q=602821&r=3119041',
-  url: 'https://www.awin1.com/cread.php?s=5035116&v=124972&q=602821&r=3119041',
-  alt: 'HOSHANHO sponsored promotion'
-};
+const couponBanners = [
+  {
+    image: 'https://www.awin1.com/cshow.php?s=5035118&v=124972&q=602821&r=3119041',
+    url: 'https://www.awin1.com/cread.php?s=5035118&v=124972&q=602821&r=3119041',
+    alt: 'HOSHANHO sponsored promotion'
+  },
+  {
+    image: 'https://www.awin1.com/cshow.php?s=5035116&v=124972&q=602821&r=3119041',
+    url: 'https://www.awin1.com/cread.php?s=5035116&v=124972&q=602821&r=3119041',
+    alt: 'HOSHANHO sponsored promotion'
+  }
+];
 
 const categories = [
   { label: 'CHEF & EVERYDAY KNIVES', title: 'Chef knives & single blades', description: 'Compare Gyuto, Santoku, Nakiri, paring and other individual knives by blade shape, length, steel and handle.', image: heroImage, alt: 'HOSHANHO 8-inch Gyuto Japanese chef knife with rosewood handle', url: 'https://www.hoshanho.com/collections/1-piece' },
@@ -93,7 +100,7 @@ const related = [
   intro={intro}
   affiliateFor={affiliateFor}
   offers={offers}
-  couponBanner={couponBanner}
+  couponBanners={couponBanners}
   categories={categories}
   products={products}
   highlights={highlights}
