@@ -19,10 +19,13 @@ const blockImage = 'https://www.hoshanho.com/cdn/shop/files/bb2374375eb68d46c444
 
 const intro = 'HOSHANHO is a kitchenware brand whose catalog centers on kitchen knives, knife sets and practical kitchen accessories. Its official store organizes products by knife type, series and set size, with options ranging from individual chef knives to multi-piece collections and magnetic storage. This guide brings those choices together and highlights the specifications, care instructions, warranty terms and current offers shoppers should review before ordering.';
 
-const offers = [
-  { type: 'AUTOMATIC SHIPPING OFFER', title: 'Free standard shipping over $50', details: 'The official store currently advertises free shipping on orders of $50 or more.', terms: 'Confirm shipping eligibility and delivery details at checkout.', url: 'https://www.hoshanho.com/collections/all', button: 'Shop HOSHANHO' },
-  { type: 'NEW EMAIL SUBSCRIBERS', title: '10% off one item', details: 'HOSHANHO advertises 10% off one item for new email subscribers.', terms: 'New subscribers only. Sign-up and retailer terms apply; this is not a universal coupon code.', url: 'https://www.hoshanho.com/', button: 'Visit HOSHANHO' }
-];
+const offers = [];
+
+const couponBanner = {
+  image: 'https://www.awin1.com/cshow.php?s=5035118&v=124972&q=602821&r=3119041',
+  url: 'https://www.awin1.com/cread.php?s=5035118&v=124972&q=602821&r=3119041',
+  alt: 'HOSHANHO sponsored promotion'
+};
 
 const categories = [
   { label: 'CHEF & EVERYDAY KNIVES', title: 'Chef knives & single blades', description: 'Compare Gyuto, Santoku, Nakiri, paring and other individual knives by blade shape, length, steel and handle.', image: heroImage, alt: 'HOSHANHO 8-inch Gyuto Japanese chef knife with rosewood handle', url: 'https://www.hoshanho.com/collections/1-piece' },
@@ -90,6 +93,7 @@ const related = [
   intro={intro}
   affiliateFor={affiliateFor}
   offers={offers}
+  couponBanner={couponBanner}
   categories={categories}
   products={products}
   highlights={highlights}
