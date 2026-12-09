@@ -6,6 +6,7 @@ const packages = [
   {
     name: 'Featured Find',
     price: '$49',
+    checkout: 'https://buy.stripe.com/3cI8wRehW9Hn2Ot3GX8g001',
     summary: 'A focused introduction for a product or brand.',
     items: ['30-day featured product or brand listing on a relevant Buy Better Finds page', 'Short brand or product description', 'Link to your selected destination'],
     note: 'Best for a single product or a brand that wants a simple introduction.'
@@ -57,7 +58,7 @@ const packages = [
             <p class="package-price">{item.price}<span> / one-time</span></p>
             <ul>{item.items.map((entry) => <li>{entry}</li>)}</ul>
             <p class="package-note">{item.note}</p>
-            <a class="package-cta" href={contact}>Inquire about this package <span aria-hidden="true">→</span></a>
+            <a class="package-cta" href={item.checkout || contact}>Get started with this package <span aria-hidden="true">→</span></a>
           </article>
         ))}
       </div>
