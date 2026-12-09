@@ -1,0 +1,200 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const contact = 'mailto:info@buybetterfinds.com?subject=Advertising%20Inquiry%20%E2%80%94%20Buy%20Better%20Finds';
+const packages = [
+  {
+    name: 'Featured Find',
+    price: '$49',
+    summary: 'A focused introduction for a product or brand.',
+    items: ['30-day featured product or brand listing on a relevant Buy Better Finds page', 'Short brand or product description', 'Link to your selected destination'],
+    note: 'Best for a single product or a brand that wants a simple introduction.'
+  },
+  {
+    name: 'Sponsored Article',
+    price: '$149',
+    summary: 'A dedicated sponsored article with useful product or brand context.',
+    items: ['One dedicated sponsored blog post', 'Written promotional content and supplied product imagery, subject to review', 'Relevant links and permanent article placement while the site remains active'],
+    note: 'Sponsored content is labeled clearly. Publication and final wording remain subject to editorial approval.'
+  },
+  {
+    name: 'Brand Spotlight',
+    price: '$249',
+    summary: 'A dedicated brand page and a coordinated promotional feature.',
+    items: ['Dedicated brand page featuring your brand description, selected products, images, and links', 'Featured listing on a relevant site page', 'Homepage banner placement for 30 days', 'One social media promotion'],
+    note: 'This is a standalone brand page—not a sponsored blog post.'
+  }
+];
+---
+<BaseLayout
+  title="Advertise With Buy Better Finds | Brand Features & Sponsored Content"
+  description="Explore advertising and promotional opportunities with Buy Better Finds, including featured listings, sponsored articles, and dedicated brand spotlights."
+>
+  <div class="advertise-page">
+    <section class="advertise-hero">
+      <div class="container advertise-hero-inner">
+        <p class="eyebrow">PARTNER WITH BUY BETTER FINDS</p>
+        <h1>Put Your Brand in Front of Curious Shoppers.</h1>
+        <p class="hero-lead">Introduce your products to an audience exploring useful finds, product research, and smarter shopping. Choose a promotional option that fits your goals.</p>
+        <a class="advertise-button" href="#packages">Explore advertising options <span aria-hidden="true">↓</span></a>
+        <p class="hero-tagline">Smart shopping. Better finds.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="packages">
+      <div class="section-heading">
+        <p class="eyebrow">PROMOTIONAL OPTIONS</p>
+        <h2>Choose how to be featured.</h2>
+        <p>All placements are reviewed before acceptance. Payment does not guarantee approval, publication, positive coverage, traffic, or sales.</p>
+      </div>
+      <div class="package-grid">
+        {packages.map((item, index) => (
+          <article class:list={['package-card', index === 2 && 'package-featured']}>
+            {index === 2 && <span class="package-label">MOST COMPREHENSIVE</span>}
+            <p class="package-kicker">BUY BETTER FINDS PROMOTION</p>
+            <h3>{item.name}</h3>
+            <p class="package-summary">{item.summary}</p>
+            <p class="package-price">{item.price}<span> / one-time</span></p>
+            <ul>{item.items.map((entry) => <li>{entry}</li>)}</ul>
+            <p class="package-note">{item.note}</p>
+            <a class="package-cta" href={contact}>Inquire about this package <span aria-hidden="true">→</span></a>
+          </article>
+        ))}
+      </div>
+      <p class="pricing-note">Prices are introductory package rates. Any additional work, extended placement, or custom campaign must be agreed to in writing before payment.</p>
+    </section>
+
+    <section class="how-section">
+      <div class="container how-grid">
+        <div>
+          <p class="eyebrow">THE PROCESS</p>
+          <h2>How it works.</h2>
+          <p>We keep the process straightforward while making sure every placement fits the site and its audience.</p>
+        </div>
+        <ol class="steps">
+          <li><strong>Tell us about your brand.</strong><span>Send your website, products, preferred package, images, and any claims or links you would like us to review.</span></li>
+          <li><strong>Editorial review.</strong><span>We assess the brand, products, materials, and proposed claims. We may request clarification or decline a submission.</span></li>
+          <li><strong>Confirm scope and payment.</strong><span>If approved, we confirm the deliverables, timing, and applicable terms before payment.</span></li>
+          <li><strong>Prepare and publish.</strong><span>We create the agreed placement, share it for factual checks when appropriate, and publish it with clear sponsorship disclosure.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section container standards-section" id="editorial-standards">
+      <div class="section-heading">
+        <p class="eyebrow">OUR EDITORIAL STANDARDS</p>
+        <h2>We have the final say.</h2>
+        <p>Buy Better Finds is an independent editorial platform. Advertising supports promotional visibility; it does not buy editorial approval or control.</p>
+      </div>
+      <div class="standards-panel">
+        <p>Buy Better Finds reserves the right to review, approve, reject, edit, pause, or remove any brand, product, service, promotional content, image, claim, or link at its sole editorial discretion.</p>
+        <p>We do not accept content or requests that are unlawful, deceptive, misleading, hateful, discriminatory, harassing, sexually explicit, exploitative, or otherwise offensive or inappropriate. We may also decline products, industries, claims, or promotional approaches that do not align with our audience, standards, or editorial direction.</p>
+        <p>Payment does not guarantee approval, publication, a positive review, specific editorial wording, a particular placement beyond the agreed scope, or continued publication. We retain final authority over content, presentation, placement, and promotional decisions.</p>
+        <p>Advertisers must have the right to provide all submitted text, images, logos, and other materials, and must be able to substantiate objective product and performance claims. We may request evidence, make edits for clarity or compliance, or decline unsupported claims.</p>
+        <p>Paid content and advertising will be identified clearly. Sponsored status does not influence our independent product evaluations or Buy Better Score.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="refund-policy">
+      <div class="section-heading">
+        <p class="eyebrow">PAYMENT TERMS</p>
+        <h2>Refund policy.</h2>
+        <p>We want the scope and expectations to be clear before a campaign begins.</p>
+      </div>
+      <div class="policy-grid">
+        <article><h3>Before work begins</h3><p>If Buy Better Finds declines a submission after payment and before work has started, the customer will receive a full refund.</p></article>
+        <article><h3>If you cancel after work starts</h3><p>If you cancel after work has begun, we may retain the reasonable value of work already completed and any non-recoverable third-party costs. Any remaining amount will be refunded.</p></article>
+        <article><h3>After publication or placement</h3><p>Once an article, brand page, featured listing, social post, or banner placement has been delivered or made live, the completed portion is not refundable. A live placement is considered delivered for the period specified in the package.</p></article>
+        <article><h3>If we cannot deliver</h3><p>If Buy Better Finds is unable to provide a paid deliverable for reasons within our control, we will offer a reasonable replacement or refund the undelivered portion of the service.</p></article>
+        <article><h3>Removal or policy violations</h3><p>No refund is due for removal or suspension caused by inaccurate or unlawful claims, rights violations, material omissions, or an advertiser's breach of these standards. We may remove content that later becomes inappropriate or non-compliant.</p></article>
+        <article><h3>Requesting help</h3><p>For a billing question or refund request, email <a href="mailto:info@buybetterfinds.com?subject=Advertising%20Payment%20Question">info@buybetterfinds.com</a> with your business name, package, payment date, and a brief explanation.</p></article>
+      </div>
+      <p class="policy-note">Refunds, where approved, will be returned to the original payment method. Processing times depend on the payment provider and bank. Nothing in this policy limits rights that cannot legally be waived.</p>
+    </section>
+
+    <section class="faq-section">
+      <div class="container faq-inner">
+        <div>
+          <p class="eyebrow">GOOD TO KNOW</p>
+          <h2>Frequently asked questions.</h2>
+        </div>
+        <div class="faq-list">
+          <details><summary>Does payment guarantee a positive review?</summary><p>No. We do not sell positive reviews or guaranteed editorial opinions. Sponsored content is promotional and clearly disclosed; independent evaluations remain independent.</p></details>
+          <details><summary>Can we provide our own copy and images?</summary><p>Yes. You may submit copy, product details, logos, and images that you have permission to use. All materials are subject to review and editing.</p></details>
+          <details><summary>Will you guarantee clicks, traffic, or sales?</summary><p>No. We do not guarantee audience reach, impressions, clicks, search rankings, leads, or sales.</p></details>
+          <details><summary>How long does a placement remain live?</summary><p>Featured Find listings and the Brand Spotlight homepage banner are scheduled for 30 days. Sponsored articles and dedicated brand pages are intended to remain published while the site is active and the content continues to meet our standards, but no specific traffic or search visibility is guaranteed.</p></details>
+          <details><summary>How do we get started?</summary><p>Email <a href="mailto:info@buybetterfinds.com?subject=Advertising%20Inquiry%20%E2%80%94%20Buy%20Better%20Finds">info@buybetterfinds.com</a> with your brand website, products, and preferred package. We will review the request before sending payment instructions.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-cta">
+      <div class="container closing-inner">
+        <div><p class="eyebrow">LET'S TALK</p><h2>Have a brand worth discovering?</h2><p>Tell us what you make and how you would like to be featured.</p></div>
+        <a class="advertise-button" href={contact}>Contact Buy Better Finds <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .advertise-page{color:#172b45}
+  .container{width:min(1160px,calc(100% - 40px));margin-inline:auto}
+  .advertise-hero{background:linear-gradient(115deg,#f4f7fb 0%,#fff 64%,#fff5f5 100%);border-bottom:1px solid #e7edf3;padding:76px 0 70px}
+  .advertise-hero-inner{max-width:900px;text-align:center}
+  .eyebrow{margin:0 0 12px;color:#c8102e;font-size:11px;font-weight:900;letter-spacing:.16em;text-transform:uppercase}
+  .advertise-hero h1{max-width:850px;margin:0 auto;color:#102b4e;font-size:clamp(38px,5.5vw,64px);line-height:1.04;letter-spacing:-.04em}
+  .hero-lead{max-width:700px;margin:22px auto 28px;color:#526174;font-size:18px;line-height:1.7}
+  .advertise-button{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:15px 22px;border-radius:8px;background:#c8102e;color:#fff;text-decoration:none;font-size:14px;font-weight:850;box-shadow:0 8px 20px rgba(200,16,46,.15)}
+  .advertise-button:hover{background:#a90e27}
+  .hero-tagline{margin:22px 0 0;color:#102b4e;font-size:13px;font-weight:800;letter-spacing:.04em}
+  .section{padding-top:76px;padding-bottom:76px}
+  .section-heading{max-width:760px;margin:0 auto 34px;text-align:center}
+  .section-heading h2,.how-grid h2,.faq-inner h2,.closing-inner h2{margin:0 0 14px;color:#102b4e;font-size:clamp(30px,4vw,42px);line-height:1.1;letter-spacing:-.025em}
+  .section-heading>p:last-child,.how-grid>div>p:last-child{color:#5a6878;line-height:1.7}
+  .package-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+  .package-card{position:relative;display:flex;flex-direction:column;padding:28px 25px 24px;border:1px solid #dfe6ee;border-radius:14px;background:#fff;box-shadow:0 10px 30px rgba(16,43,78,.055)}
+  .package-featured{border:2px solid #c8102e;box-shadow:0 14px 36px rgba(16,43,78,.1)}
+  .package-label{position:absolute;top:-13px;right:18px;padding:6px 10px;border-radius:20px;background:#c8102e;color:white;font-size:9px;font-weight:900;letter-spacing:.1em}
+  .package-kicker{margin:0 0 10px;color:#c8102e;font-size:9px;font-weight:900;letter-spacing:.12em}
+  .package-card h3{margin:0;color:#102b4e;font-size:25px}
+  .package-summary{min-height:50px;color:#647184;font-size:13px;line-height:1.6}
+  .package-price{margin:16px 0;color:#102b4e;font-size:42px;font-weight:900;letter-spacing:-.04em}
+  .package-price span{font-size:11px;font-weight:600;letter-spacing:0;color:#687587}
+  .package-card ul{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+  .package-card li{position:relative;padding-left:22px;color:#34465b;font-size:13px;line-height:1.55}
+  .package-card li:before{content:'✓';position:absolute;left:0;color:#c8102e;font-weight:900}
+  .package-note{margin:20px 0;color:#697789;font-size:12px;line-height:1.6}
+  .package-cta{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:auto;padding:13px 12px;border:1px solid #102b4e;border-radius:7px;color:#102b4e;text-decoration:none;font-size:12px;font-weight:850}
+  .package-cta:hover{background:#102b4e;color:#fff}
+  .pricing-note,.policy-note{margin:22px auto 0;max-width:850px;color:#6b7280;font-size:12px;line-height:1.65;text-align:center}
+  .how-section,.faq-section{padding:72px 0;background:#f4f7fb;border-block:1px solid #e7edf3}
+  .how-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+  .steps{display:grid;gap:22px;margin:0;padding:0;list-style:none;counter-reset:step}
+  .steps li{position:relative;padding-left:54px;counter-increment:step}
+  .steps li:before{content:counter(step);position:absolute;left:0;top:0;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#102b4e;color:#fff;font-weight:900}
+  .steps strong,.steps span{display:block}
+  .steps strong{margin-bottom:5px;color:#102b4e;font-size:15px}
+  .steps span{color:#5c6979;font-size:13px;line-height:1.65}
+  .standards-panel{max-width:900px;margin:0 auto;padding:28px 32px;border:1px solid #dfe6ee;border-left:4px solid #c8102e;border-radius:10px;background:#f8fafc}
+  .standards-panel p{margin:0 0 15px;color:#394b60;font-size:14px;line-height:1.75}
+  .standards-panel p:last-child{margin-bottom:0}
+  .policy-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:1000px;margin:0 auto}
+  .policy-grid article{padding:22px 23px;border:1px solid #e1e7ee;border-radius:10px;background:#fff}
+  .policy-grid h3{margin:0 0 8px;color:#102b4e;font-size:16px}
+  .policy-grid p{margin:0;color:#59697b;font-size:13px;line-height:1.7}
+  .policy-grid a,.faq-list a{color:#b50f2b;font-weight:700}
+  .faq-inner{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+  .faq-list{display:grid;gap:10px}
+  .faq-list details{padding:17px 20px;border:1px solid #dfe6ee;border-radius:9px;background:#fff}
+  .faq-list summary{color:#102b4e;font-size:14px;font-weight:800;cursor:pointer}
+  .faq-list details p{margin:12px 0 0;color:#5c6979;font-size:13px;line-height:1.7}
+  .closing-cta{padding:58px 0;background:#102b4e}
+  .closing-inner{display:flex;align-items:center;justify-content:space-between;gap:30px}
+  .closing-inner h2{margin-bottom:8px;color:#fff}
+  .closing-inner p:not(.eyebrow){margin:0;color:#d7e0eb}
+  .closing-inner .eyebrow{color:#ff8799}
+  .closing-inner .advertise-button{flex:0 0 auto;background:#c8102e}
+  @media(max-width:850px){.package-grid{grid-template-columns:1fr;max-width:560px;margin:auto}.package-summary{min-height:0}.how-grid,.faq-inner{grid-template-columns:1fr;gap:30px}.section{padding-top:56px;padding-bottom:56px}.advertise-hero{padding:58px 0}.closing-inner{align-items:flex-start;flex-direction:column}}
+  @media(max-width:560px){.container{width:min(100% - 30px,1160px)}.advertise-hero h1{font-size:39px}.hero-lead{font-size:15px}.policy-grid{grid-template-columns:1fr}.standards-panel{padding:22px 20px}.package-card{padding:24px 20px}.closing-cta{padding:44px 0}}
+</style>
