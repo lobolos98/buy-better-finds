@@ -582,4 +582,21 @@ const links = [
 
 
 
+  /* On mobile, surface the Sunshine featured card immediately below the tagline. */
+  @media(max-width:760px){
+    .links-wrap{display:flex;flex-direction:column}
+    .featured-reel,.featured-reel-copy{display:contents}
+    .brand-lockup{order:1}
+    .tagline{order:2}
+    .sunshine-featured-card{order:3;margin:0 auto 18px!important}
+    .links-hero h1{order:4}
+    .intro{order:5}
+    .hero-actions{order:6}
+    .social-follow{order:7}
+    .featured-reel-video-grid{order:8}
+    .facebook-reel-feature{order:9}
+    .last-minute-gift-feature{order:10}
+    .latest-finds{order:11}
+  }
+
 </style>
