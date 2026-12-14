@@ -98,15 +98,11 @@ const links = [
             <a class="featured-reel-social-link" href="https://www.instagram.com/reel/Dga2r4OTGYk/" target="_blank" rel="noopener noreferrer">Watch the Reel on Instagram ↗</a>
             <p class="featured-reel-disclosure">As an Amazon Associate, Buy Better Finds earns from qualifying purchases.</p>
           </div>
-          <div class="featured-reel-embed">
-            <iframe
-              src="https://www.instagram.com/reel/Dga2r4OTGYk/embed/"
-              title="The Elf on the Shelf featured product spotlight by Buy Better Finds"
-              loading="lazy"
-              allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
-              allowfullscreen
-              referrerpolicy="strict-origin-when-cross-origin"
-            ></iframe>
+          <div class="featured-reel-video-grid" aria-label="Featured Buy Better Finds Instagram product-story videos">
+            <div class="featured-reel-embed"><iframe src="https://www.instagram.com/reel/Dga2r4OTGYk/embed/" title="The Elf on the Shelf featured Reel by Buy Better Finds" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+            <div class="featured-reel-embed"><iframe src="https://www.instagram.com/reel/Dga8Qn-Tknm/embed/" title="Buy Better Finds Instagram product story Dga8Qn-Tknm" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+            <div class="featured-reel-embed"><iframe src="https://www.instagram.com/reel/Dgpbsb0xP4i/embed/" title="Buy Better Finds Instagram product story Dgpbsb0xP4i" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+            <div class="featured-reel-embed"><iframe src="https://www.instagram.com/reel/DgxKKFmxOsh/embed/" title="Buy Better Finds Instagram product story DgxKKFmxOsh" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
           </div>
         </section>
 
@@ -455,7 +451,10 @@ const links = [
     .seasonal-feature-grid .last-minute-gift-image{position:relative;order:1;display:block;width:100%;height:270px;min-height:0}
     .seasonal-feature-grid .last-minute-gift-image img{display:block;width:100%;height:100%;min-height:0;object-fit:cover}
     .seasonal-feature-grid .featured-reel{display:flex;flex-direction:column;align-items:stretch;gap:0;min-width:0;margin:0;padding:0;overflow:hidden;border:1px solid #dce3eb;border-radius:16px;background:#fff;box-shadow:0 5px 16px #10233f08}
-    .seasonal-feature-grid .featured-reel-copy{order:0;padding:22px 24px 18px;text-align:left}
+    .seasonal-feature-grid  .featured-reel-video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:0 20px 20px;align-items:start}
+  .featured-reel-video-grid .featured-reel-embed{position:relative;width:100%;max-width:360px;justify-self:center;overflow:hidden;border:1px solid #e1e7ef;border-radius:12px;background:#111;box-shadow:0 8px 22px #10233f18;aspect-ratio:9/16}
+  .featured-reel-video-grid .featured-reel-embed iframe{display:block;width:100%;height:100%;min-height:0;border:0}
+  .featured-reel-copy{order:0;padding:22px 24px 18px;text-align:left}
     .seasonal-feature-grid .featured-reel-copy h2{margin:6px 0;color:#10233f;font-size:clamp(22px,2vw,27px)}
     .seasonal-feature-grid .featured-reel-copy p{max-width:none;margin:7px 0 13px;color:#64748b;font-size:12px;line-height:1.55}
     .seasonal-feature-grid .featured-reel-cta{padding:9px 14px;font-size:11px}
@@ -531,6 +530,7 @@ const links = [
   .disclosure{margin:20px 4px 0;color:#778394;font-size:10px;line-height:1.65;text-align:center}
   .contact{display:flex;justify-content:center;gap:10px;margin-top:11px;color:#94a3b8;font-size:10px}
   .contact a{color:#52647b;font-weight:750}
+  @media(max-width:760px){.featured-reel-video-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:0 12px 12px}}
   @media(max-width:760px){.featured-reel{grid-template-columns:1fr;gap:16px;padding:16px}.featured-reel-copy h2{font-size:24px}.featured-reel-embed{max-width:320px}}
   @media(max-width:760px){.last-minute-gift-feature{grid-template-columns:1fr}.last-minute-gift-image,.last-minute-gift-image img{min-height:170px;max-height:210px}.last-minute-gift-copy{padding:18px}.last-minute-gift-copy h2{font-size:24px}.featured-reel{grid-template-columns:1fr;gap:16px;padding:16px}.featured-reel-copy h2{font-size:24px}.featured-reel-embed{max-width:340px}}
   @media(max-width:760px){.latest-finds-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
