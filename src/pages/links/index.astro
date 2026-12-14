@@ -518,17 +518,17 @@ const links = [
 
   /* Instagram-sized seasonal feature cards */
   .seasonal-feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,360px));justify-content:center;align-items:stretch;gap:20px;margin:22px auto 28px}
-  .seasonal-feature-grid .last-minute-gift-feature,.seasonal-feature-grid .featured-reel{display:flex;width:100%;max-width:360px;height:640px;min-height:640px;box-sizing:border-box;flex-direction:column;align-items:stretch;justify-self:center;gap:0;margin:0;padding:0;overflow:hidden;border-radius:16px}
+  .seasonal-feature-grid .last-minute-gift-feature,.seasonal-feature-grid .featured-reel{display:flex;width:100%;max-width:360px;height:900px;min-height:900px;box-sizing:border-box;flex-direction:column;align-items:stretch;justify-self:center;gap:0;margin:0;padding:0;overflow:hidden;border-radius:16px}
   .seasonal-feature-grid .last-minute-gift-copy,.seasonal-feature-grid .featured-reel-copy{order:0;flex:0 0 auto;padding:18px 20px;text-align:left}
   .seasonal-feature-grid .last-minute-gift-copy h2,.seasonal-feature-grid .featured-reel-copy h2{font-size:23px}
   .seasonal-feature-grid .last-minute-gift-copy p,.seasonal-feature-grid .featured-reel-copy p{font-size:11px;line-height:1.5;margin:7px 0 11px}
   .seasonal-feature-grid .last-minute-gift-image{order:1;display:block;width:100%;height:100%;min-height:0;flex:1 1 auto}
   .seasonal-feature-grid .last-minute-gift-image img{width:100%;height:100%;min-height:0;object-fit:cover}
-  .seasonal-feature-grid .featured-reel-embed{position:relative;order:1;display:block;width:100%;max-width:none;height:auto;min-height:0;flex:1 1 auto;justify-self:stretch;overflow:hidden;border:0;border-radius:0;box-shadow:none;aspect-ratio:auto}
-  .seasonal-feature-grid .featured-reel-embed iframe{display:block;width:100%;height:100%;min-height:0;border:0}
+  .seasonal-feature-grid .featured-reel-embed{position:relative;order:1;display:block;width:100%;max-width:none;height:auto;min-height:700px;flex:1 1 auto;justify-self:stretch;overflow:hidden;border:0;border-radius:0;box-shadow:none;aspect-ratio:auto}
+  .seasonal-feature-grid .featured-reel-embed iframe{display:block;width:100%;height:100%;min-height:700px;border:0}
   @media(max-width:760px){
     .seasonal-feature-grid{grid-template-columns:minmax(0,360px);justify-content:center;gap:16px}
-    .seasonal-feature-grid .last-minute-gift-feature,.seasonal-feature-grid .featured-reel{width:100%;max-width:360px;height:640px;min-height:640px}
+    .seasonal-feature-grid .last-minute-gift-feature,.seasonal-feature-grid .featured-reel{width:100%;max-width:360px;height:900px;min-height:900px}
     .seasonal-feature-grid .last-minute-gift-copy,.seasonal-feature-grid .featured-reel-copy{padding:16px 18px}
     .seasonal-feature-grid .last-minute-gift-copy h2,.seasonal-feature-grid .featured-reel-copy h2{font-size:22px}
   }
