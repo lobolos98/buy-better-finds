@@ -89,6 +89,27 @@ const links = [
           </div>
         </div>
 
+        <section class="featured-reel" aria-labelledby="featured-reel-title">
+          <div class="featured-reel-copy">
+            <span class="link-eyebrow">THIS WEEK'S PRODUCT SPOTLIGHT</span>
+            <h2 id="featured-reel-title">The Elf on the Shelf</h2>
+            <p>Bring a little holiday magic and mischief home with this classic Christmas tradition. Watch our featured Reel, then explore the Elf on the Shelf for your own seasonal fun.</p>
+            <a class="featured-reel-cta" href="https://www.amazon.com/dp/B0GLVBWT92?tag=buybetterfi06-20" target="_blank" rel="sponsored nofollow noopener noreferrer">Explore Now ↗</a>
+            <a class="featured-reel-social-link" href="https://www.instagram.com/reel/Dga2r4OTGYk/" target="_blank" rel="noopener noreferrer">Watch the Reel on Instagram ↗</a>
+            <p class="featured-reel-disclosure">As an Amazon Associate, Buy Better Finds earns from qualifying purchases.</p>
+          </div>
+          <div class="featured-reel-embed">
+            <iframe
+              src="https://www.instagram.com/reel/Dga2r4OTGYk/embed/"
+              title="The Elf on the Shelf featured product spotlight by Buy Better Finds"
+              loading="lazy"
+              allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+              allowfullscreen
+              referrerpolicy="strict-origin-when-cross-origin"
+            ></iframe>
+          </div>
+        </section>
+
         <section class="latest-finds" id="latest-finds" aria-labelledby="latest-finds-title">
           <div class="latest-finds-heading">
             <div>
@@ -242,6 +263,19 @@ const links = [
           <a class="all-offers-link" href="/coupons/">Explore all current partner offers <span aria-hidden="true">→</span></a>
         </section>
 
+        <section class="last-minute-gift-feature" aria-labelledby="last-minute-gift-title">
+          <a class="last-minute-gift-image" href="/blog/last-minute-christmas-gifts-amazon/" aria-label="Explore five last-minute Christmas gift ideas">
+            <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=1200&q=85" alt="Thoughtfully wrapped Christmas gifts with seasonal greenery" loading="lazy" />
+            <span>HOLIDAY GIFT GUIDE</span>
+          </a>
+          <div class="last-minute-gift-copy">
+            <span class="link-eyebrow">JUST IN · CHRISTMAS 2026</span>
+            <h2 id="last-minute-gift-title">5 Last-Minute Christmas Gifts on Amazon</h2>
+            <p>Still need a gift? Explore five easy-to-gift finds, from everyday favorites and creative fun to travel essentials and portable tech.</p>
+            <a class="last-minute-gift-cta" href="/blog/last-minute-christmas-gifts-amazon/">Explore Gift Ideas →</a>
+          </div>
+        </section>
+
         <div class="social-follow" aria-label="Follow Buy Better Finds on social media">
           <span class="social-follow-label">FOLLOW BUY BETTER FINDS</span>
           <div class="social-follow-links">
@@ -264,41 +298,6 @@ const links = [
           </div>
         </div>
 
-        <div class="seasonal-feature-grid">
-        <section class="last-minute-gift-feature" aria-labelledby="last-minute-gift-title">
-          <a class="last-minute-gift-image" href="/blog/last-minute-christmas-gifts-amazon/" aria-label="Explore five last-minute Christmas gift ideas">
-            <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=1200&q=85" alt="Thoughtfully wrapped Christmas gifts with seasonal greenery" loading="lazy" />
-            <span>HOLIDAY GIFT GUIDE</span>
-          </a>
-          <div class="last-minute-gift-copy">
-            <span class="link-eyebrow">JUST IN · CHRISTMAS 2026</span>
-            <h2 id="last-minute-gift-title">5 Last-Minute Christmas Gifts on Amazon</h2>
-            <p>Still need a gift? Explore five easy-to-gift finds, from everyday favorites and creative fun to travel essentials and portable tech.</p>
-            <a class="last-minute-gift-cta" href="/blog/last-minute-christmas-gifts-amazon/">Explore Gift Ideas →</a>
-          </div>
-        </section>
-
-        <section class="featured-reel" aria-labelledby="featured-reel-title">
-          <div class="featured-reel-copy">
-            <span class="link-eyebrow">THIS WEEK'S PRODUCT SPOTLIGHT</span>
-            <h2 id="featured-reel-title">The Elf on the Shelf</h2>
-            <p>Bring a little holiday magic and mischief home with this classic Christmas tradition. Watch our featured Reel, then explore the Elf on the Shelf for your own seasonal fun.</p>
-            <a class="featured-reel-cta" href="https://www.amazon.com/dp/B0GLVBWT92?tag=buybetterfi06-20" target="_blank" rel="sponsored nofollow noopener noreferrer">Explore Now ↗</a>
-            <a class="featured-reel-social-link" href="https://www.instagram.com/reel/Dga2r4OTGYk/" target="_blank" rel="noopener noreferrer">Watch the Reel on Instagram ↗</a>
-            <p class="featured-reel-disclosure">As an Amazon Associate, Buy Better Finds earns from qualifying purchases.</p>
-          </div>
-          <div class="featured-reel-embed">
-            <iframe
-              src="https://www.instagram.com/reel/Dga2r4OTGYk/embed/"
-              title="The Elf on the Shelf featured product spotlight by Buy Better Finds"
-              loading="lazy"
-              allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
-              allowfullscreen
-              referrerpolicy="strict-origin-when-cross-origin"
-            ></iframe>
-          </div>
-        </section>
-        </div>
       </div>
     </section>
 
@@ -474,7 +473,7 @@ const links = [
   .last-minute-gift-copy p{max-width:490px;margin:0 0 15px;color:#64748b;font-size:12px;line-height:1.65}
   .last-minute-gift-cta{display:inline-flex;align-items:center;padding:10px 15px;border-radius:7px;background:#c8102e;color:#fff;font-size:11px;font-weight:900;box-shadow:0 3px 9px #c8102e20}
   .last-minute-gift-cta:hover{background:#a90d27}
-  .featured-reel{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,360px);align-items:center;gap:24px;margin:0 0 28px;padding:22px;border:1px solid #dce3eb;border-radius:15px;background:linear-gradient(145deg,#fff 0%,#f8fafc 100%);box-shadow:0 5px 16px #10233f08}
+  .featured-reel{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,320px);align-items:center;gap:24px;margin:22px 0 28px;padding:22px;border:1px solid #dce3eb;border-radius:15px;background:linear-gradient(145deg,#fff 0%,#f8fafc 100%);box-shadow:0 5px 16px #10233f08}
   .featured-reel-copy h2{margin:6px 0;color:#10233f;font-size:27px;line-height:1.15;letter-spacing:-.025em}
   .featured-reel-copy p{max-width:470px;margin:8px 0 15px;color:#64748b;font-size:12px;line-height:1.65}
   .featured-reel-cta{display:inline-flex;align-items:center;padding:10px 16px;border-radius:7px;background:#c8102e;color:#fff;font-size:12px;font-weight:900;box-shadow:0 3px 9px #c8102e25;transition:transform .18s ease,background .18s ease}
@@ -533,6 +532,7 @@ const links = [
   .disclosure{margin:20px 4px 0;color:#778394;font-size:10px;line-height:1.65;text-align:center}
   .contact{display:flex;justify-content:center;gap:10px;margin-top:11px;color:#94a3b8;font-size:10px}
   .contact a{color:#52647b;font-weight:750}
+  @media(max-width:760px){.featured-reel{grid-template-columns:1fr;gap:16px;padding:16px}.featured-reel-copy h2{font-size:24px}.featured-reel-embed{max-width:320px}}
   @media(max-width:760px){.last-minute-gift-feature{grid-template-columns:1fr}.last-minute-gift-image,.last-minute-gift-image img{min-height:170px;max-height:210px}.last-minute-gift-copy{padding:18px}.last-minute-gift-copy h2{font-size:24px}.featured-reel{grid-template-columns:1fr;gap:16px;padding:16px}.featured-reel-copy h2{font-size:24px}.featured-reel-embed{max-width:340px}}
   @media(max-width:760px){.latest-finds-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
   @media(max-width:600px){.latest-finds-grid{grid-template-columns:1fr}.latest-finds{padding:15px}.latest-finds-heading{align-items:flex-start;flex-direction:column;gap:9px}.latest-finds-heading h2{font-size:24px}.latest-find-image{aspect-ratio:16/9}.latest-find-copy{padding:14px}.latest-find-copy h3{font-size:16px}.latest-find-copy p{font-size:11px}}
@@ -542,21 +542,6 @@ const links = [
   @media(max-width:480px){.brand-shortcut-list a{min-height:170px}.brand-image{height:82px}.edit-link{align-items:flex-start;flex-direction:column;gap:7px}.links-hero{padding:38px 0 32px}.links-hero h1{font-size:36px}.intro{font-size:14px}.hero-actions{flex-direction:column;align-items:stretch;padding:0 8px}.hero-button{width:100%;box-sizing:border-box}.link-card{padding:14px 12px;gap:11px}.link-visual{flex-basis:43px;width:43px;height:43px;font-size:23px}.link-card strong{font-size:15px}.link-description{font-size:11px}.link-arrow{font-size:19px}.brand-shortcuts{padding:15px}.brand-shortcut-list{gap:7px}.brand-shortcut-list a{min-height:135px;padding:10px}.site-link{gap:9px;padding:12px}.site-link>div span{font-size:9px}.site-link>a{font-size:10px}}
   @media(prefers-reduced-motion:reduce){.link-card{transition:none}.link-card:hover{transform:none}}
 
-  /* Instagram-sized seasonal feature cards */
-  .seasonal-feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,360px));justify-content:center;align-items:stretch;gap:20px;margin:22px auto 28px}
-  .seasonal-feature-grid .last-minute-gift-feature,.seasonal-feature-grid .featured-reel{display:flex;width:100%;max-width:360px;height:900px;min-height:900px;box-sizing:border-box;flex-direction:column;align-items:stretch;justify-self:center;gap:0;margin:0;padding:0;overflow:hidden;border-radius:16px}
-  .seasonal-feature-grid .last-minute-gift-copy,.seasonal-feature-grid .featured-reel-copy{order:0;flex:0 0 auto;padding:18px 20px;text-align:left}
-  .seasonal-feature-grid .last-minute-gift-copy h2,.seasonal-feature-grid .featured-reel-copy h2{font-size:23px}
-  .seasonal-feature-grid .last-minute-gift-copy p,.seasonal-feature-grid .featured-reel-copy p{font-size:11px;line-height:1.5;margin:7px 0 11px}
-  .seasonal-feature-grid .last-minute-gift-image{order:1;display:block;width:100%;height:100%;min-height:0;flex:1 1 auto}
-  .seasonal-feature-grid .last-minute-gift-image img{width:100%;height:100%;min-height:0;object-fit:cover}
-  .seasonal-feature-grid .featured-reel-embed{position:relative;order:1;display:block;width:100%;max-width:none;height:auto;min-height:700px;flex:1 1 auto;justify-self:stretch;overflow:hidden;border:0;border-radius:0;box-shadow:none;aspect-ratio:auto}
-  .seasonal-feature-grid .featured-reel-embed iframe{display:block;width:100%;height:100%;min-height:700px;border:0}
-  @media(max-width:760px){
-    .seasonal-feature-grid{grid-template-columns:minmax(0,360px);justify-content:center;gap:16px}
-    .seasonal-feature-grid .last-minute-gift-feature,.seasonal-feature-grid .featured-reel{width:100%;max-width:360px;height:900px;min-height:900px}
-    .seasonal-feature-grid .last-minute-gift-copy,.seasonal-feature-grid .featured-reel-copy{padding:16px 18px}
-    .seasonal-feature-grid .last-minute-gift-copy h2,.seasonal-feature-grid .featured-reel-copy h2{font-size:22px}
-  }
+
 
 </style>
