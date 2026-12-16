@@ -119,9 +119,9 @@ const affiliateLink = 'https://www.awin1.com/cread.php?awinmid=91941&awinaffid=3
 .oufer-store-status{margin:0 0 15px;color:#68717a;font:.78rem/1.5 Arial,Helvetica,sans-serif}
 .oufer-product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch;gap:20px}
 .oufer-product-card{display:flex;min-width:0;height:100%;flex-direction:column;overflow:hidden;border:1px solid #e8e3dc;background:#fff;box-sizing:border-box}
-.oufer-product-image{position:relative;display:block;width:100%;aspect-ratio:1/1;overflow:hidden;background:#f7f5f1;box-sizing:border-box}
-.oufer-product-image img{position:absolute;inset:12%;display:block;width:76%;height:76%;max-width:76%;max-height:76%;object-fit:contain;object-position:center;transition:transform .25s ease}
-.oufer-product-card:hover .oufer-product-image img{transform:scale(1.025)}
+.oufer-product-image{display:grid!important;place-items:center;width:100%;aspect-ratio:1/1;overflow:hidden;background:#f7f5f1;box-sizing:border-box}
+.oufer-product-image img{position:static!important;display:block!important;width:auto!important;height:auto!important;max-width:72%!important;max-height:72%!important;object-fit:contain!important;object-position:center!important;margin:0!important;padding:0!important;transform:none!important}
+.oufer-product-card:hover .oufer-product-image img{transform:none!important}
 .oufer-product-info{display:flex;flex:1;flex-direction:column;align-items:stretch;padding:14px}
 .oufer-product-info h3{display:-webkit-box;min-height:2.7em;overflow:hidden;margin:0 0 10px;color:#142b45;font:600 .94rem/1.35 Georgia,'Times New Roman',serif;-webkit-box-orient:vertical;-webkit-line-clamp:2}
 .oufer-product-info h3 a{color:inherit;text-decoration:none}
