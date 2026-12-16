@@ -1,8 +1,10 @@
 const COLLECTION_URL = 'https://www.ouferbodyjewelry.com/collections/best-sellers/products.json?limit=100';
 
-function toNumber(value) {
+function toMoney(value) {
   const parsed = Number.parseFloat(value);
-  return Number.isFinite(parsed) ? parsed : null;
+  if (!Number.isFinite(parsed)) return null;
+  // Shopify's Ajax collection JSON commonly expresses prices in cents.
+  return Number.isInteger(parsed) && parsed >= 100 ? parsed / 100 : parsed;
 }
 
 function makeAffiliateUrl(handle) {
@@ -36,10 +38,10 @@ export async function onRequestGet() {
       .filter((product) => product && product.handle && product.available !== false)
       .map((product) => {
         const variants = Array.isArray(product.variants) ? product.variants : [];
-        const variantPrices = variants.map((variant) => toNumber(variant.price)).filter((price) => price !== null);
-        const priceMin = toNumber(product.price_min) ?? (variantPrices.length ? Math.min(...variantPrices) : toNumber(variants[0]?.price));
-        const priceMax = toNumber(product.price_max) ?? (variantPrices.length ? Math.max(...variantPrices) : priceMin);
-        const compareAt = toNumber(product.compare_at_price_max) ?? toNumber(variants[0]?.compare_at_price);
+        const variantPrices = variants.map((variant) => toMoney(variant.price)).filter((price) => price !== null);
+        const priceMin = toMoney(product.price_min) ?? (variantPrices.length ? Math.min(...variantPrices) : toMoney(variants[0]?.price));
+        const priceMax = toMoney(product.price_max) ?? (variantPrices.length ? Math.max(...variantPrices) : priceMin);
+        const compareAt = toMoney(product.compare_at_price_max) ?? toMoney(variants[0]?.compare_at_price);
         const rawImage = product.featured_image || product.image?.src || product.images?.[0]?.src || product.images?.[0];
         const image = typeof rawImage === 'string' ? rawImage : rawImage?.src;
 
