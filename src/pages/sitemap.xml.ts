@@ -92,7 +92,8 @@ const blogPages = [
   'triple-bristle-sonic-toothbrush',
   'prunus-j999-retro-speaker',
   'sunshine-tienda-style-accessories',
-  'oufer-body-jewelry'
+  'oufer-body-jewelry',
+  'luvme-hair-wig-guide'
 ].map((slug) => `/blog/${slug}/`);
 
 const configuredGuidePages = Object.keys(guideConfig).map((slug) => `/guides/${slug}/`);
