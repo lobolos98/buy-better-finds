@@ -91,7 +91,8 @@ const blogPages = [
   'silver-brush-paintbrushes-compared',
   'triple-bristle-sonic-toothbrush',
   'prunus-j999-retro-speaker',
-  'sunshine-tienda-style-accessories'
+  'sunshine-tienda-style-accessories',
+  'oufer-body-jewelry'
 ].map((slug) => `/blog/${slug}/`);
 
 const configuredGuidePages = Object.keys(guideConfig).map((slug) => `/guides/${slug}/`);
