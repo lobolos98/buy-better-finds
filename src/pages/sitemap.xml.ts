@@ -93,6 +93,7 @@ const blogPages = [
   'prunus-j999-retro-speaker',
   'sunshine-tienda-style-accessories',
   'oufer-body-jewelry',
+  'rara-rta-cabinets-kitchen-closet-guide',
   'luvme-hair-wig-guide'
 ].map((slug) => `/blog/${slug}/`);
 
