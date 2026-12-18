@@ -4,6 +4,7 @@ const title = 'OUFER Body Jewelry: Titanium Nose Rings, Cartilage Earrings & Mor
 const description = 'Explore OUFER body jewelry, from titanium nose rings and cartilage earrings to septum rings and 14K gold designs. See what to compare before buying.';
 const heroImage = 'https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1800&q=85';
 const affiliateLink = 'https://www.awin1.com/cread.php?awinmid=91941&awinaffid=3119041';
+const christmasAffiliateLink = 'https://www.awin1.com/cread.php?awinmid=91941&awinaffid=3119041&ued=https%3A%2F%2Fwww.ouferbodyjewelry.com%2Fcollections%2Fchristmas-body-piercing-jewelry';
 ---
 <BlogArticleLayout title={title} description={description} image={heroImage} imageAlt="Close-up editorial photograph of delicate gold jewelry" category="STYLE & ACCESSORIES" readingTime="5 MIN READ" dek="From everyday titanium studs to statement septum rings and 14K gold designs, explore the styles and shopping details that make body jewelry a personal choice." related={[{title:'Explore more style and accessories stories',href:'/blog/'},{title:'Browse lifestyle finds',href:'/categories/lifestyle/'}]}>
   <a slot="contents" href="#styles">Styles to explore</a>
@@ -13,6 +14,15 @@ const affiliateLink = 'https://www.awin1.com/cread.php?awinmid=91941&awinaffid=3
   <p>Body jewelry is a small detail that can make a look feel distinctly yours. A minimal nose hoop, a sparkling cartilage stud or a more expressive septum ring can add personality without changing your entire outfit.</p>
   <p><strong>OUFER Body Jewelry</strong> offers a broad selection of piercing jewelry in different styles, finishes and materials. Its catalog includes nose and septum rings, cartilage and helix earrings, belly button rings, eyebrow jewelry and more. Here is a closer look at what you can browse and what to check before choosing a piece.</p>
   <div class="tip-card"><span>THE STYLE EDIT</span><p>Explore the <a href={affiliateLink} target="_blank" rel="sponsored nofollow noopener noreferrer">OUFER Body Jewelry collection</a> and compare the exact design, material and size listed for each item.</p></div>
+  <section class="oufer-christmas-banner" aria-label="OUFER Christmas body piercing jewelry">
+    <div class="oufer-christmas-copy">
+      <span class="oufer-christmas-kicker">THE HOLIDAY STYLE EDIT · OUFER</span>
+      <h2>Give Your Look a Little Christmas Sparkle</h2>
+      <p>Discover festive body piercing jewelry and seasonal styles from OUFER.</p>
+      <a href={christmasAffiliateLink} target="_blank" rel="sponsored nofollow noopener noreferrer">Shop Christmas Jewelry <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="oufer-christmas-art" aria-hidden="true"><span>✦</span><strong>HOLIDAY<br/>SPARKLE</strong><span>✧</span></div>
+  </section>
   <section class="oufer-store" id="oufer-mini-store" aria-labelledby="oufer-store-title">
     <div class="oufer-store-heading">
       <div><p class="oufer-store-kicker">THE BUY BETTER FINDS MINI STORE</p><h2 id="oufer-store-title">OUFER Best Sellers</h2><p>Browse current best-selling styles from OUFER. Product listings refresh automatically from the retailer's collection.</p></div>
@@ -106,6 +116,20 @@ const affiliateLink = 'https://www.awin1.com/cread.php?awinmid=91941&awinaffid=3
 .product-check{font-size:.78rem!important;color:#68717a}
 .product-cta{display:inline-block;margin-top:3px;padding:11px 14px;background:#c8102e;color:#fff;text-decoration:none;font-size:.72rem;font-weight:800}
 @media(max-width:650px){.product-feature{grid-template-columns:minmax(0,1fr);gap:15px}.product-feature img{aspect-ratio:4/3}.product-feature h3{font-size:1.25rem}}.product-image-copy strong{font-size:1.8rem}.product-image-copy{padding:20px}}
+
+
+.oufer-christmas-banner{position:relative;display:flex;align-items:center;justify-content:space-between;gap:24px;max-width:100%;box-sizing:border-box;overflow:hidden;margin:30px 0 38px;padding:clamp(25px,4vw,42px);background:linear-gradient(115deg,#102a43 0%,#173b55 58%,#7b1e32 100%);color:#fff;font-family:Arial,Helvetica,sans-serif}
+.oufer-christmas-copy{position:relative;z-index:1;max-width:650px}
+.oufer-christmas-kicker{display:block;margin:0 0 12px;color:#f3d9a4;font-size:.65rem;font-weight:800;letter-spacing:.17em}
+.oufer-christmas-copy h2{margin:0 0 10px;color:#fff;font:600 clamp(1.65rem,3.4vw,2.45rem)/1.12 Georgia,'Times New Roman',serif}
+.oufer-christmas-copy p{margin:0 0 20px;color:#f2f3f5;font-size:.9rem;line-height:1.6}
+.oufer-christmas-copy>a{display:inline-flex;align-items:center;gap:9px;min-height:43px;box-sizing:border-box;padding:12px 17px;background:#c8102e;color:#fff!important;text-decoration:none!important;font-size:.72rem;font-weight:800;letter-spacing:.04em;transition:background .2s ease}
+.oufer-christmas-copy>a:hover{background:#a80d26}
+.oufer-christmas-art{display:flex;flex:0 0 155px;flex-direction:column;align-items:center;justify-content:center;gap:8px;width:155px;height:155px;border:1px solid rgba(255,255,255,.32);border-radius:50%;color:#f3d9a4;text-align:center;transform:rotate(7deg)}
+.oufer-christmas-art strong{font:700 .9rem/1.25 Georgia,'Times New Roman',serif;letter-spacing:.13em}
+.oufer-christmas-art span{font-size:1.5rem}
+@media(max-width:600px){.oufer-christmas-banner{gap:10px;margin:25px 0 32px;padding:24px 19px}.oufer-christmas-copy{min-width:0}.oufer-christmas-kicker{font-size:.56rem;letter-spacing:.12em}.oufer-christmas-copy h2{font-size:1.55rem}.oufer-christmas-copy p{font-size:.8rem;margin-bottom:15px}.oufer-christmas-copy>a{min-height:40px;padding:10px 12px;font-size:.65rem}.oufer-christmas-art{flex:0 0 86px;width:86px;height:86px;gap:4px}.oufer-christmas-art strong{font-size:.55rem}.oufer-christmas-art span{font-size:1rem}}
+@media(max-width:360px){.oufer-christmas-art{display:none}}
 
 .oufer-store{width:100%;max-width:100%;box-sizing:border-box;margin:42px 0 48px;padding:30px 0;border-top:1px solid #e4ddd3;border-bottom:1px solid #e4ddd3;font-family:Arial,Helvetica,sans-serif}
 .oufer-store-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin:0 0 24px}
