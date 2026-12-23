@@ -94,9 +94,9 @@ const structuredData = {
 .brand-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .brand-card{overflow:hidden;display:flex;flex-direction:column;min-width:0;border:1px solid #e3e8ef;border-radius:14px;background:#fff;box-shadow:0 5px 18px rgba(16,35,63,.045);transition:transform .18s ease,box-shadow .18s ease}
 .brand-card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(16,35,63,.10)}
-.brand-card-image{position:relative;display:block;aspect-ratio:16/10;overflow:hidden;background:#f3f5f8}
-.brand-card-image img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .25s ease}
-.brand-card:hover .brand-card-image img{transform:scale(1.035)}
+.brand-card-image{position:relative;display:flex;align-items:center;justify-content:center;aspect-ratio:16/10;overflow:hidden;background:#f7f8fa;padding:12px;box-sizing:border-box}
+.brand-card-image img{width:100%;height:100%;display:block;object-fit:contain;object-position:center;transition:transform .25s ease}
+.brand-card:hover .brand-card-image img{transform:scale(1.02)}
 .image-arrow{position:absolute;right:13px;bottom:13px;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#fff;color:#14233b;font-size:18px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
 .brand-card-copy{display:flex;flex:1;flex-direction:column;align-items:flex-start;padding:20px}
 .brand-category{margin:0 0 8px;color:#b42332;font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase}
