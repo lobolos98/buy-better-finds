@@ -1,0 +1,58 @@
+---
+import BrandSpotlight from '../../components/BrandSpotlight.astro';
+import { meowantAffiliate, meowantProducts } from '../../data/meowant-products.js';
+
+const brandName = 'MeoWant';
+const brandUrl = 'https://meowant.com/';
+const allProductsUrl = 'https://meowant.com/collections/all-products-1';
+const title = 'MeoWant Brand Guide: Smart Litter Boxes, Feeders & Pet Essentials | Buy Better Finds';
+const description = 'Explore MeoWant pet products, including self-cleaning litter boxes, automatic wet-food feeders, water fountains, GPS dog fencing and litter-box accessories.';
+const heroImage = meowantProducts.find((product) => product.slug === 'meowant-sc10-open-top-self-cleaning-litter-box').image;
+const intro = 'MeoWant offers connected pet-care products for cat and dog households, including automatic litter boxes, feeding and hydration products, a GPS dog fence and litter-box accessories. This guide organizes the range and highlights practical details to compare before ordering.';
+const categories = [
+  { label: '01 / LITTER BOXES', title: 'Self-cleaning litter boxes', description: 'Compare enclosed and open-top designs, interior space, entry height and waste capacity.', image: meowantProducts[0].image, alt: meowantProducts[0].alt, url: meowantProducts[0].url },
+  { label: '02 / HYDRATION', title: 'Pet water fountain', description: 'Review the DF03 water-separation design and its sensor and timed refresh modes.', image: meowantProducts[5].image, alt: meowantProducts[5].alt, url: meowantProducts[5].url },
+  { label: '03 / FEEDING', title: 'Automatic wet-food feeder', description: 'Compare cooling, pre-meal warming, schedules and bowl configuration.', image: meowantProducts[6].image, alt: meowantProducts[6].alt, url: meowantProducts[6].url },
+  { label: '04 / DOG SAFETY', title: 'GPS wireless dog fence', description: 'Check boundary setup, collar fit, training requirements and safe-use instructions.', image: meowantProducts[7].image, alt: meowantProducts[7].alt, url: meowantProducts[7].url },
+  { label: '05 / ACCESSORIES', title: 'Litter-box care accessories', description: 'Browse compatible liners and odor-control products for supported models.', image: meowantProducts[8].image, alt: meowantProducts[8].alt, url: meowantProducts[8].url }
+];
+const offers = [
+  { type: 'RETAILER PROMOTIONS', title: 'Check current MeoWant offers', details: 'Promotions, bundles and product availability can change. Review the retailer’s live storefront and checkout terms before ordering.', url: brandUrl, button: 'View current offers' }
+];
+const highlights = [
+  { title: 'Compare open and enclosed litter boxes', text: 'The SC10 and SC11 use open-top formats, while other models offer enclosed designs. Consider your cat’s preferences, entry needs and available floor space.' },
+  { title: 'Check fit and capacity', text: 'Review the exact model’s dimensions, entry height, cat weight guidance, waste drawer capacity and recommended number of cats.' },
+  { title: 'Plan for cleaning and replacement supplies', text: 'Automatic equipment still needs routine cleaning. Check which liners, pads, deodorizing accessories and replacement parts fit the model you choose.' },
+  { title: 'Understand connected features', text: 'For app-enabled products, verify Wi-Fi requirements, supported app features, power needs and what happens during an internet or power interruption.' }
+];
+const faqs = [
+  { question: 'What kinds of pet products does MeoWant sell?', answer: 'The current US storefront includes self-cleaning cat litter boxes, a pet water fountain, an automatic wet-food feeder, a GPS wireless dog fence and litter-box accessories.' },
+  { question: 'How should I compare MeoWant litter boxes?', answer: 'Start with open versus enclosed design, interior dimensions, entry height, waste-bin capacity, supported cat size, cleaning steps and the app features available on the exact model.' },
+  { question: 'Does MeoWant sell products for dogs?', answer: 'Yes. The MW-WR01 GPS wireless dog fence is listed for dogs. Review the product’s fit, training and safety instructions carefully before use.' },
+  { question: 'Are prices and promotions fixed?', answer: 'No. Retail prices, discounts, product availability and bundles can change. Confirm current details on the retailer’s product page and at checkout.' }
+];
+const products = meowantProducts.map((product) => ({ ...product, price: 'Check price', priceValue: 0 }));
+---
+<BrandSpotlight
+  brandName={brandName}
+  brandLogo="https://meowant.com/cdn/shop/files/LOGO_a1a90f91-e645-4733-a95b-e0999a536ab2.png?v=1688985615&width=400"
+  brandUrl={brandUrl}
+  title={title}
+  description={description}
+  heroImage={heroImage}
+  heroAlt="MeoWant self-cleaning litter box for cats"
+  intro={intro}
+  affiliateFor={meowantAffiliate}
+  offers={offers}
+  categories={categories}
+  products={products}
+  highlights={highlights}
+  faqs={faqs}
+  related={[
+    { title: 'Read the MeoWant smart pet essentials guide', url: '/blog/smart-pet-essentials-meowant/' },
+    { title: 'Browse the Pet Care category', url: '/categories/pet-care/' }
+  ]}
+  lastVerified="December 23, 2026"
+  storefrontIntro="Compare ten MeoWant products across litter boxes, feeding, hydration, dog safety and accessories. Product details are based on retailer listings."
+  allProductsUrl={allProductsUrl}
+/>

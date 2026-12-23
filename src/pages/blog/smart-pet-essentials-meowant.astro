@@ -1,0 +1,80 @@
+---
+import BlogArticleLayout from '../../layouts/BlogArticleLayout.astro';
+import { meowantAffiliate, meowantProducts } from '../../data/meowant-products.js';
+
+const title = 'MeoWant Pet Products: Smart Litter Boxes, Feeders & Fountains | Buy Better Finds';
+const description = 'Explore MeoWant smart pet-care products, including self-cleaning litter boxes, a wet-food feeder, a water fountain and a GPS dog fence. Learn what to compare before buying.';
+const hero = meowantProducts.find((product) => product.slug === 'meowant-sc10-open-top-self-cleaning-litter-box');
+const find = (slug) => meowantProducts.find((product) => product.slug === slug);
+const sc10 = find('meowant-sc10-open-top-self-cleaning-litter-box');
+const sc09 = find('meowant-sc09-self-cleaning-litter-box');
+const df03 = find('meowant-df03-water-fountain');
+const pf06 = find('meowant-pf06-wet-food-feeder');
+const wr01 = find('meowant-wr01-gps-dog-fence');
+---
+<BlogArticleLayout
+  title={title}
+  description={description}
+  image={hero.image}
+  imageAlt={hero.alt}
+  category="PET CARE"
+  readingTime="6 MIN READ"
+  dek="From automatic litter care to scheduled feeding and fresh-water systems, MeoWant’s range brings several smart-pet product types together. Here are the features and practical details worth comparing."
+  related={[
+    { title: 'Explore the MeoWant brand guide and product collection', href: '/brands/meowant/' },
+    { title: 'Browse all Pet Care finds', href: '/categories/pet-care/' }
+  ]}
+  affiliateDisclosure="Buy Better Finds may earn a commission from qualifying purchases made through Awin affiliate links, at no additional cost to you."
+>
+  <a slot="contents" href="#litter">Automatic litter boxes</a>
+  <a slot="contents" href="#feeding">Feeding and hydration</a>
+  <a slot="contents" href="#dog-safety">Dog safety technology</a>
+  <a slot="contents" href="#checklist">What to compare before buying</a>
+
+  <p>Pet-care technology can make daily routines more convenient, but the right choice depends on the animal, the home and the amount of upkeep an owner is comfortable managing. MeoWant’s current US storefront includes automatic litter boxes, a wet-food feeder, a water fountain, a GPS dog fence and practical litter-box accessories.</p>
+  <p>This guide looks at several product types and the details worth checking before you shop. It is based on publicly available retailer descriptions and product information; Buy Better Finds has not hands-on tested these products.</p>
+
+  <div class="tip-card"><span>THE PET CARE EDIT</span><p>Explore the <a href={meowantAffiliate('https://meowant.com/')} target="_blank" rel="sponsored nofollow noopener noreferrer">MeoWant storefront</a>, or browse our <a href="/brands/meowant/">MeoWant brand guide</a> for a ten-product overview.</p></div>
+
+  <h2 id="litter">Automatic litter boxes: compare the design first</h2>
+  <p>MeoWant’s litter-box lineup includes both open-top and enclosed formats. That difference may matter as much as the connected features: some cats prefer a more open space, while others may be comfortable with an enclosed unit. Measure the available floor area and compare the entrance, interior dimensions and waste drawer before deciding.</p>
+  <figure class="pet-blog-pick">
+    <a href={meowantAffiliate(sc10.url)} target="_blank" rel="sponsored nofollow noopener noreferrer"><img src={sc10.image} alt={sc10.alt} loading="lazy" /></a>
+    <figcaption><strong>MW-SC10 Open-Top Self-Cleaning Litter Box</strong><span>The retailer lists a 72L litter area, app control and an 11.9L waste drawer. Check the current listing for model dimensions and safety details.</span><a href={meowantAffiliate(sc10.url)} target="_blank" rel="sponsored nofollow noopener noreferrer">Check the MW-SC10 listing ↗</a></figcaption>
+  </figure>
+  <p>The <a href={meowantAffiliate(sc09.url)} target="_blank" rel="sponsored nofollow noopener noreferrer">MW-SC09 enclosed litter box</a> is another option to compare, particularly if you are looking for a larger enclosed interior. Review the stated size and cat-weight guidance, and consider whether your cat is comfortable entering an enclosed space.</p>
+
+  <h2 id="feeding">Feeding and hydration: match the product to your routine</h2>
+  <p>Automatic feeders are not all designed for the same food or schedule. The <a href={meowantAffiliate(pf06.url)} target="_blank" rel="sponsored nofollow noopener noreferrer">MW-PF06 wet-food feeder</a> is listed with active cooling and pre-meal warming features. Check its meal capacity, timing options, cleaning requirements and power needs, especially if you are comparing it with a dry-food dispenser.</p>
+  <figure class="pet-blog-pick">
+    <a href={meowantAffiliate(df03.url)} target="_blank" rel="sponsored nofollow noopener noreferrer"><img src={df03.image} alt={df03.alt} loading="lazy" /></a>
+    <figcaption><strong>DF03 Water Separation Fountain</strong><span>The retailer describes separate clean-water and wastewater chambers with sensor and timed refresh modes. Check cleaning steps and the current operating specifications.</span><a href={meowantAffiliate(df03.url)} target="_blank" rel="sponsored nofollow noopener noreferrer">Check the DF03 listing ↗</a></figcaption>
+  </figure>
+  <p>For a water fountain, consider how easily the reservoir and drinking surfaces can be cleaned, whether filters or replacement parts are needed, and how the unit is powered. Regular cleaning remains important for pet bowls and fountains; follow the product’s care instructions.</p>
+
+  <h2 id="dog-safety">Dog safety technology: understand the setup</h2>
+  <figure class="pet-blog-pick">
+    <a href={meowantAffiliate(wr01.url)} target="_blank" rel="sponsored nofollow noopener noreferrer"><img src={wr01.image} alt={wr01.alt} loading="lazy" /></a>
+    <figcaption><strong>MW-WR01 GPS Wireless Dog Fence</strong><span>A GPS-based virtual-boundary product with a collar and handheld remote. Review fit, boundary setup, training and safe-use guidance before considering this type of system.</span><a href={meowantAffiliate(wr01.url)} target="_blank" rel="sponsored nofollow noopener noreferrer">Check the MW-WR01 listing ↗</a></figcaption>
+  </figure>
+  <p>A GPS boundary system requires more than choosing a device. Read the operating-area limitations, collar sizing, charging instructions and training guidance. A virtual boundary should not replace supervision or a secure physical barrier where one is needed.</p>
+
+  <h2 id="checklist">What to compare before buying</h2>
+  <ul>
+    <li><strong>Fit and dimensions:</strong> Check your pet’s size, the product’s entry or collar measurements and the space available in your home.</li>
+    <li><strong>Daily maintenance:</strong> Review how the product is cleaned, emptied, refilled and maintained.</li>
+    <li><strong>Ongoing supplies:</strong> Check whether liners, filters, gel refills or replacement parts are required and confirm compatibility.</li>
+    <li><strong>Power and connectivity:</strong> Verify Wi-Fi, app, battery and backup-power requirements before relying on connected features.</li>
+    <li><strong>Current retailer terms:</strong> Check live pricing, shipping, warranty, returns and promotional eligibility on the exact product page.</li>
+  </ul>
+  <div class="tip-card"><span>SMARTER SHOPPING</span><p>Browse all ten products in the <a href="/brands/meowant/">MeoWant brand guide</a>, then compare the model-specific details on the retailer’s product page before ordering.</p></div>
+  <p class="closing-note">The best pet-care product is the one that suits your animal and your routine. A careful check of dimensions, cleaning needs and ongoing supplies can help narrow the shortlist before you buy.</p>
+</BlogArticleLayout>
+
+<style>
+.pet-blog-pick{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:18px;align-items:center;margin:26px 0;padding:16px;background:#f0e9df}
+.pet-blog-pick>a{display:block;background:#fff}.pet-blog-pick img{display:block;width:100%;height:180px;object-fit:contain;padding:10px}
+.pet-blog-pick figcaption{display:flex;flex-direction:column;gap:8px;font-family:Arial,Helvetica,sans-serif;font-size:.82rem;line-height:1.6;color:#58616a}
+.pet-blog-pick figcaption strong{color:#142b45;font-size:.95rem}.pet-blog-pick figcaption a{color:#c8102e;font-size:.76rem;font-weight:800;text-decoration:none}
+@media(max-width:600px){.pet-blog-pick{grid-template-columns:1fr}.pet-blog-pick img{height:190px}}
+</style>
