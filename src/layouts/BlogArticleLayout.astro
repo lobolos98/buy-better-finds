@@ -1,7 +1,7 @@
 ---
 import BaseLayout from './BaseLayout.astro';
 import ShareArticle from '../components/ShareArticle.astro';
-const {title, description, image, imageAlt, category='SHOPPING ADVICE', readingTime='5 MIN READ', dek, heroCtaUrl, heroCtaLabel, related=[], affiliateDisclosure='As an Amazon Associate, Buy Better Finds earns from qualifying purchases.'} = Astro.props;
+const {title, description, image, imageAlt, category='SHOPPING ADVICE', readingTime='5 MIN READ', dek, heroCtaUrl, heroCtaLabel, hideHeroImage=false, related=[], affiliateDisclosure='As an Amazon Associate, Buy Better Finds earns from qualifying purchases.'} = Astro.props;
 ---
 <BaseLayout title={title} description={description} image={image} imageAlt={imageAlt}>
   <div class="journal-page">
@@ -15,7 +15,7 @@ const {title, description, image, imageAlt, category='SHOPPING ADVICE', readingT
         {heroCtaUrl && heroCtaLabel && <a class="story-hero-cta" href={heroCtaUrl} target="_blank" rel="sponsored nofollow noopener noreferrer">{heroCtaLabel} <span aria-hidden="true">↗</span></a>}
         <div class="byline"><span class="byline-mark">BBF</span><span>THE FINDS EDIT <small>Practical ideas for shopping smarter</small></span><span class="read-time">{readingTime}</span></div>
       </header>
-      {image && <figure class="hero-photo"><img src={image} alt={imageAlt || title} fetchpriority="high" /><figcaption><slot name="caption" /></figcaption></figure>}
+      {image && !hideHeroImage && <figure class="hero-photo"><img src={image} alt={imageAlt || title} fetchpriority="high" /><figcaption><slot name="caption" /></figcaption></figure>}
       <div class="share-top"><ShareArticle title={title} image={image} /></div>
       <div class="story-layout">
         <aside class="story-aside"><p>IN THIS STORY</p><slot name="contents" /><div class="aside-note">THE FINDS EDIT<span>Ideas first. Smarter shopping always.</span></div></aside>
