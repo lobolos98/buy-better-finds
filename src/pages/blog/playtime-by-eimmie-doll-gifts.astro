@@ -15,6 +15,7 @@ const bundleUrl = 'https://playtimebyeimmie.com/products/dress-up-essentials';
   description={description}
   image={heroImage}
   imageAlt="Playtime by Eimmie 18-inch doll outfit and accessories"
+  hideHeroImage={true}
   category="TOYS & GAMES"
   readingTime="5 MIN READ"
   dek="From themed outfits and matching child-and-doll looks to miniature furniture and pretend-play scenes, these ideas add new ways to build stories around 18-inch dolls."
@@ -28,6 +29,21 @@ const bundleUrl = 'https://playtimebyeimmie.com/products/dress-up-essentials';
   <a slot="contents" href="#outfits">Outfits and matching sets</a>
   <a slot="contents" href="#playsets">Furniture and pretend-play sets</a>
   <a slot="contents" href="#shopping">What to check before buying</a>
+
+  <div class="playtime-collection-grid">
+    <a class="playtime-collection-card" href={affiliate(fairyUrl)} target="_blank" rel="sponsored nofollow noopener noreferrer">
+      <img src="https://playtimebyeimmie.com/cdn/shop/products/18-inch-doll-outfit-accessories.jpg?v=1741631634&width=600" alt="Playtime by Eimmie Fairy Princess matching outfit for a child and 18-inch doll" loading="lazy"/>
+      <span class="playtime-collection-copy"><span class="product-kicker">PLAYTIME BY EIMMIE · DRESS-UP</span><strong>Doll Outfits &amp; Matching Sets</strong><span>Explore themed looks and coordinated outfits for children and their dolls.</span><b>SHOP OUTFITS &amp; MATCHING SETS ↗</b></span>
+    </a>
+    <a class="playtime-collection-card" href={affiliate(bundleUrl)} target="_blank" rel="sponsored nofollow noopener noreferrer">
+      <img src="https://playtimebyeimmie.com/cdn/shop/files/Club-Eimmie---Essentials-Bundle---New-Homepage-Graphic_334d3871-569a-49eb-9610-ab07e318ae03.jpg?v=1708438112&width=600" alt="Playtime by Eimmie Dress Up Essentials six-piece doll clothing bundle" loading="lazy"/>
+      <span class="playtime-collection-copy"><span class="product-kicker">PLAYTIME BY EIMMIE · ACCESSORIES</span><strong>Accessories &amp; Gift Bundles</strong><span>Find mix-and-match wardrobe bundles and extras for imaginative play.</span><b>SHOP BUNDLES &amp; ACCESSORIES ↗</b></span>
+    </a>
+    <a class="playtime-collection-card" href={affiliate(classroomUrl)} target="_blank" rel="sponsored nofollow noopener noreferrer">
+      <img src="https://playtimebyeimmie.com/cdn/shop/products/eimmie-18-inch-doll-furniture-complete-classroom-18-inch-doll-school-furniture-set-30773193932965.jpg?v=1681764105&width=600" alt="Playtime by Eimmie wooden classroom furniture playset for 14- to 18-inch dolls" loading="lazy"/>
+      <span class="playtime-collection-copy"><span class="product-kicker">PLAYTIME BY EIMMIE · PRETEND PLAY</span><strong>Doll Furniture &amp; Playsets</strong><span>Build out doll-sized scenes for classroom, shop and storytelling play.</span><b>SHOP FURNITURE &amp; PLAYSETS ↗</b></span>
+    </a>
+  </div>
 
   <p>Some toys invite children to build a world around them. With 18-inch dolls, that world can grow through outfit changes, themed accessories, miniature furniture and scenes that turn an ordinary afternoon into a story. Playtime by Eimmie focuses on this kind of imaginative play, with products spanning dolls, rag dolls, clothing, accessories and furniture.</p>
   <p>This guide highlights a small selection of products from the brand's current catalog. The goal is to help gift shoppers compare the type of play each item supports, rather than treating every doll accessory as interchangeable.</p>
@@ -71,6 +87,14 @@ const bundleUrl = 'https://playtimebyeimmie.com/products/dress-up-essentials';
 </BlogArticleLayout>
 
 <style>
+.playtime-collection-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:900px;margin:26px 0}
+.playtime-collection-card{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:176px auto;align-content:start;min-width:0;gap:12px;margin:0;padding:12px;border:1px solid #e1e5ea;border-radius:12px;background:#fff;box-shadow:0 5px 18px rgba(20,43,69,.06);font-family:Arial,Helvetica,sans-serif;text-decoration:none;color:#142b45;transition:transform .18s ease,border-color .18s ease}
+.playtime-collection-card>img{grid-column:1;grid-row:1;display:block;width:100%;height:176px;min-width:0;object-fit:contain;border-radius:8px;background:#f7f4ef}
+.playtime-collection-copy{grid-column:1;grid-row:2;display:flex;min-width:0;flex-direction:column;gap:6px}
+.playtime-collection-copy strong{font:600 1.15rem/1.2 Georgia,'Times New Roman',serif;color:#142b45}
+.playtime-collection-copy>span:not(.product-kicker){font-size:.78rem;line-height:1.45;color:#5f6b78}
+.playtime-collection-copy b{margin-top:3px;color:#c8102e;font-size:.68rem;letter-spacing:.035em}
+.playtime-collection-card:hover{border-color:#c8102e;transform:translateY(-2px)}
 .playtime-pick{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:22px;align-items:center;margin:28px 0;padding:16px;background:#f7f4ef;border:1px solid #e8e1d8}
 .playtime-pick>a{display:block;background:#fff;overflow:hidden}
 .playtime-pick img{display:block;width:100%;height:190px;object-fit:contain;padding:10px;box-sizing:border-box}
@@ -79,5 +103,6 @@ const bundleUrl = 'https://playtimebyeimmie.com/products/dress-up-essentials';
 .playtime-pick figcaption p{margin:0}
 .playtime-pick figcaption a{font-size:.76rem;font-weight:850;color:#c8102e;text-decoration:none}
 .product-kicker{font-size:.62rem;letter-spacing:.14em;font-weight:850;color:#c8102e}
-@media(max-width:600px){.playtime-pick{grid-template-columns:1fr}.playtime-pick img{height:210px}}
+@media(max-width:820px){.playtime-collection-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.playtime-collection-grid{grid-template-columns:1fr}.playtime-collection-card{display:grid;grid-template-columns:88px minmax(0,1fr);grid-template-rows:auto;align-items:center;gap:12px}.playtime-collection-card>img{grid-column:1;grid-row:1;width:88px;height:88px}.playtime-collection-copy{grid-column:2;grid-row:1}.playtime-pick{grid-template-columns:1fr}.playtime-pick img{height:210px}}
 </style>
