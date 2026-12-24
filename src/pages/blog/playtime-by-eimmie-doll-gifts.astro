@@ -1,0 +1,84 @@
+---
+import BlogArticleLayout from '../../layouts/BlogArticleLayout.astro';
+
+const title = 'Playtime by Eimmie: 18-Inch Doll Outfits, Matching Sets & Playsets | Buy Better Finds';
+const description = 'Explore Playtime by Eimmie 18-inch doll outfits, matching child-and-doll clothing, themed accessories and furniture. Compare ideas for birthdays and creative gifts.';
+const heroImage = 'https://playtimebyeimmie.com/cdn/shop/products/18-inch-doll-outfit-accessories.jpg?v=1741631634&width=1200';
+const affiliate = (destination) => 'https://www.awin1.com/cread.php?awinmid=108942&awinaffid=3119041&ued=' + encodeURIComponent(destination);
+const fairyUrl = 'https://playtimebyeimmie.com/products/fairy-princess-outfit-for-18-inch-dolls';
+const gamerUrl = 'https://playtimebyeimmie.com/collections/18-inch-doll-clothing/products/gamer-girl-playtime-pack';
+const classroomUrl = 'https://playtimebyeimmie.com/products/18-inch-doll-furniture-classroom-set';
+const foodCartUrl = 'https://playtimebyeimmie.com/products/18-inch-doll-furniture-food-cart-set';
+const bundleUrl = 'https://playtimebyeimmie.com/products/dress-up-essentials';
+---
+<BlogArticleLayout
+  title={title}
+  description={description}
+  image={heroImage}
+  imageAlt="Playtime by Eimmie 18-inch doll outfit and accessories"
+  category="TOYS & GAMES"
+  readingTime="5 MIN READ"
+  dek="From themed outfits and matching child-and-doll looks to miniature furniture and pretend-play scenes, these ideas add new ways to build stories around 18-inch dolls."
+  related={[
+    { title: 'Browse Toys & Games finds', href: '/categories/toys-games/' },
+    { title: 'Explore more gift ideas', href: '/categories/gifts-collectibles/' }
+  ]}
+  affiliateDisclosure="Buy Better Finds may earn a commission from qualifying purchases made through Awin affiliate links, at no additional cost to you."
+>
+  <a slot="contents" href="#collections">What Playtime by Eimmie offers</a>
+  <a slot="contents" href="#outfits">Outfits and matching sets</a>
+  <a slot="contents" href="#playsets">Furniture and pretend-play sets</a>
+  <a slot="contents" href="#shopping">What to check before buying</a>
+
+  <p>Some toys invite children to build a world around them. With 18-inch dolls, that world can grow through outfit changes, themed accessories, miniature furniture and scenes that turn an ordinary afternoon into a story. Playtime by Eimmie focuses on this kind of imaginative play, with products spanning dolls, rag dolls, clothing, accessories and furniture.</p>
+  <p>This guide highlights a small selection of products from the brand's current catalog. The goal is to help gift shoppers compare the type of play each item supports, rather than treating every doll accessory as interchangeable.</p>
+
+  <h2 id="collections">What Playtime by Eimmie offers</h2>
+  <p>The collection includes 18-inch doll clothing, themed outfits, matching child-and-doll sets, mix-and-match outfit bundles, doll furniture and accessories. Some clothing listings say they fit most popular soft-bodied 18-inch dolls; always check the specific listing for compatibility and what is included. Dolls are not included with many outfit and furniture products unless the product page explicitly says otherwise.</p>
+  <p>One useful distinction is whether a product is mainly for dressing up, expanding a pretend-play scene or giving a child and doll a coordinated look. That can help narrow the gift before comparing individual designs.</p>
+
+  <h2 id="outfits">Outfits and matching sets</h2>
+  <figure class="playtime-pick">
+    <a href={affiliate(fairyUrl)} target="_blank" rel="sponsored nofollow noopener"><img src="https://playtimebyeimmie.com/cdn/shop/products/18-inch-doll-outfit-accessories.jpg?v=1741631634&width=1000" alt="Fairy Princess outfit for an 18-inch doll and matching child accessories" loading="lazy"/></a>
+    <figcaption><span class="product-kicker">MATCHING DRESS-UP</span><strong>Fairy Princess Outfit</strong><p>The listing describes a pink dress-up set with glittery slippers, butterfly wings and two crowns—one for the doll and one for the child. It is designed for popular soft-bodied 18-inch dolls.</p><a href={affiliate(fairyUrl)} target="_blank" rel="sponsored nofollow noopener">Check the Fairy Princess set ↗</a></figcaption>
+  </figure>
+  <figure class="playtime-pick">
+    <a href={affiliate(gamerUrl)} target="_blank" rel="sponsored nofollow noopener"><img src="https://playtimebyeimmie.com/cdn/shop/products/gamer-girl-playtime-pack.jpg?v=1741631634&width=1000" alt="Gamer Girl outfit and miniature gaming accessories for an 18-inch doll" loading="lazy"/></a>
+    <figcaption><span class="product-kicker">THEMED PLAY</span><strong>Gamer Girl Outfit Pack</strong><p>This themed set brings a gaming scene into doll play, with a pink T-shirt, jeans, sneakers, cat-ear headphones, a bean bag chair, controller and snack accessory.</p><a href={affiliate(gamerUrl)} target="_blank" rel="sponsored nofollow noopener">Check the Gamer Girl pack ↗</a></figcaption>
+  </figure>
+  <p>For shoppers who want several wardrobe options in one purchase, the <a href={affiliate(bundleUrl)} target="_blank" rel="sponsored nofollow noopener">Dress Up Essentials bundle</a> is described as a six-piece mix-and-match collection. Review the current product page for the selected bundle contents and availability.</p>
+
+  <h2 id="playsets">Furniture and pretend-play sets</h2>
+  <figure class="playtime-pick">
+    <a href={affiliate(classroomUrl)} target="_blank" rel="sponsored nofollow noopener"><img src="https://playtimebyeimmie.com/cdn/shop/products/eimmie-18-inch-doll-furniture-complete-classroom-18-inch-doll-school-furniture-set-30773193932965.jpg?v=1681764105&width=1000" alt="Wooden classroom set with desks and accessories for 14- to 18-inch dolls" loading="lazy"/></a>
+    <figcaption><span class="product-kicker">BUILD A SCENE</span><strong>Classroom Set with Accessories</strong><p>A multi-desk classroom scene designed for 14- to 18-inch dolls. The retailer describes a wooden construction with a glossy finish and notes that some assembly is required.</p><a href={affiliate(classroomUrl)} target="_blank" rel="sponsored nofollow noopener">Check the classroom set ↗</a></figcaption>
+  </figure>
+  <figure class="playtime-pick">
+    <a href={affiliate(foodCartUrl)} target="_blank" rel="sponsored nofollow noopener"><img src="https://playtimebyeimmie.com/cdn/shop/products/eimmie-18-inch-doll-furniture-18-inch-doll-furniture-food-cart-set-30765634158757.jpg?v=1681764099&width=1000" alt="Wooden hot dog cart with pretend food and accessories for dolls" loading="lazy"/></a>
+    <figcaption><span class="product-kicker">PRETEND SHOPPING &amp; FOOD PLAY</span><strong>Hot Dog Cart Playset</strong><p>This wooden food-cart scene includes more than 20 pretend-food and shop accessories, including a cash register, condiments and play food. Adult assembly is required; the listing warns that small parts make it unsuitable for children under 3.</p><a href={affiliate(foodCartUrl)} target="_blank" rel="sponsored nofollow noopener">Check the Hot Dog Cart set ↗</a></figcaption>
+  </figure>
+
+  <h2 id="shopping">What to check before buying</h2>
+  <ul>
+    <li><strong>Doll compatibility:</strong> Confirm whether the item fits 14-inch or 18-inch dolls, and whether it is intended for soft-bodied dolls or a specific construction.</li>
+    <li><strong>What's included:</strong> Check whether the doll is sold separately and count the clothing pieces, accessories and furniture components listed.</li>
+    <li><strong>Age and small parts:</strong> Follow the age guidance and warnings on the exact product page. Some furniture and pretend-play sets contain small accessories.</li>
+    <li><strong>Assembly and storage:</strong> Larger furniture sets may require adult assembly and space for storage between play sessions.</li>
+    <li><strong>Matching sets:</strong> For child-and-doll outfits, check the clothing sizes and exactly which pieces are included for the child and the doll.</li>
+    <li><strong>Shipping and returns:</strong> Confirm current shipping thresholds, delivery estimates, return terms and availability at checkout.</li>
+  </ul>
+  <p>Playtime by Eimmie's range offers several ways to extend a doll collection, whether the gift is a single themed outfit, a coordinated matching set or a miniature scene for storytelling. Start with the kind of play the recipient enjoys, then confirm fit, included pieces and age guidance on the live listing.</p>
+  <p class="closing-note">Explore the <a href="/categories/toys-games/">Buy Better Finds Toys &amp; Games category</a> for more creative-play ideas and product comparisons.</p>
+</BlogArticleLayout>
+
+<style>
+.playtime-pick{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:22px;align-items:center;margin:28px 0;padding:16px;background:#f7f4ef;border:1px solid #e8e1d8}
+.playtime-pick>a{display:block;background:#fff;overflow:hidden}
+.playtime-pick img{display:block;width:100%;height:190px;object-fit:contain;padding:10px;box-sizing:border-box}
+.playtime-pick figcaption{display:flex;flex-direction:column;gap:8px;font-family:Arial,Helvetica,sans-serif;font-size:.86rem;line-height:1.6;color:#58616a}
+.playtime-pick figcaption strong{font:600 1.18rem/1.25 Georgia,serif;color:#142b45}
+.playtime-pick figcaption p{margin:0}
+.playtime-pick figcaption a{font-size:.76rem;font-weight:850;color:#c8102e;text-decoration:none}
+.product-kicker{font-size:.62rem;letter-spacing:.14em;font-weight:850;color:#c8102e}
+@media(max-width:600px){.playtime-pick{grid-template-columns:1fr}.playtime-pick img{height:210px}}
+</style>
