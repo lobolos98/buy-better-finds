@@ -95,7 +95,8 @@ const blogPages = [
   'sunshine-tienda-style-accessories',
   'oufer-body-jewelry',
   'rara-rta-cabinets-kitchen-closet-guide',
-  'luvme-hair-wig-guide'
+  'luvme-hair-wig-guide',
+  'playtime-by-eimmie-doll-gifts'
 ].map((slug) => `/blog/${slug}/`);
 
 const configuredGuidePages = Object.keys(guideConfig).map((slug) => `/guides/${slug}/`);
