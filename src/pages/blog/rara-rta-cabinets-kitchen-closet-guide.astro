@@ -11,7 +11,23 @@ const sampleLink = 'https://www.awin1.com/cread.php?awinmid=115106&awinaffid=311
 const designLink = 'https://www.awin1.com/cread.php?awinmid=115106&awinaffid=3119041&ued=https%3A%2F%2Fwww.rarartacabinets.com%2Ffree-room-design%2F';
 const saleLink = 'https://www.awin1.com/cread.php?awinmid=115106&awinaffid=3119041&ued=https%3A%2F%2Fwww.rarartacabinets.com%2Fdiscount-sale%2F';
 ---
-<BlogArticleLayout title={title} description={description} image={heroImage} imageAlt="Rara RTA Cabinets sage-green Shaker kitchen with brass hardware and a wood dining table" category="HOME & RENOVATION" readingTime="6 MIN READ" dek="A practical look at RTA and pre-assembled cabinetry, style options, closet systems and the planning details to check before placing a renovation order." related={[{title:'Browse more home and kitchen ideas',href:'/categories/home-kitchen/'},{title:'Explore all brand features',href:'/brands/'},{title:'Read more from The Finds Edit',href:'/blog/'}]}>
+<BlogArticleLayout title={title} description={description} image={heroImage} imageAlt="Rara RTA Cabinets sage-green Shaker kitchen with brass hardware and a wood dining table" hideHeroImage={true} category="HOME & RENOVATION" readingTime="6 MIN READ" dek="A practical look at RTA and pre-assembled cabinetry, style options, closet systems and the planning details to check before placing a renovation order." related={[{title:'Browse more home and kitchen ideas',href:'/categories/home-kitchen/'},{title:'Explore all brand features',href:'/brands/'},{title:'Read more from The Finds Edit',href:'/blog/'}]}>
+
+  <div class="rara-collection-grid" aria-label="Explore Rara RTA Cabinets collections">
+    <a class="rara-collection-card" href="https://www.awin1.com/cread.php?awinmid=115106&awinaffid=3119041&ued=https%3A%2F%2Fwww.rarartacabinets.com%2Fready-to-assemble-kitchen-cabinet-series%2F" target="_blank" rel="sponsored nofollow noopener noreferrer">
+      <img src={heroImage} alt="Rara RTA sage-green Shaker kitchen cabinets with brass hardware" loading="lazy" decoding="async" />
+      <span class="rara-collection-copy"><span class="rara-collection-kicker">RARA · KITCHEN</span><strong>Kitchen Cabinets</strong><span>Explore ready-to-assemble and pre-assembled cabinet styles, finishes and configurations.</span><b>EXPLORE KITCHEN CABINETS ↗</b></span>
+    </a>
+    <a class="rara-collection-card" href="https://www.awin1.com/cread.php?awinmid=115106&awinaffid=3119041&ued=https%3A%2F%2Fwww.rarartacabinets.com%2Fclosets-series%2F" target="_blank" rel="sponsored nofollow noopener noreferrer">
+      <img src="https://eovrzjssbyp.exactdn.com/wp-content/uploads/2026/11/Softly-lit-walnut-L-shaped-closet.jpg?sharp=1" alt="Rara RTA walnut walk-in closet system with hanging sections, drawers and glass-front storage" loading="lazy" decoding="async" />
+      <span class="rara-collection-copy"><span class="rara-collection-kicker">RARA · STORAGE</span><strong>Closet Systems</strong><span>Discover modular closet cabinets, hanging sections, drawers and storage accessories.</span><b>EXPLORE CLOSET SYSTEMS ↗</b></span>
+    </a>
+    <a class="rara-collection-card" href="https://www.awin1.com/cread.php?awinmid=115106&awinaffid=3119041&ued=https%3A%2F%2Fwww.rarartacabinets.com%2Fbathroom-vanities%2F" target="_blank" rel="sponsored nofollow noopener noreferrer">
+      <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ApJxbkSOQolz2jxLOapcKFytnKc" alt="Rara RTA white double-sink bathroom vanity with brass hardware and matching mirrors" loading="lazy" decoding="async" />
+      <span class="rara-collection-copy"><span class="rara-collection-kicker">RARA · BATHROOM</span><strong>Bathroom Vanities</strong><span>Browse bathroom vanity styles, finishes and storage options for different spaces.</span><b>EXPLORE BATHROOM VANITIES ↗</b></span>
+    </a>
+  </div>
+
   <a slot="contents" href="#options">RTA vs. pre-assembled</a>
   <a slot="contents" href="#styles">Cabinet styles and finishes</a>
   <a slot="contents" href="#closets">Closet systems</a>
@@ -66,6 +82,17 @@ const saleLink = 'https://www.awin1.com/cread.php?awinmid=115106&awinaffid=31190
   <p class="rara-disclosure">Disclosure: This article contains affiliate links. Buy Better Finds may earn a commission from qualifying purchases at no additional cost to you. Product details, availability, shipping estimates and promotions are subject to change; confirm current information with Rara RTA Cabinets before ordering.</p>
 </BlogArticleLayout>
 <style>
+.rara-collection-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:900px;margin:26px 0}
+.rara-collection-card{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:176px auto;align-content:start;min-width:0;gap:12px;margin:0;padding:12px;border:1px solid #e1e5ea;border-radius:12px;background:#fff;box-shadow:0 5px 18px rgba(20,43,69,.06);font-family:Arial,Helvetica,sans-serif;text-decoration:none;color:#142b45;transition:border-color .18s ease,transform .18s ease}
+.rara-collection-card>img{display:block;grid-column:1;grid-row:1;width:100%;height:176px;min-width:0;object-fit:cover;border-radius:8px;background:#f3f5f7}
+.rara-collection-copy{display:flex;grid-column:1;grid-row:2;min-width:0;flex-direction:column;gap:6px}
+.rara-collection-kicker{font-size:.62rem;font-weight:800;letter-spacing:.12em;color:#c8102e}
+.rara-collection-copy strong{font:600 1.2rem/1.2 Georgia,'Times New Roman',serif;color:#142b45}
+.rara-collection-copy>span:not(.rara-collection-kicker){font-size:.78rem;line-height:1.5;color:#5f6b78}
+.rara-collection-copy b{margin-top:3px;color:#c8102e;font-size:.68rem;letter-spacing:.035em}
+.rara-collection-card:hover{border-color:#c8102e;transform:translateY(-2px)}
+@media(min-width:651px) and (max-width:820px){.rara-collection-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.rara-collection-grid{grid-template-columns:1fr}.rara-collection-card{grid-template-columns:88px minmax(0,1fr);grid-template-rows:auto;align-items:center;gap:12px}.rara-collection-card>img{grid-column:1;grid-row:1;width:88px;height:88px;object-fit:cover}.rara-collection-copy{grid-column:2;grid-row:1}}
 .rara-sale-card{position:relative;overflow:hidden;margin:28px 0 34px;padding:clamp(24px,4vw,38px);background:linear-gradient(115deg,rgba(13,31,51,.97),rgba(20,43,69,.9)),url('https://eovrzjssbyp.exactdn.com/wp-content/uploads/2026/11/Brixton-Sage-Green-Kitchen-Cabinets-01.jpg') center/cover;color:#fff}.rara-sale-copy{max-width:680px}.rara-sale-eyebrow{display:block;margin-bottom:12px;color:#f4c7ce;font:800 .68rem/1.4 Arial,sans-serif;letter-spacing:.13em}.rara-sale-card h2{margin:0 0 10px;color:#fff;font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.15}.rara-sale-card p{max-width:590px;margin:0 0 20px;color:#f2f4f7;line-height:1.65}.rara-sale-button{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:14px 22px;background:#c8102e;color:#fff!important;text-decoration:none!important;font:800 .78rem Arial,sans-serif;letter-spacing:.04em;transition:background .2s ease}.rara-sale-button:hover{background:#fff;color:#142b45!important}
 .rara-feature-image{margin:28px 0 34px}.rara-feature-image img{display:block;width:100%;height:auto;max-height:560px;object-fit:cover}.rara-feature-image figcaption{margin-top:8px;color:#737b84;font-size:.72rem;line-height:1.5}
 .rara-option-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:24px 0}.rara-option-grid section{padding:22px;border:1px solid #e2e7ed;background:#f7f9fb}.rara-option-grid h3{margin:0 0 10px;color:#142b45}.rara-option-grid p{font-size:.9rem;line-height:1.65}.rara-option-grid .rara-link-button{display:flex;justify-content:center;align-items:center;gap:8px;min-height:44px;box-sizing:border-box;margin-top:15px;padding:12px 15px;background:#c8102e;color:#fff!important;text-align:center;text-decoration:none!important;font:800 .72rem/1.3 Arial,sans-serif;letter-spacing:.035em;transition:background .2s ease}.rara-option-grid .rara-link-button:hover,.rara-link-button:hover{background:#142b45}
