@@ -17,6 +17,7 @@ const wr01 = find('meowant-wr01-gps-dog-fence');
   description={description}
   image={hero.image}
   imageAlt={hero.alt}
+  hideHeroImage={true}
   category="PET CARE"
   readingTime="6 MIN READ"
   dek="From automatic litter care to scheduled feeding and fresh-water systems, MeoWant’s range brings several smart-pet product types together. Here are the features and practical details worth comparing."
@@ -30,6 +31,36 @@ const wr01 = find('meowant-wr01-gps-dog-fence');
   <a slot="contents" href="#feeding">Feeding and hydration</a>
   <a slot="contents" href="#dog-safety">Dog safety technology</a>
   <a slot="contents" href="#checklist">What to compare before buying</a>
+
+  <div class="meowant-collection-grid" aria-label="Explore MeoWant product categories">
+    <a class="meowant-collection-card" href="#litter">
+      <img src={sc10.image} alt={sc10.alt} loading="lazy" decoding="async" />
+      <span class="meowant-collection-copy">
+        <span class="meowant-product-kicker">MEOWANT · CAT CARE</span>
+        <strong>Smart Litter Boxes</strong>
+        <span>Explore open-top and enclosed self-cleaning litter box designs.</span>
+        <b>EXPLORE LITTER BOXES ↗</b>
+      </span>
+    </a>
+    <a class="meowant-collection-card" href="#feeding">
+      <img src={df03.image} alt={df03.alt} loading="lazy" decoding="async" />
+      <span class="meowant-collection-copy">
+        <span class="meowant-product-kicker">MEOWANT · DAILY ROUTINES</span>
+        <strong>Feeding &amp; Hydration</strong>
+        <span>Compare scheduled wet-food feeding and fresh-water fountain features.</span>
+        <b>EXPLORE FEEDING &amp; WATER ↗</b>
+      </span>
+    </a>
+    <a class="meowant-collection-card" href="#dog-safety">
+      <img src={wr01.image} alt={wr01.alt} loading="lazy" decoding="async" />
+      <span class="meowant-collection-copy">
+        <span class="meowant-product-kicker">MEOWANT · DOG CARE</span>
+        <strong>Dog Safety</strong>
+        <span>Learn what to review when comparing GPS wireless boundary systems.</span>
+        <b>EXPLORE DOG SAFETY ↗</b>
+      </span>
+    </a>
+  </div>
 
   <p>Pet-care technology can make daily routines more convenient, but the right choice depends on the animal, the home and the amount of upkeep an owner is comfortable managing. MeoWant’s current US storefront includes automatic litter boxes, a wet-food feeder, a water fountain, a GPS dog fence and practical litter-box accessories.</p>
   <p>This guide looks at several product types and the details worth checking before you shop. It is based on publicly available retailer descriptions and product information; Buy Better Finds has not hands-on tested these products.</p>
@@ -72,9 +103,19 @@ const wr01 = find('meowant-wr01-gps-dog-fence');
 </BlogArticleLayout>
 
 <style>
+.meowant-collection-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:900px;margin:26px 0}
+.meowant-collection-card{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:176px auto;align-content:start;min-width:0;gap:12px;margin:0;padding:12px;border:1px solid #e1e5ea;border-radius:12px;background:#fff;box-shadow:0 5px 18px rgba(20,43,69,.06);font-family:Arial,Helvetica,sans-serif;text-decoration:none;color:#142b45;transition:border-color .18s ease,transform .18s ease}
+.meowant-collection-card>img{display:block;grid-column:1;grid-row:1;width:100%;height:176px;min-width:0;object-fit:contain;padding:8px;border-radius:8px;background:#f3f5f7}
+.meowant-collection-copy{display:flex;grid-column:1;grid-row:2;min-width:0;flex-direction:column;gap:6px}
+.meowant-product-kicker{font-size:.62rem;font-weight:800;letter-spacing:.12em;color:#c8102e}
+.meowant-collection-copy strong{font:600 1.2rem/1.2 Georgia,'Times New Roman',serif;color:#142b45}
+.meowant-collection-copy>span:not(.meowant-product-kicker){font-size:.78rem;line-height:1.5;color:#5f6b78}
+.meowant-collection-copy b{margin-top:3px;color:#c8102e;font-size:.68rem;letter-spacing:.035em}
+.meowant-collection-card:hover{border-color:#c8102e;transform:translateY(-2px)}
 .pet-blog-pick{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:18px;align-items:center;margin:26px 0;padding:16px;background:#f0e9df}
 .pet-blog-pick>a{display:block;background:#fff}.pet-blog-pick img{display:block;width:100%;height:180px;object-fit:contain;padding:10px}
 .pet-blog-pick figcaption{display:flex;flex-direction:column;gap:8px;font-family:Arial,Helvetica,sans-serif;font-size:.82rem;line-height:1.6;color:#58616a}
 .pet-blog-pick figcaption strong{color:#142b45;font-size:.95rem}.pet-blog-pick figcaption a{color:#c8102e;font-size:.76rem;font-weight:800;text-decoration:none}
-@media(max-width:600px){.pet-blog-pick{grid-template-columns:1fr}.pet-blog-pick img{height:190px}}
+@media(min-width:651px) and (max-width:820px){.meowant-collection-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.meowant-collection-grid{grid-template-columns:1fr}.meowant-collection-card{grid-template-columns:88px minmax(0,1fr);grid-template-rows:auto;align-items:center;gap:12px}.meowant-collection-card>img{grid-column:1;grid-row:1;width:88px;height:88px}.meowant-collection-copy{grid-column:2;grid-row:1}.pet-blog-pick{grid-template-columns:1fr}.pet-blog-pick img{height:190px}}
 </style>
