@@ -71,6 +71,7 @@ const legoCoverImage = 'https://brkox.com/cdn/shop/files/621342c0-cf06-4c1d-b6f6
           <div class="story-grid">
           <article class="story-card">
             <a class="outin-editorial-cover" href="/blog/outin-portable-espresso-makers/" aria-label="Read the OutIn portable espresso maker feature">
+              <img src="https://outin.com/cdn/shop/files/Nano2_Cover_1012_CG.jpg?v=1791796280&amp;width=1400" alt="OutIn Nano 2 portable espresso maker with coffee accessories" loading="lazy" decoding="async" />
               <span class="outin-cover-mark" aria-hidden="true">OUTIN</span><strong>Good coffee.<br/><em>Beyond the kitchen.</em></strong><small>Portable espresso · Nano 2 · Travel coffee</small>
             </a>
             <div class="story-card-copy"><p class="story-meta">COFFEE &amp; KITCHEN <span>•</span> <time datetime="2026-12-28">DECEMBER 28, 2026</time> <span>•</span> BRAND FEATURE</p><h3><a href="/blog/outin-portable-espresso-makers/">OutIn Portable Espresso Makers: Nano 2 vs. Nano</a></h3><p class="story-summary">Explore OutIn’s portable espresso makers and compare battery life, charging, brewing options and practical details before buying.</p><a class="small-link" href="/blog/outin-portable-espresso-makers/">Read the OutIn feature →</a></div>
@@ -418,8 +419,9 @@ const legoCoverImage = 'https://brkox.com/cdn/shop/files/621342c0-cf06-4c1d-b6f6
   .meowant-editorial-cover strong{font:500 clamp(1.8rem,3vw,2.5rem)/.98 Georgia,'Times New Roman',serif;letter-spacing:-.04em;color:#fff}
   .meowant-editorial-cover strong em{font-weight:400;color:#f5c5cd}
   .meowant-editorial-cover small{font-size:.72rem;line-height:1.5;color:#fff}
-.outin-editorial-cover{display:flex;position:relative;min-height:260px;flex-direction:column;justify-content:flex-end;gap:10px;overflow:hidden;padding:24px;background:radial-gradient(circle at 78% 22%,#c6a77c 0 5%,transparent 6%),linear-gradient(135deg,#182d40 0%,#385365 55%,#c2a27c 100%);color:#fff;text-decoration:none}
-.outin-editorial-cover:before{content:"";position:absolute;width:180px;height:180px;right:-28px;top:-35px;border:1px solid rgba(255,255,255,.35);border-radius:50%;box-shadow:0 0 0 18px rgba(255,255,255,.06),0 0 0 38px rgba(255,255,255,.04)}
+.outin-editorial-cover{display:flex;position:relative;isolation:isolate;min-height:260px;aspect-ratio:1.27;flex-direction:column;justify-content:flex-end;gap:10px;overflow:hidden;padding:24px;background:#182d40;color:#fff;text-decoration:none}
+.outin-editorial-cover img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:center 45%}
+.outin-editorial-cover:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,20,33,.08) 15%,rgba(8,20,33,.18) 42%,rgba(8,20,33,.88) 100%)}
 .outin-cover-mark{font:800 .7rem Arial,Helvetica,sans-serif;letter-spacing:.25em;color:#f4d8ae}
 .outin-editorial-cover strong{position:relative;font:500 clamp(1.6rem,3vw,2.2rem)/1.08 Georgia,'Times New Roman',serif}
 .outin-editorial-cover strong em{color:#f4d8ae}
