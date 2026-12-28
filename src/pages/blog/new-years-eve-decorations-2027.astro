@@ -1,0 +1,143 @@
+---
+import BlogArticleLayout from '../../layouts/BlogArticleLayout.astro';
+
+const title = 'Make 2027 Shine: New Year’s Eve Decorations That Bring the Party | Buy Better Finds';
+const description = 'Shop black-and-gold New Year’s Eve party inspiration for 2027, from balloon arches and photo backdrops to table decorations and family-friendly activities.';
+const tag = 'buybetterfi06-20';
+const amazon = (asin) => `https://www.amazon.com/dp/${asin}?tag=${tag}`;
+const products = {
+  confettiBalloons: amazon('B08GJ9GLHH'),
+  tableDecor: amazon('B0DHGZC3RB'),
+  silverCurtain: amazon('B0BWR49R77'),
+  goldCurtain: amazon('B0BWR8PNK1'),
+  photoBackdrop: amazon('B07TDP2NB5'),
+  oHomeTableCovers: amazon('B0C49RYHG8'),
+  balloonArch: amazon('B0CH4W8XZY'),
+  spinlalaTablecloth: amazon('B0HCW5R4BQ'),
+  joygatherColoring: amazon('B0FFGQHKM4')
+};
+---
+
+<BlogArticleLayout
+  title={title}
+  description={description}
+  category="SEASONAL & CELEBRATIONS"
+  readingTime="5 MIN READ"
+  hideHeroImage={true}
+  dek="A black-and-gold party palette, a photo-ready backdrop and a few thoughtful table details can make the countdown feel like an occasion."
+  related={[
+    { title: 'Browse seasonal & holiday finds', href: '/categories/seasonal-holidays/' },
+    { title: 'Explore party and entertaining ideas', href: '/categories/home-kitchen/' },
+    { title: 'Read more from The Finds Edit', href: '/blog/' }
+  ]}
+  affiliateDisclosure="Buy Better Finds may earn a commission from qualifying purchases made through Amazon affiliate links, at no additional cost to you."
+>
+  <a slot="contents" href="#balloons">Balloons &amp; statement décor</a>
+  <a slot="contents" href="#backdrops">Photo backdrops</a>
+  <a slot="contents" href="#tables">Table decorations</a>
+  <a slot="contents" href="#family">Family-friendly party activity</a>
+  <a slot="contents" href="#party-plan">Put the look together</a>
+
+  <nav class="nye-category-cards" aria-label="Explore New Year's Eve party ideas">
+    <a class="nye-category-card nye-balloons" href="#balloons">
+      <span class="nye-card-art" aria-hidden="true">🎈</span>
+      <span class="nye-card-kicker">01 · MAKE A STATEMENT</span>
+      <strong>Balloons &amp; Arches</strong>
+      <span class="nye-card-link">Explore the ideas ↗</span>
+    </a>
+    <a class="nye-category-card nye-backdrops" href="#backdrops">
+      <span class="nye-card-art" aria-hidden="true">✨</span>
+      <span class="nye-card-kicker">02 · PHOTO-READY DETAILS</span>
+      <strong>Backdrops &amp; Streamers</strong>
+      <span class="nye-card-link">Explore the ideas ↗</span>
+    </a>
+    <a class="nye-category-card nye-tables" href="#tables">
+      <span class="nye-card-art" aria-hidden="true">🥂</span>
+      <span class="nye-card-kicker">03 · SET THE SCENE</span>
+      <strong>Tabletop Decorations</strong>
+      <span class="nye-card-link">Explore the ideas ↗</span>
+    </a>
+  </nav>
+
+  <p>New Year’s Eve is the perfect excuse to bring out a little sparkle. For a celebration that feels coordinated without making decorating complicated, start with a simple black-and-gold palette, add one standout photo area, and carry the same colors onto the table.</p>
+  <p>This edit brings together party ideas from the Amazon collection, including balloon décor, metallic curtains, a 2027 photo backdrop and easy-clean table details. Product options, colors and availability can change, so check the live Amazon listing before ordering.</p>
+
+  <h2 id="balloons">Balloons &amp; statement décor</h2>
+  <p>A balloon cluster or arch gives the room an instant focal point. Black, gold, white and confetti-filled balloons work well together, while oversized star or number balloons can make the year feel like part of the display.</p>
+  <div class="nye-product">
+    <div><span class="nye-product-label">BALLOON ACCENT</span><h3>Black Gold Confetti Balloons for 2027</h3><p>A simple way to carry the black-and-gold color scheme across the room. Mix a few confetti balloons with solid black, white and metallic-gold balloons for more visual variety.</p><a href={products.confettiBalloons} target="_blank" rel="sponsored nofollow noopener noreferrer">Check Price on Amazon ↗</a></div>
+  </div>
+  <div class="nye-product">
+    <div><span class="nye-product-label">STATEMENT DISPLAY</span><h3>KARLURE Black-and-Gold Balloon Arch Kit</h3><p>Consider an arch kit when you want a more defined party backdrop around a dessert table, entryway or photo spot. Check the listing for the included balloon sizes and assembly supplies.</p><a href={products.balloonArch} target="_blank" rel="sponsored nofollow noopener noreferrer">Check Price on Amazon ↗</a></div>
+  </div>
+
+  <h2 id="backdrops">Photo backdrops &amp; metallic streamers</h2>
+  <p>A photo area does not need a complicated setup. Hang a foil curtain behind the party table or use a printed 2027 backdrop as the main background. Silver adds contrast to black and gold; using gold curtains instead creates a warmer, more coordinated look.</p>
+  <div class="nye-product">
+    <div><span class="nye-product-label">SILVER FINISH</span><h3>2-Pack Silver Foil Curtain Party Streamers</h3><p>Use the silver fringe as a photo-booth background or layer it behind a balloon arrangement for extra shine.</p><a href={products.silverCurtain} target="_blank" rel="sponsored nofollow noopener noreferrer">Check Price on Amazon ↗</a></div>
+  </div>
+  <div class="nye-product">
+    <div><span class="nye-product-label">GOLD FINISH</span><h3>2-Pack Gold Foil Backdrop Curtains</h3><p>A warmer alternative to silver that keeps the display within the classic New Year’s Eve palette.</p><a href={products.goldCurtain} target="_blank" rel="sponsored nofollow noopener noreferrer">Check Price on Amazon ↗</a></div>
+  </div>
+  <div class="nye-product">
+    <div><span class="nye-product-label">2027 PHOTO MOMENT</span><h3>Fecedy “Cheers to 2027” Happy New Year Photo Backdrop</h3><p>A printed backdrop can do most of the decorating work in one spot. Check the dimensions and hanging method to make sure it suits the wall or stand you plan to use.</p><a href={products.photoBackdrop} target="_blank" rel="sponsored nofollow noopener noreferrer">Check Price on Amazon ↗</a></div>
+  </div>
+
+  <h2 id="tables">Tabletop decorations</h2>
+  <p>Keep the table practical as well as festive. A small centerpiece, a coordinated table cover and a few metallic accents can make the food and dessert area feel part of the overall theme.</p>
+  <div class="nye-product">
+    <div><span class="nye-product-label">CENTERPIECE</span><h3>Moucuny 4-Piece New Year Table Decorations</h3><p>A tabletop accent for a buffet, dining table or dessert station. Review the listing photos for the exact pieces and dimensions before buying.</p><a href={products.tableDecor} target="_blank" rel="sponsored nofollow noopener noreferrer">Check Price on Amazon ↗</a></div>
+  </div>
+  <div class="nye-product">
+    <div><span class="nye-product-label">TABLE COVER</span><h3>OHOME 2027 Black-and-Gold Table Covers</h3><p>A disposable table-cover option for coordinating food and serving areas while making cleanup easier after the celebration.</p><a href={products.oHomeTableCovers} target="_blank" rel="sponsored nofollow noopener noreferrer">Check Price on Amazon ↗</a></div>
+  </div>
+  <div class="nye-product">
+    <div><span class="nye-product-label">REPLACEMENT PICK</span><h3>SpinLaLa 3-Piece Happy New Year Tablecloth Set</h3><p>We swapped this in for the unverified table-cover item from the original collection. The black-and-gold fireworks design and three-piece set make it a useful alternative for dressing more than one party table.</p><a href={products.spinlalaTablecloth} target="_blank" rel="sponsored nofollow noopener noreferrer">Check Price on Amazon ↗</a></div>
+  </div>
+
+  <h2 id="family">A family-friendly party activity</h2>
+  <p>If children will be part of the celebration, set aside a simple activity table so they have something to do before the countdown. A large coloring tablecloth can double as a group activity and a protective surface for crafts.</p>
+  <div class="nye-product">
+    <div><span class="nye-product-label">REPLACEMENT PICK</span><h3>JOYGATHER Happy New Year 2027 Giant Coloring Tablecloth</h3><p>This replaces the unverified coloring-poster item from the original collection. The 30 × 72-inch activity format gives kids room to color together; provide age-appropriate coloring supplies and supervise younger children.</p><a href={products.joygatherColoring} target="_blank" rel="sponsored nofollow noopener noreferrer">Check Price on Amazon ↗</a></div>
+  </div>
+
+  <h2 id="party-plan">Put the look together</h2>
+  <ol>
+    <li><strong>Choose one main display:</strong> Start with a balloon arch or a printed 2027 backdrop so the room has a clear focal point.</li>
+    <li><strong>Add a metallic layer:</strong> Use either silver or gold foil curtains behind the display rather than trying to make every surface compete for attention.</li>
+    <li><strong>Repeat the palette:</strong> Carry black and gold onto the table with a centerpiece and coordinated table cover.</li>
+    <li><strong>Make a separate activity spot:</strong> If kids are joining the party, set up the coloring tablecloth away from food and drinks.</li>
+    <li><strong>Leave room for the countdown:</strong> Keep walkways clear and position décor so it does not block doors, exits or serving areas.</li>
+  </ol>
+  <div class="nye-final">
+    <span>THE 2027 PARTY EDIT</span>
+    <h2>Make the countdown feel like a celebration.</h2>
+    <p>Pick a few pieces that work together, add a photo-ready corner and let the black-and-gold details carry the look.</p>
+    <a href="https://a.co/d/03rK9qyZ" target="_blank" rel="noopener noreferrer">Browse the original Amazon New Year’s collection ↗</a>
+  </div>
+  <p class="closing-note">Product details and availability can change. Always confirm the selected color or pattern, package contents, dimensions, seller, shipping and current price on Amazon before purchasing.</p>
+</BlogArticleLayout>
+
+<style>
+.nye-category-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:24px 0 30px}
+.nye-category-card{position:relative;display:flex;min-width:0;min-height:220px;flex-direction:column;justify-content:space-between;gap:12px;padding:20px;overflow:hidden;color:#fff;text-decoration:none;background:#17283b;border-bottom:4px solid #c8102e}
+.nye-category-card:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(10,18,30,.05),rgba(10,18,30,.85))}
+.nye-category-card>*{position:relative;z-index:1}
+.nye-balloons{background:radial-gradient(circle at 75% 28%,#f5d98a 0 9%,transparent 10%),radial-gradient(circle at 54% 36%,#fff 0 8%,transparent 9%),radial-gradient(circle at 36% 24%,#b99b60 0 11%,transparent 12%),linear-gradient(135deg,#111820,#5d4829)}
+.nye-backdrops{background:repeating-linear-gradient(90deg,rgba(255,255,255,.17) 0 3px,transparent 3px 11px),linear-gradient(135deg,#b7b9bd,#333a45 60%,#b48a42)}
+.nye-tables{background:radial-gradient(circle at 70% 30%,#e8c77b 0 5%,transparent 6%),radial-gradient(circle at 30% 44%,#f6f0df 0 7%,transparent 8%),linear-gradient(135deg,#161a22,#765c35)}
+.nye-card-art{font-size:2.2rem;line-height:1}
+.nye-card-kicker{font:800 .62rem Arial,sans-serif;letter-spacing:.13em;color:#f2d8a6}
+.nye-category-card strong{font:500 clamp(1.2rem,2vw,1.6rem)/1.1 Georgia,serif}
+.nye-card-link{font:800 .68rem Arial,sans-serif;letter-spacing:.04em}
+.nye-product{display:grid;grid-template-columns:1fr;gap:10px;margin:18px 0;padding:20px 22px;background:#f6f4f0;border-left:3px solid #c8102e}
+.nye-product-label{font:800 .62rem Arial,sans-serif;letter-spacing:.14em;color:#a33a45}
+.nye-product h3{margin:7px 0;color:#142b45;font:500 1.35rem/1.25 Georgia,serif}
+.nye-product p{margin:0 0 12px;color:#59636c;font-size:.9rem;line-height:1.65}
+.nye-product a,.nye-final a{display:inline-flex;padding:11px 15px;background:#c8102e;color:#fff;text-decoration:none;font:800 .7rem Arial,sans-serif}
+.nye-final{margin:30px 0;padding:28px;background:#edf1f4;border-left:4px solid #c8102e}
+.nye-final>span{font:800 .64rem Arial,sans-serif;letter-spacing:.15em;color:#c8102e}
+.nye-final h2{margin:10px 0;color:#142b45;font:500 clamp(1.7rem,3vw,2.2rem)/1.15 Georgia,serif}
+.nye-final p{color:#59636c;font-size:.92rem;line-height:1.65}
+@media(max-width:700px){.nye-category-cards{grid-template-columns:1fr}.nye-category-card{min-height:155px}.nye-product{padding:18px 16px}.nye-final{padding:22px}}
+</style>
