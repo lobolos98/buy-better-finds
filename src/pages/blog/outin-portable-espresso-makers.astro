@@ -28,6 +28,10 @@ const nano1Link = 'https://www.awin1.com/cread.php?awinmid=36144&awinaffid=31190
   <a slot="contents" href="#checklist">What to check before buying</a>
 
 
+  <div class="outin-brand-mark" aria-label="OutIn brand">
+    <img src="/images/outin-logo.svg" alt="OutIn logo" width="168" height="168" loading="eager" />
+  </div>
+
   <nav class="outin-category-cards" aria-label="Explore OutIn categories">
     <a class="outin-category-card" href="https://www.awin1.com/cread.php?awinmid=36144&amp;awinaffid=3119041&amp;ued=https%3A%2F%2Foutin.com%2Fcollections%2Foutin-portable-espresso-machine" target="_blank" rel="sponsored nofollow noopener noreferrer">
       <img src="https://outin.com/cdn/shop/files/Nano2_Cover_1012_CG.jpg?v=1791796280&amp;width=2001" alt="Official OutIn Nano 2 portable espresso machine with espresso and coffee accessories" loading="lazy" />
@@ -146,6 +150,8 @@ const nano1Link = 'https://www.awin1.com/cread.php?awinmid=36144&awinaffid=31190
 </BlogArticleLayout>
 
 <style>
+.outin-brand-mark { display: flex; justify-content: center; align-items: center; margin: 4px auto 18px; }
+.outin-brand-mark img { display: block; width: 112px; height: 112px; object-fit: contain; }
 .outin-category-cards {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
