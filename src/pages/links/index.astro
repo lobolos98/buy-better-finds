@@ -65,7 +65,8 @@ const links = [
         <div class="sunshine-featured-placement"><article class="latest-find-card sunshine-featured-card">
               <a class="latest-find-image sunshine-feature-image" href="https://tidd.ly/49mE2jX" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="Explore the Sunshine Tienda collection">
                 <div class="sunshine-promo-art" aria-hidden="true">
-                  <span class="sunshine-palm">🌴</span>
+                  <img src="https://www.sunshinetienda.com/cdn/shop/files/L_A.png?v=1749308094&width=1088" alt="" loading="lazy" />
+                  <span class="sunshine-palm">☀</span>
                   <span class="sunshine-art-kicker">BE VACATION HAPPY</span>
                   <strong>Sunshine<br />Tienda</strong>
                   <span class="sunshine-art-subtitle">COLORFUL STYLE · RESORT FINDS</span>
@@ -477,7 +478,10 @@ const links = [
   .latest-finds-grid>.latest-find-card{grid-column:auto!important;grid-row:auto!important;justify-self:stretch}
   .latest-find-image{position:relative;display:block;width:100%;height:auto;aspect-ratio:16/10;flex:0 0 auto;overflow:hidden;background:#f3f5f8}
   .latest-find-image img{display:block;width:100%;height:100%;object-fit:contain;padding:12px;box-sizing:border-box}
-  .sunshine-promo-art{display:flex;width:100%;height:100%;min-height:0;flex-direction:column;align-items:center;justify-content:center;gap:3px;box-sizing:border-box;padding:12px;background:radial-gradient(circle at 18% 20%,#fff8d9 0 9%,transparent 10%),radial-gradient(circle at 82% 78%,#f6c6d0 0 12%,transparent 13%),linear-gradient(135deg,#f8d7b5 0%,#f6e8c9 38%,#d6e8dc 100%);color:#173d36;text-align:center}
+  .sunshine-promo-art{position:relative;isolation:isolate;display:flex;width:100%;height:100%;min-height:0;flex-direction:column;align-items:center;justify-content:center;gap:3px;box-sizing:border-box;padding:12px;overflow:hidden;background:#173d36;color:#fff;text-align:center}
+  .sunshine-promo-art>img{position:absolute;z-index:-2;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 43%;padding:0;filter:saturate(1.05)}
+  .sunshine-promo-art::after{position:absolute;z-index:-1;inset:0;content:"";background:linear-gradient(90deg,#102a32a8,#102a324d 55%,#102a3266)}
+  .sunshine-promo-art .sunshine-palm,.sunshine-promo-art .sunshine-art-kicker,.sunshine-promo-art strong,.sunshine-promo-art .sunshine-art-subtitle{text-shadow:0 2px 10px #102a3280}
   .sunshine-palm{font-size:clamp(28px,4vw,48px);line-height:1.05}
   .sunshine-art-kicker{font-size:8px;font-weight:950;letter-spacing:.2em}
   .sunshine-promo-art strong{font-family:Georgia,serif;font-size:clamp(26px,4vw,43px);line-height:.95;letter-spacing:-.04em}
