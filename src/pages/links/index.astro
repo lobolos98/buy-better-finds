@@ -48,8 +48,8 @@ const links = [
 ];
 ---
 <BaseLayout
-  title="Buy Better Finds Links | Deals, Reviews & Buying Guides"
-  description="Shop flash deals and featured finds, explore trusted brand guides, browse coupons, and read product research from Buy Better Finds."
+  title="Buy Better Finds | The Finds Edit, Shopping Categories & Social"
+  description="Explore The Finds Edit, curated shopping categories, featured brands, product stories, deals, and Buy Better Finds social channels."
   canonicalUrl="https://buybetterfinds.com/links/"
 >
   <div class="links-page">
@@ -62,6 +62,20 @@ const links = [
         <p class="tagline">Smart shopping. Better finds.</p>
         <h1>Smart shopping starts with a better find.</h1>
         <p class="intro">Watch product stories, discover the finds behind them, and explore deals, brand guides, and practical buying advice—all in one place.</p>
+        <a class="finds-edit-spotlight" href="/blog/" aria-label="Explore The Finds Edit blog">
+          <span class="finds-edit-copy">
+            <span class="finds-edit-kicker">THE BUY BETTER FINDS JOURNAL</span>
+            <strong>The Finds <em>Edit</em></strong>
+            <span class="finds-edit-dek">Fresh ideas, useful discoveries and shopping inspiration—edited to help you find what is worth a closer look.</span>
+            <span class="finds-edit-button">Explore the latest stories <b aria-hidden="true">↗</b></span>
+          </span>
+          <span class="finds-edit-collage" aria-hidden="true">
+            <img class="finds-edit-image-main" src="https://playtimebyeimmie.com/cdn/shop/products/18-inch-doll-outfit-accessories.jpg?v=1741631634&width=1000" alt="" loading="lazy" />
+            <img class="finds-edit-image-top" src="https://meowant.com/cdn/shop/files/SC10_7333ba40-1a02-4439-a863-490ad7e1f0de.jpg?v=1796627589&width=1946" alt="" loading="lazy" />
+            <img class="finds-edit-image-bottom" src="https://eovrzjssbyp.exactdn.com/wp-content/uploads/2026/11/Brixton-Sage-Green-Kitchen-Cabinets-01.jpg" alt="" loading="lazy" />
+            <span class="finds-edit-stamp">GOOD FINDS.<br/>SMARTER CHOICES.</span>
+          </span>
+        </a>
         <div class="hero-actions">
           <a class="hero-button primary" href="#featured-reel">▶ Watch Product Stories <span>→</span></a>
           <a class="hero-button secondary" href="/weekly-finds/">🛍️ Explore Weekly Finds <span>→</span></a>
@@ -327,12 +341,32 @@ const links = [
 
 
 
-        <div class="quick-category-grid" aria-label="Quick shopping links">
-          <a href="/weekly-finds/" class="quick-category deal"><span>🛍️</span><strong>Weekly Finds</strong><small>Fresh picks & recommendations</small></a>
-          <a href="/brands/" class="quick-category"><span>🏷️</span><strong>Brand Guides</strong><small>Explore featured partners</small></a>
-          <a href="/coupons/" class="quick-category"><span>💸</span><strong>Coupons & Offers</strong><small>Find ways to save</small></a>
-          <a href="/reviews/" class="quick-category"><span>⭐</span><strong>Product Reviews</strong><small>Research before buying</small></a>
-        </div>
+        <section class="visual-categories" aria-labelledby="visual-categories-title">
+          <div class="visual-categories-heading">
+            <span class="link-eyebrow">FIND SOMETHING YOU'LL LOVE</span>
+            <h2 id="visual-categories-title">Explore by category</h2>
+            <p>Start with what interests you. Discover useful products, thoughtful ideas and practical buying advice.</p>
+          </div>
+          <div class="visual-category-grid">
+            <a class="visual-category home" href="/categories/home-kitchen/">
+              <img src="https://eovrzjssbyp.exactdn.com/wp-content/uploads/2026/11/Brixton-Sage-Green-Kitchen-Cabinets-01.jpg" alt="Sage green kitchen cabinetry" loading="lazy" />
+              <span><small>HOME & LIVING</small><strong>Home & Kitchen</strong><b>Explore finds ↗</b></span>
+            </a>
+            <a class="visual-category beauty" href="/categories/beauty-personal-care/">
+              <img src="https://flikeze.com/cdn/shop/files/BASIC78_6.jpg?v=1769421162&width=900" alt="FliKEZE beauty and wellness technology" loading="lazy" />
+              <span><small>BEAUTY & STYLE</small><strong>Beauty & Personal Care</strong><b>Explore finds ↗</b></span>
+            </a>
+            <a class="visual-category tech" href="/categories/tech/">
+              <img src="https://fntcase.com/cdn/shop/files/6391ace427ade714b70fb966024ae804_a20f420e-d5d3-4d2b-88a6-10419faf4e25.jpg?v=1772271361" alt="Protective FNTCASE phone case" loading="lazy" />
+              <span><small>TECH & GADGETS</small><strong>Tech</strong><b>Explore finds ↗</b></span>
+            </a>
+            <a class="visual-category toys" href="/categories/toys-games/">
+              <img src="https://playtimebyeimmie.com/cdn/shop/products/18-inch-doll-outfit-accessories.jpg?v=1741631634&width=1000" alt="Matching doll and child play outfit" loading="lazy" />
+              <span><small>PLAY & DISCOVERY</small><strong>Toys & Games</strong><b>Explore finds ↗</b></span>
+            </a>
+          </div>
+          <a class="all-categories-link" href="/categories/">Browse all shopping categories <b aria-hidden="true">→</b></a>
+        </section>
         <div class="section-label destination-label"><span></span> EXPLORE BUY BETTER FINDS <span></span></div>
         <div class="link-list">
           {links.map((link) => (
@@ -375,9 +409,13 @@ const links = [
           </div>
         </section>
 
-        <a class="edit-link" href="https://thebuybetterfindsedit.substack.com/" target="_blank" rel="noopener noreferrer">
-          <span><strong>The Buy Better Finds Edit</strong><small>Smart shopping. Better finds. Read our Substack.</small></span>
-          <b>Read the Edit ↗</b>
+        <a class="edit-link" href="/blog/">
+          <span><strong>The Finds Edit</strong><small>Read the Buy Better Finds journal: new stories, product guides and shopping inspiration.</small></span>
+          <b>Explore the blog ↗</b>
+        </a>
+        <a class="edit-link newsletter-edit-link" href="https://thebuybetterfindsedit.substack.com/" target="_blank" rel="noopener noreferrer">
+          <span><strong>Follow The Finds Edit on Substack</strong><small>Get editorial updates and shopping inspiration in your inbox.</small></span>
+          <b>Visit Substack ↗</b>
         </a>
 
         <div class="site-link">
@@ -585,18 +623,55 @@ const links = [
   /* On mobile, surface the Sunshine featured card immediately below the tagline. */
   @media(max-width:760px){
     .links-wrap{display:flex;flex-direction:column}
-    .featured-reel,.featured-reel-copy{display:contents}
     .brand-lockup{order:1}
     .tagline{order:2}
     .sunshine-featured-card{order:3;margin:0 auto 18px!important}
     .links-hero h1{order:4}
     .intro{order:5}
-    .hero-actions{order:6}
-    .social-follow{order:7}
-    .featured-reel-video-grid{order:8}
-    .facebook-reel-feature{order:9}
-    .last-minute-gift-feature{order:10}
-    .latest-finds{order:11}
+    .finds-edit-spotlight{order:6}
+    .hero-actions{order:7}
+    .social-follow{order:8}
+    .featured-reel-video-grid{order:9}
+    .facebook-reel-feature{order:10}
+    .last-minute-gift-feature{order:11}
+    .latest-finds{order:12}
   }
+
+
+  /* Visual mini-site upgrade: editorial spotlight and image-led category navigation. */
+  .finds-edit-spotlight{display:grid;grid-template-columns:1fr 1.05fr;align-items:stretch;gap:22px;width:min(100%,860px);margin:20px auto 0;padding:13px;border:1px solid #dbe3ed;border-radius:18px;background:#fff;text-align:left;box-shadow:0 14px 34px #10233f12;transition:transform .2s ease,box-shadow .2s ease}
+  .finds-edit-spotlight:hover{transform:translateY(-3px);box-shadow:0 18px 40px #10233f1c}
+  .finds-edit-copy{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:18px 14px 18px 20px}
+  .finds-edit-kicker{color:#c8102e;font-size:9px;font-weight:950;letter-spacing:.17em}
+  .finds-edit-copy>strong{margin:9px 0;color:#10233f;font-family:Georgia,'Times New Roman',serif;font-size:clamp(35px,5vw,54px);font-weight:500;line-height:.98;letter-spacing:-.055em}
+  .finds-edit-copy>strong em{color:#c8102e;font-weight:500}
+  .finds-edit-dek{max-width:360px;color:#64748b;font-size:13px;line-height:1.65}
+  .finds-edit-button{display:inline-flex;align-items:center;gap:12px;margin-top:18px;padding:11px 15px;border-radius:7px;background:#c8102e;color:#fff;font-size:11px;font-weight:900}
+  .finds-edit-collage{position:relative;display:grid;grid-template-columns:1.15fr .85fr;grid-template-rows:1fr 1fr;gap:8px;min-height:260px;overflow:hidden;border-radius:12px;background:#e9edf2}
+  .finds-edit-collage img{display:block;width:100%;height:100%;min-height:0;object-fit:cover}
+  .finds-edit-image-main{grid-column:1;grid-row:1 / 3}
+  .finds-edit-image-top{grid-column:2;grid-row:1}
+  .finds-edit-image-bottom{grid-column:2;grid-row:2}
+  .finds-edit-stamp{position:absolute;left:12px;bottom:12px;padding:8px 10px;border:1px solid #ffffff70;border-radius:5px;background:#10233fe8;color:#fff;font-size:8px;font-weight:950;line-height:1.45;letter-spacing:.12em}
+  .visual-categories{margin:8px 0 28px}
+  .visual-categories-heading{margin-bottom:15px}
+  .visual-categories-heading h2{margin:5px 0;color:#10233f;font-size:clamp(24px,3vw,31px);letter-spacing:-.035em}
+  .visual-categories-heading p{max-width:650px;margin:0;color:#64748b;font-size:12px;line-height:1.6}
+  .visual-category-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+  .visual-category{position:relative;display:block;min-width:0;aspect-ratio:4/5;overflow:hidden;border-radius:14px;background:#e8edf3;box-shadow:0 7px 18px #10233f12}
+  .visual-category:after{position:absolute;inset:25% 0 0;content:"";background:linear-gradient(180deg,transparent 0%,#07172be8 100%)}
+  .visual-category img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+  .visual-category:hover img{transform:scale(1.055)}
+  .visual-category>span{position:absolute;z-index:1;right:13px;bottom:14px;left:13px;display:flex;flex-direction:column;align-items:flex-start;gap:5px;color:#fff}
+  .visual-category small{font-size:8px;font-weight:950;letter-spacing:.14em;color:#f4cbd1}
+  .visual-category strong{font-size:clamp(14px,1.45vw,19px);line-height:1.12}
+  .visual-category b{margin-top:4px;font-size:10px;font-weight:850}
+  .all-categories-link{display:flex;justify-content:center;align-items:center;gap:9px;margin:13px auto 0;padding:11px 15px;width:fit-content;border:1px solid #dbe3ed;border-radius:8px;background:#fff;color:#10233f;font-size:11px;font-weight:900}
+  .all-categories-link b{color:#c8102e;font-size:16px}
+  .newsletter-edit-link{margin-top:8px;background:#f8fafc}
+  @media(max-width:900px){.visual-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.visual-category{aspect-ratio:5/4}}
+  @media(max-width:760px){.finds-edit-spotlight{grid-template-columns:1fr;gap:10px;margin:0 auto 16px;padding:10px;width:100%;box-sizing:border-box}.finds-edit-copy{padding:13px 10px 8px}.finds-edit-copy>strong{font-size:39px}.finds-edit-dek{font-size:12px}.finds-edit-collage{min-height:205px;grid-template-columns:1.1fr .9fr}.visual-categories{margin-top:4px}.visual-category-grid{gap:9px}.visual-category{aspect-ratio:4/5}.visual-category>span{right:9px;bottom:10px;left:9px}.visual-category strong{font-size:14px}.visual-category small{font-size:7px}}
+  @media(max-width:480px){.finds-edit-collage{min-height:180px}.visual-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.visual-category{aspect-ratio:4/5}.visual-category strong{font-size:13px}}
+  @media(prefers-reduced-motion:reduce){.finds-edit-spotlight,.visual-category img{transition:none}.finds-edit-spotlight:hover,.visual-category:hover img{transform:none}}
 
 </style>
