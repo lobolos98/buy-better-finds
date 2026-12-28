@@ -27,6 +27,22 @@ const nano1Link = 'https://www.awin1.com/cread.php?awinmid=36144&awinaffid=31190
   <a slot="contents" href="#use-cases">Who might like a portable espresso maker?</a>
   <a slot="contents" href="#checklist">What to check before buying</a>
 
+
+  <nav class="outin-category-cards" aria-label="Explore OutIn categories">
+    <a class="outin-category-card" href="https://www.awin1.com/cread.php?awinmid=36144&amp;awinaffid=3119041&amp;ued=https%3A%2F%2Foutin.com%2Fcollections%2Foutin-portable-espresso-machine" target="_blank" rel="sponsored nofollow noopener noreferrer">
+      <span class="outin-card-number">01</span><strong>Espresso Machines</strong><span class="outin-card-link">Explore machines ↗</span>
+    </a>
+    <a class="outin-category-card" href="https://www.awin1.com/cread.php?awinmid=36144&amp;awinaffid=3119041&amp;ued=https%3A%2F%2Foutin.com%2Fcollections%2Faccessories" target="_blank" rel="sponsored nofollow noopener noreferrer">
+      <span class="outin-card-number">02</span><strong>Coffee Gear</strong><span class="outin-card-link">Explore coffee gear ↗</span>
+    </a>
+    <a class="outin-category-card" href="https://www.awin1.com/cread.php?awinmid=36144&amp;awinaffid=3119041&amp;ued=https%3A%2F%2Foutin.com%2Fcollections%2Fall" target="_blank" rel="sponsored nofollow noopener noreferrer">
+      <span class="outin-card-number">03</span><strong>New Release</strong><span class="outin-card-link">See what's new ↗</span>
+    </a>
+    <a class="outin-category-card" href="https://www.awin1.com/cread.php?awinmid=36144&amp;awinaffid=3119041&amp;ued=https%3A%2F%2Foutin.com%2Fcollections%2Fgifts" target="_blank" rel="sponsored nofollow noopener noreferrer">
+      <span class="outin-card-number">04</span><strong>Gifts &amp; Customization</strong><span class="outin-card-link">Explore gifts ↗</span>
+    </a>
+  </nav>
+
   <div class="outin-intro-panel">
     <span>THE COFFEE CORNER</span>
     <h2>Fresh espresso, beyond the kitchen counter.</h2>
@@ -100,6 +116,12 @@ const nano1Link = 'https://www.awin1.com/cread.php?awinmid=36144&awinaffid=31190
 </BlogArticleLayout>
 
 <style>
+.outin-category-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:24px 0 30px}
+.outin-category-card{min-height:150px;display:flex;flex-direction:column;justify-content:space-between;padding:18px 16px;background:#142b45;color:#fff;text-decoration:none;border-bottom:4px solid #c8102e;transition:transform .2s ease,background .2s ease}
+.outin-category-card:hover{background:#203d5c;transform:translateY(-2px)}
+.outin-card-number{font:800 .65rem Arial,Helvetica,sans-serif;letter-spacing:.14em;color:#e9b9c2}
+.outin-category-card strong{font:500 clamp(1rem,1.5vw,1.25rem)/1.2 Georgia,'Times New Roman',serif}
+.outin-card-link{font:800 .65rem Arial,Helvetica,sans-serif;letter-spacing:.04em;color:#fff}
 .outin-intro-panel,.outin-final-cta{margin:28px 0;padding:28px;background:#edf1f4;border-left:4px solid #c8102e}
 .outin-intro-panel>span,.outin-final-cta>span,.outin-kicker{font:800 .65rem/1.4 Arial,Helvetica,sans-serif;letter-spacing:.14em;color:#c8102e}
 .outin-intro-panel h2,.outin-final-cta h2{margin:10px 0;color:#142b45;font:500 clamp(1.6rem,3vw,2.2rem)/1.2 Georgia,'Times New Roman',serif}
@@ -111,5 +133,5 @@ const nano1Link = 'https://www.awin1.com/cread.php?awinmid=36144&awinaffid=31190
 .outin-summary{font-size:.88rem;line-height:1.6;color:#68727c}
 .outin-compare ul{padding-left:20px;font-size:.86rem;line-height:1.7;color:#424b53}
 .outin-compare article>a{margin-top:8px}
-@media(max-width:650px){.outin-compare{grid-template-columns:1fr}.outin-intro-panel,.outin-final-cta{padding:21px}}
+@media(max-width:760px){.outin-category-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}\n@media(max-width:420px){.outin-category-card{min-height:130px;padding:14px 12px}}\n@media(max-width:650px){.outin-compare{grid-template-columns:1fr}.outin-intro-panel,.outin-final-cta{padding:21px}}
 </style>
