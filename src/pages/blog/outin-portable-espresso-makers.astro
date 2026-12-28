@@ -47,6 +47,32 @@ const nano1Link = 'https://www.awin1.com/cread.php?awinmid=36144&awinaffid=31190
     </a>
   </nav>
 
+
+  <section class="outin-gift-offers" aria-labelledby="outin-gift-offers-title">
+    <p class="outin-offer-eyebrow">LIMITED-TIME GIFT SET OFFERS</p>
+    <h2 id="outin-gift-offers-title">OutIn Gift Sets: Save 30%</h2>
+    <p class="outin-offer-intro">Two gift-ready portable espresso setups currently listed at 30% off. Check the live product page for availability and the latest offer before ordering.</p>
+    <div class="outin-gift-grid">
+      <article class="outin-gift-card">
+        <span class="outin-offer-tag">30% OFF</span>
+        <p class="outin-gift-type">FESTIVE GIFT SET</p>
+        <h3>OutIn Mino Festive Gift Set</h3>
+        <p class="outin-gift-price">$195.99 <s>$299.99</s></p>
+        <p class="outin-gift-copy">A seasonal Mino bundle featuring the Moss Green portable espresso maker, an exclusive Golden 18g Basket Plus and a foldable stand.</p>
+        <a href="https://www.awin1.com/cread.php?awinmid=36144&amp;awinaffid=3119041&amp;ued=https%3A%2F%2Foutin.com%2Fproducts%2Foutin-mino-festive-gift-set" target="_blank" rel="sponsored nofollow noopener noreferrer">Check Price ↗</a>
+      </article>
+      <article class="outin-gift-card">
+        <span class="outin-offer-tag">30% OFF</span>
+        <p class="outin-gift-type">LIMITED-EDITION GIFT SET</p>
+        <h3>OutIn Nano Lotus Gift Set</h3>
+        <p class="outin-gift-price">$139.99 <s>$199.99</s></p>
+        <p class="outin-gift-copy">A Lotus-inspired gift set built around the original Nano portable espresso maker. Review the product listing for the current set contents and available options.</p>
+        <a href="https://www.awin1.com/cread.php?awinmid=36144&amp;awinaffid=3119041&amp;ued=https%3A%2F%2Foutin.com%2Fproducts%2Foutin-nano-lotus-gift-set" target="_blank" rel="sponsored nofollow noopener noreferrer">Check Price ↗</a>
+      </article>
+    </div>
+    <p class="outin-offer-note">Prices and promotions can change. The amounts shown reflect the offer supplied for this feature; confirm the current price, set contents, shipping and availability on OutIn’s product page.</p>
+  </section>
+
   <div class="outin-intro-panel">
     <span>THE COFFEE CORNER</span>
     <h2>Fresh espresso, beyond the kitchen counter.</h2>
@@ -172,6 +198,19 @@ const nano1Link = 'https://www.awin1.com/cread.php?awinmid=36144&awinaffid=31190
   letter-spacing: .04em;
   color: #fff;
 }
+.outin-gift-offers { margin: 30px 0; padding: 26px; background: #f7f4ef; border: 1px solid #e6ded2; }
+.outin-offer-eyebrow, .outin-gift-type { margin: 0 0 8px; color: #c8102e; font: 800 .66rem Arial, Helvetica, sans-serif; letter-spacing: .13em; }
+.outin-gift-offers > h2 { margin: 0 0 8px; color: #142b45; font: 500 clamp(1.6rem, 3vw, 2.1rem)/1.2 Georgia, 'Times New Roman', serif; }
+.outin-offer-intro, .outin-offer-note { color: #59636c; font-size: .9rem; line-height: 1.65; }
+.outin-gift-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 18px 0; }
+.outin-gift-card { position: relative; padding: 22px; background: #fff; border: 1px solid #e0e4e8; border-top: 3px solid #c8102e; }
+.outin-offer-tag { display: inline-block; margin-bottom: 15px; padding: 6px 9px; background: #c8102e; color: #fff; font: 800 .68rem Arial, Helvetica, sans-serif; letter-spacing: .06em; }
+.outin-gift-card h3 { margin: 0 0 8px; color: #142b45; font: 500 1.35rem/1.25 Georgia, 'Times New Roman', serif; }
+.outin-gift-price { margin: 10px 0; color: #142b45; font: 800 1.45rem Arial, Helvetica, sans-serif; }
+.outin-gift-price s { margin-left: 7px; color: #87909a; font: 400 .9rem Arial, Helvetica, sans-serif; }
+.outin-gift-copy { min-height: 68px; color: #59636c; font-size: .88rem; line-height: 1.6; }
+.outin-gift-card > a { display: inline-flex; margin-top: 8px; padding: 12px 16px; background: #c8102e; color: #fff; text-decoration: none; font: 800 .72rem Arial, Helvetica, sans-serif; }
+.outin-offer-note { margin-bottom: 0; font-size: .78rem; }
 .outin-intro-panel, .outin-final-cta {
   margin: 28px 0;
   padding: 28px;
@@ -232,6 +271,9 @@ const nano1Link = 'https://www.awin1.com/cread.php?awinmid=36144&awinaffid=31190
   .outin-category-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 650px) {
+  .outin-gift-offers { padding: 20px 16px; }
+  .outin-gift-grid { grid-template-columns: minmax(0, 1fr); }
+  .outin-gift-copy { min-height: 0; }
   .outin-compare { grid-template-columns: minmax(0, 1fr); }
   .outin-compare article { padding: 22px 20px; }
   .outin-compare h3 { font-size: 1.7rem; }
