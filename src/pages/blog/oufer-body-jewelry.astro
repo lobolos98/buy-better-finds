@@ -6,11 +6,26 @@ const heroImage = 'https://images.unsplash.com/photo-1611652022419-a9419f74343d?
 const affiliateLink = 'https://www.awin1.com/cread.php?awinmid=91941&awinaffid=3119041';
 const christmasAffiliateLink = 'https://www.awin1.com/cread.php?awinmid=91941&awinaffid=3119041&ued=https%3A%2F%2Fwww.ouferbodyjewelry.com%2Fcollections%2Fchristmas-body-piercing-jewelry';
 ---
-<BlogArticleLayout title={title} description={description} image={heroImage} imageAlt="Close-up editorial photograph of delicate gold jewelry" category="STYLE & ACCESSORIES" readingTime="5 MIN READ" dek="From everyday titanium studs to statement septum rings and 14K gold designs, explore the styles and shopping details that make body jewelry a personal choice." related={[{title:'Explore more style and accessories stories',href:'/blog/'},{title:'Browse lifestyle finds',href:'/categories/lifestyle/'}]}>
+<BlogArticleLayout title={title} description={description} image={heroImage} imageAlt="Close-up editorial photograph of delicate gold jewelry" hideHeroImage={true} category="STYLE & ACCESSORIES" readingTime="5 MIN READ" dek="From everyday titanium studs to statement septum rings and 14K gold designs, explore the styles and shopping details that make body jewelry a personal choice." related={[{title:'Explore more style and accessories stories',href:'/blog/'},{title:'Browse lifestyle finds',href:'/categories/lifestyle/'}]}>
   <a slot="contents" href="#styles">Styles to explore</a>
   <a slot="contents" href="#materials">Understanding materials</a>
   <a slot="contents" href="#fit">Fit, sizing and care</a>
   <a slot="contents" href="#returns">Before you order</a>
+  <nav class="oufer-category-cards" aria-label="Explore OUFER body jewelry categories">
+    <a class="oufer-category-card" href="https://www.awin1.com/cread.php?awinmid=91941&amp;awinaffid=3119041&amp;ued=https%3A%2F%2Fwww.ouferbodyjewelry.com%2Fcollections%2Fnose-rings" target="_blank" rel="sponsored nofollow noopener noreferrer">
+      <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Delicate gold nose jewelry" loading="lazy" />
+      <span class="oufer-card-number">01</span><strong>Nose &amp; Septum Jewelry</strong><span class="oufer-card-link">Explore nose styles ↗</span>
+    </a>
+    <a class="oufer-category-card" href="https://www.awin1.com/cread.php?awinmid=91941&amp;awinaffid=3119041&amp;ued=https%3A%2F%2Fwww.ouferbodyjewelry.com%2Fcollections%2Fcartilage-earrings" target="_blank" rel="sponsored nofollow noopener noreferrer">
+      <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Gold and crystal cartilage earrings" loading="lazy" />
+      <span class="oufer-card-number">02</span><strong>Cartilage &amp; Ear Jewelry</strong><span class="oufer-card-link">Explore ear styles ↗</span>
+    </a>
+    <a class="oufer-category-card" href="https://www.awin1.com/cread.php?awinmid=91941&amp;awinaffid=3119041&amp;ued=https%3A%2F%2Fwww.ouferbodyjewelry.com%2Fcollections%2Ftitanium-body-jewelry" target="_blank" rel="sponsored nofollow noopener noreferrer">
+      <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Minimal polished body jewelry" loading="lazy" />
+      <span class="oufer-card-number">03</span><strong>Titanium &amp; Everyday Styles</strong><span class="oufer-card-link">Explore titanium ↗</span>
+    </a>
+  </nav>
+
   <p>Body jewelry is a small detail that can make a look feel distinctly yours. A minimal nose hoop, a sparkling cartilage stud or a more expressive septum ring can add personality without changing your entire outfit.</p>
   <p><strong>OUFER Body Jewelry</strong> offers a broad selection of piercing jewelry in different styles, finishes and materials. Its catalog includes nose and septum rings, cartilage and helix earrings, belly button rings, eyebrow jewelry and more. Here is a closer look at what you can browse and what to check before choosing a piece.</p>
   <div class="tip-card"><span>THE STYLE EDIT</span><p>Explore the <a href={affiliateLink} target="_blank" rel="sponsored nofollow noopener noreferrer">OUFER Body Jewelry collection</a> and compare the exact design, material and size listed for each item.</p></div>
@@ -106,6 +121,16 @@ const christmasAffiliateLink = 'https://www.awin1.com/cread.php?awinmid=91941&aw
   <p class="closing-note">OUFER offers plenty of styles to browse, from simple everyday designs to more decorative pieces. The best place to start is with the piercing you are shopping for, then narrow the options by material, measurements and the look you want.</p>
 </BlogArticleLayout>
 <style>
+.oufer-category-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:24px 0 32px}
+.oufer-category-card{position:relative;isolation:isolate;display:flex;min-width:0;min-height:210px;flex-direction:column;justify-content:space-between;overflow:hidden;padding:17px;background:#142b45;color:#fff!important;text-decoration:none!important;border-bottom:4px solid #c8102e;box-sizing:border-box}
+.oufer-category-card:before{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,20,33,.06) 15%,rgba(8,20,33,.82) 100%);content:""}
+.oufer-category-card img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;transition:transform .25s ease}
+.oufer-category-card:hover img{transform:scale(1.04)}
+.oufer-card-number{font:800 .65rem Arial,Helvetica,sans-serif;letter-spacing:.14em;color:#f1c4cc}
+.oufer-category-card strong{font:500 clamp(1rem,1.7vw,1.3rem)/1.2 Georgia,'Times New Roman',serif;color:#fff}
+.oufer-card-link{font:800 .65rem Arial,Helvetica,sans-serif;letter-spacing:.04em;color:#fff}
+@media(max-width:650px){.oufer-category-cards{grid-template-columns:1fr;gap:12px;margin:20px 0 28px}.oufer-category-card{min-height:155px;padding:15px}.oufer-category-card strong{font-size:1.15rem}}
+
 .product-feature{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr);gap:23px;align-items:center;margin:30px 0;padding:0 0 28px;border-bottom:1px solid #e5ded2;font-family:Arial,Helvetica,sans-serif}
 .product-feature>a{display:block;overflow:hidden;background:#f1ece5}
 .product-feature img{display:block;width:100%;aspect-ratio:1/1;object-fit:contain}
