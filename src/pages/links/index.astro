@@ -62,25 +62,39 @@ const links = [
         <p class="tagline">Smart shopping. Better finds.</p>
         <h1>Smart shopping starts with a better find.</h1>
         <p class="intro">Watch product stories, discover the finds behind them, and explore deals, brand guides, and practical buying advice—all in one place.</p>
-        <div class="sunshine-featured-placement"><article class="latest-find-card sunshine-featured-card">
-              <a class="latest-find-image sunshine-feature-image" href="https://tidd.ly/49mE2jX" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="Explore the Sunshine Tienda collection">
-                <div class="sunshine-promo-art" aria-hidden="true">
-                  <img src="https://www.sunshinetienda.com/cdn/shop/files/L_A.png?v=1749308094&width=1088" alt="" loading="lazy" />
-                  <span class="sunshine-palm">☀</span>
-                  <span class="sunshine-art-kicker">BE VACATION HAPPY</span>
-                  <strong>Sunshine<br />Tienda</strong>
-                  <span class="sunshine-art-subtitle">COLORFUL STYLE · RESORT FINDS</span>
-                </div>
-                <span>FEATURED FIND</span>
-              </a>
-              <div class="latest-find-copy">
-                <span class="latest-find-category">RESORT FASHION & ACCESSORIES</span>
-                <h2 id="featured-reel-title">Sunshine Tienda</h2>
-                <p class="sunshine-sale-callout">30% OFF JEWELRY</p>
-                <p>Explore colorful resort clothing, palm hats, statement jewelry, bags, and vacation-inspired finds for gifting or your next getaway.</p>
-                <a class="latest-find-cta" href="https://tidd.ly/49mE2jX" target="_blank" rel="sponsored nofollow noopener noreferrer">Explore Sunshine Tienda ↗</a>
+        <div class="sunshine-featured-placement">
+          <article class="latest-find-card sunshine-featured-card">
+            <a class="latest-find-image sunshine-feature-image" href="https://tidd.ly/49mE2jX" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="Explore the Sunshine Tienda collection">
+              <div class="sunshine-promo-art" aria-hidden="true">
+                <img src="https://www.sunshinetienda.com/cdn/shop/files/L_A.png?v=1749308094&width=1088" alt="" loading="lazy" />
+                <span class="sunshine-palm">☀</span>
+                <span class="sunshine-art-kicker">BE VACATION HAPPY</span>
+                <strong>Sunshine<br />Tienda</strong>
+                <span class="sunshine-art-subtitle">COLORFUL STYLE · RESORT FINDS</span>
               </div>
-            </article></div>
+              <span>FEATURED FIND</span>
+            </a>
+            <div class="latest-find-copy">
+              <span class="latest-find-category">RESORT FASHION & ACCESSORIES</span>
+              <h2 id="featured-reel-title">Sunshine Tienda</h2>
+              <p class="sunshine-sale-callout">30% OFF JEWELRY</p>
+              <p>Explore colorful resort clothing, palm hats, statement jewelry, bags, and vacation-inspired finds for gifting or your next getaway.</p>
+              <a class="latest-find-cta" href="https://tidd.ly/49mE2jX" target="_blank" rel="sponsored nofollow noopener noreferrer">Explore Sunshine Tienda ↗</a>
+            </div>
+          </article>
+          <article class="latest-find-card sunshine-featured-card amazon-newyear-card">
+            <a class="latest-find-image" href="https://a.co/d/00mPEJ15" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="Shop New Year's Eve party decorations on Amazon">
+              <img src="https://images.unsplash.com/photo-1467810563316-b5476525c0f9?auto=format&fit=crop&w=1200&q=85" alt="Festive New Year's Eve celebration with sparkling fireworks" loading="lazy" />
+              <span>AMAZON IDEA LIST</span>
+            </a>
+            <div class="latest-find-copy">
+              <span class="latest-find-category">RING IN 2027</span>
+              <h2>New Year's Eve Party Decorations</h2>
+              <p>Discover Amazon finds for a festive New Year's Eve celebration, from party decorations to finishing touches for ringing in 2027.</p>
+              <a class="latest-find-cta" href="https://a.co/d/00mPEJ15" target="_blank" rel="sponsored nofollow noopener noreferrer">Shop Amazon New Year's Finds ↗</a>
+            </div>
+          </article>
+        </div>
         <a class="finds-edit-spotlight" href="/blog/" aria-label="Explore The Finds Edit blog">
           <span class="finds-edit-copy">
             <span class="finds-edit-kicker">THE BUY BETTER FINDS JOURNAL</span>
@@ -600,8 +614,12 @@ const links = [
   @media(max-width:760px){.links-wrap{width:min(100% - 32px,560px)}.link-list{grid-template-columns:minmax(0,1fr)}.link-card{width:100%;min-width:0;box-sizing:border-box}.quick-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.quick-category{min-height:108px}.brand-shortcut-list{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-product-strip img{width:45px;height:45px}.hero-product-strip{gap:8px}.hero-product-strip span{max-width:95px;line-height:1.35}}
   @media(max-width:480px){.brand-shortcut-list a{min-height:170px}.brand-image{height:82px}.edit-link{align-items:flex-start;flex-direction:column;gap:7px}.links-hero{padding:38px 0 32px}.links-hero h1{font-size:36px}.intro{font-size:14px}.hero-actions{flex-direction:column;align-items:stretch;padding:0 8px}.hero-button{width:100%;box-sizing:border-box}.link-card{padding:14px 12px;gap:11px}.link-visual{flex-basis:43px;width:43px;height:43px;font-size:23px}.link-card strong{font-size:15px}.link-description{font-size:11px}.link-arrow{font-size:19px}.brand-shortcuts{padding:15px}.brand-shortcut-list{gap:7px}.brand-shortcut-list a{min-height:135px;padding:10px}.site-link{gap:9px;padding:12px}.site-link>div span{font-size:9px}.site-link>a{font-size:10px}}
   @media(prefers-reduced-motion:reduce){.link-card{transition:none}.link-card:hover{transform:none}}
-  /* Keep the Sunshine featured promotion compact and centered without changing the Reel layout. */
-  .sunshine-featured-placement .sunshine-featured-card{width:min(100%,420px);margin:0 auto}
+  /* Pair the Sunshine Tienda and Amazon seasonal feature cards at equal size. */
+  .sunshine-featured-placement{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:18px;width:100%;max-width:860px;margin:20px auto 0}
+  .sunshine-featured-placement .sunshine-featured-card{width:100%;min-width:0;margin:0;box-sizing:border-box}
+  .amazon-newyear-card .latest-find-image img{padding:0;object-fit:cover}
+  .amazon-newyear-card .latest-find-copy h2{font-size:clamp(18px,2vw,22px)}
+  @media(max-width:760px){.sunshine-featured-placement{grid-template-columns:minmax(0,1fr);max-width:420px;gap:14px;margin:0 auto 18px!important}.sunshine-featured-placement .sunshine-featured-card{margin:0 auto!important}}
   .sunshine-featured-card .sunshine-sale-callout{margin:8px 0 10px;color:#c8102e;font-size:clamp(23px,3vw,30px);font-weight:1000;line-height:1.05;letter-spacing:-.035em;text-align:center}
 
 
