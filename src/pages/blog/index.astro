@@ -4,6 +4,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 const title = 'The Finds Edit | Shopping Ideas & Product Advice | Buy Better Finds';
 const description = 'The Finds Edit by Buy Better Finds: thoughtful shopping ideas, seasonal inspiration, and practical advice to help you choose what is worth buying.';
 const quickLinkPosts = [
+  { title: 'Personalized Gifts That Tell a Story: 4 Unique Keepsakes Worth Giving', href: '/blog/personalized-gifts-that-tell-a-story/', date: '2026-12-29' },
   { title: 'Make 2027 Shine: New Year’s Eve Decorations That Bring the Party', href: '/blog/new-years-eve-decorations-2027/', date: '2026-12-28' },
   { title: 'Playtime by Eimmie: 18-Inch Doll Outfits, Matching Sets & Playsets', href: '/blog/playtime-by-eimmie-doll-gifts/', date: '2026-12-24' },
   { title: 'MeoWant Pet Products: Smart Litter Boxes, Feeders & Fountains', href: '/blog/smart-pet-essentials-meowant/', date: '2026-12-23' },
@@ -70,6 +71,14 @@ const legoCoverImage = 'https://brkox.com/cdn/shop/files/621342c0-cf06-4c1d-b6f6
         <div class="section-intro"><div><p class="section-kicker">THE LATEST</p><h2 id="latest-title">A little inspiration goes a long way.</h2></div><p>Practical ideas and useful details to help you shop with a plan.</p></div>
         <div class="latest-layout">
           <div class="story-grid">
+          <article class="story-card">
+            <a class="sayaww-editorial-cover" href="/blog/personalized-gifts-that-tell-a-story/" aria-label="Read the Say Aww personalized gifts guide">
+              <img src="https://sayaww.com/brand/press/say-aww-city-navy-new-york-leather-sofa-1440.jpg?v=92bc1c17" alt="Say Aww personalized city map poster in a black frame" loading="lazy" decoding="async" />
+              <span class="sayaww-editorial-kicker">THE PERSONALIZED GIFT EDIT</span><strong>Make memories<br/><em>part of the room.</em></strong><small>Map posters · Star maps · Birth charts · Golf maps</small>
+            </a>
+            <div class="story-card-copy"><p class="story-meta">GIFTS &amp; PERSONALIZED FINDS <span>•</span> <time datetime="2026-12-29">DECEMBER 29, 2026</time> <span>•</span> GIFT GUIDE</p><h3><a href="/blog/personalized-gifts-that-tell-a-story/">Personalized Gifts That Tell a Story: 4 Unique Keepsakes Worth Giving</a></h3><p class="story-summary">Explore personalized map posters, custom star maps, birth chart prints and golf course maps for meaningful occasions and memorable gifts.</p><a class="small-link" href="/blog/personalized-gifts-that-tell-a-story/">Read the Say Aww gift guide →</a></div>
+          </article>
+
 
           <article class="story-card">
             <a class="outin-editorial-cover" href="/blog/outin-portable-espresso-makers/" aria-label="Read the OutIn portable espresso maker feature">
@@ -544,4 +553,13 @@ const legoCoverImage = 'https://brkox.com/cdn/shop/files/621342c0-cf06-4c1d-b6f6
 .playtime-editorial-cover strong{margin-top:auto;font:500 clamp(1.9rem,3vw,2.5rem)/.98 Georgia,serif;letter-spacing:-.04em}
 .playtime-editorial-cover strong em{font-weight:400;color:#f2c8d0}
 .playtime-editorial-cover small{font-size:.72rem;line-height:1.5;font-weight:700}
+
+.sayaww-editorial-cover{position:relative;display:flex;min-height:250px;aspect-ratio:1.27;flex-direction:column;justify-content:space-between;gap:12px;padding:24px;overflow:hidden;background:#1c2735;color:#fff;text-decoration:none}
+.sayaww-editorial-cover:after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(8,15,26,.12),rgba(8,15,26,.94));pointer-events:none}
+.sayaww-editorial-cover>*:not(img){position:relative;z-index:2}
+.sayaww-editorial-cover img{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover}
+.sayaww-editorial-kicker{font-size:.62rem;font-weight:800;letter-spacing:.14em}
+.sayaww-editorial-cover strong{margin-top:auto;font:500 clamp(2rem,3vw,2.65rem)/.98 Georgia,'Times New Roman',serif;letter-spacing:-.04em}
+.sayaww-editorial-cover strong em{font-weight:400;color:#f2d8df}
+.sayaww-editorial-cover small{font-size:.72rem;line-height:1.45;font-weight:700}
 </style>
