@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff1ed"/><stop offset=".55" stop-color="#f8dce2"/><stop offset="1" stop-color="#f3c6d0"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+ <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e94d63"/><stop offset="1" stop-color="#a81735"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#8d1e35" flood-opacity=".18"/></filter>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/>
+<circle cx="180" cy="110" r="180" fill="url(#glow)"/><circle cx="1040" cy="180" r="220" fill="url(#glow)"/>
+<g fill="#bd203b" opacity=".9"><path d="M115 210 C55 160 82 95 132 122 C158 83 220 116 194 170 C180 198 145 219 145 219Z"/><path d="M1010 105 C965 65 985 20 1024 40 C1052 8 1095 39 1075 78 C1060 101 1034 118 1034 118Z"/><path d="M1080 560 C1034 520 1054 475 1093 495 C1121 463 1162 494 1142 533 C1128 556 1102 573 1102 573Z"/></g>
+<g filter="url(#shadow)">
+ <rect x="230" y="100" width="740" height="535" rx="48" fill="#fffaf7" stroke="#b21f3a" stroke-width="10"/>
+ <path d="M600 210 C500 105 350 195 420 305 C465 380 600 470 600 470 C600 470 735 380 780 305 C850 195 700 105 600 210Z" fill="#fff0ed" stroke="#d52c49" stroke-width="8"/>
+ <text x="600" y="290" text-anchor="middle" font-family="Arial,sans-serif" font-size="82" font-weight="900" letter-spacing="2" fill="#142b45">GIFTS</text>
+ <text x="600" y="375" text-anchor="middle" font-family="Arial,sans-serif" font-size="46" font-weight="900" letter-spacing="8" fill="#bd203b">FOR</text>
+ <text x="600" y="465" text-anchor="middle" font-family="Arial,sans-serif" font-size="100" font-weight="900" letter-spacing="2" fill="#142b45">HER</text>
+ <path d="M490 500 H710" stroke="#bd203b" stroke-width="5" stroke-linecap="round"/>
+ <text x="600" y="555" text-anchor="middle" font-family="Georgia,serif" font-size="27" fill="#7d3040">A little something lovely</text>
+</g>
+<g>
+ <rect x="42" y="600" width="250" height="155" rx="18" fill="#f7c5ce" stroke="#fff8f4" stroke-width="8"/>
+ <path d="M42 650 H292 M167 600 V755" stroke="#b51f3c" stroke-width="16"/>
+ <path d="M167 600 C110 535 78 590 142 625 C95 560 185 555 167 600 C190 545 270 560 192 625 C250 585 220 535 167 600Z" fill="#bd203b"/>
+ <rect x="915" y="620" width="240" height="135" rx="18" fill="#fff9f5" stroke="#dba4ad" stroke-width="5"/>
+ <path d="M1035 640 C970 585 925 660 1035 730 C1145 660 1100 585 1035 640Z" fill="url(#red)"/>
+</g>
+<g fill="#bd203b" opacity=".8"><circle cx="340" cy="700" r="8"/><circle cx="385" cy="730" r="5"/><circle cx="825" cy="700" r="7"/><circle cx="865" cy="735" r="5"/></g>
+</svg>
