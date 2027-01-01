@@ -2,10 +2,11 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 
 const currentMonth = new Date().getMonth();
+const currentYear = new Date().getFullYear();
 const seasonalWindow = currentMonth >= 8 && currentMonth <= 10
   ? { season: 'Fall', headline: 'Fall, Halloween & Christmas Shopping', intro: 'Shop the season in one place—from fall favorites and Halloween finds to Christmas gifts, festive home picks, and upcoming holiday deals.', events: ['Fall finds', 'Halloween favorites', 'Christmas gifts & decor', 'Seasonal shopping events'] }
   : currentMonth >= 11 || currentMonth <= 1
-    ? { season: 'Winter', headline: 'Winter & Holiday Shopping', intro: 'Find timely gift ideas, winter essentials, clearance opportunities, and the next big shopping events.', events: ['Holiday gifts', 'Winter essentials', 'Last-minute gifts', 'New Year deals'] }
+    ? { season: 'Winter', headline: 'Winter & Valentine’s Day Shopping', intro: 'Explore Valentine’s Day gift ideas early, alongside winter essentials, clearance opportunities and timely shopping finds.', events: ['Valentine’s Day gift guide', 'Gifts for partners, friends & family', 'Personalized keepsakes', 'Winter essentials'] }
     : currentMonth >= 2 && currentMonth <= 4
       ? { season: 'Spring', headline: 'Spring Deals & Holidays', intro: 'Follow seasonal refreshes, spring events, gifts, and products worth watching as the season changes.', events: ['Spring refresh', 'Easter', 'Mother’s Day', 'Memorial Day'] }
       : { season: 'Summer', headline: 'Summer Deals & Shopping Events', intro: 'Track summer essentials, travel finds, outdoor gear, gifts, and major shopping events.', events: ['Summer essentials', 'Father’s Day', 'July 4th', 'Back to school'] };
@@ -19,8 +20,15 @@ const hubs = [
     alt: 'LEGO Halloween Pumpkin Lantern'
   },
   {
-    title: 'Christmas Finds',
-    text: 'Thoughtful gifts, stocking stuffers, cozy home comforts, and holiday shopping ideas for the 2026 season.',
+    title: 'Valentine’s Day Gift Guide',
+    text: 'Thoughtful gift ideas for partners, friends, family and yourself, including personalized keepsakes and useful finds.',
+    href: '/blog/valentines-day-gift-ideas-2027/',
+    image: 'https://sayaww.com/brand/press/say-aww-star-space-fireplace-1440.jpg?v=73513d98',
+    alt: 'Personalized star map poster for a meaningful date'
+  },
+  {
+    title: 'Christmas 2026 Archive',
+    text: 'Revisit last season’s Christmas gift guides, stocking stuffers and holiday finds.',
     href: '/categories/seasonal-holidays/christmas/',
     image: 'https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=900&q=85',
     alt: 'Christmas gifts wrapped with festive ribbons'
@@ -64,7 +72,7 @@ const hubs = [
           <div class="eyebrow">SHOP WHAT'S TIMELY</div>
           <h1>{seasonalWindow.headline}</h1>
           <p>{seasonalWindow.intro}</p>
-          <div class="season-tag"><span>{seasonalWindow.season} 2026</span><strong>Updated as shopping trends change</strong></div>
+          <div class="season-tag"><span>{seasonalWindow.season} {currentYear}</span><strong>Updated as shopping trends change</strong></div>
         </div>
         <div class="season-card">
           <span class="card-label">ON THE RADAR</span>
@@ -88,10 +96,10 @@ const hubs = [
       </div>
       <div class="hub-grid">
         {hubs.map((hub) => (
-          <a class:list={['hub-card', hub.title === 'Christmas Finds' && 'hub-card-featured']} href={hub.href}>
+          <a class:list={['hub-card', hub.title === 'Valentine’s Day Gift Guide' && 'hub-card-featured']} href={hub.href}>
             <div class="hub-image">
               <img src={hub.image} alt={hub.alt} loading="lazy" />
-              {hub.title === 'Christmas Finds' && <span class="hub-feature-label">NEW FOR CHRISTMAS 2026</span>}
+              {hub.title === 'Christmas Finds' && <span class="hub-feature-label">VALENTINE’S DAY 2027</span>}
               <span class="hub-arrow">→</span>
             </div>
             <div class="hub-content">
@@ -118,7 +126,7 @@ const hubs = [
         <div><strong>Jan–Mar</strong><span>New Year • Valentine’s • Winter clearance • Spring refresh</span></div>
         <div><strong>Apr–Jun</strong><span>Easter • Mother’s Day • Father’s Day • Memorial Day • Summer</span></div>
         <div><strong>Jul–Sep</strong><span>July 4th • Summer deals • Back to school • Fall prep</span></div>
-        <div><strong>Oct–Dec</strong><span>Halloween • Holiday gifts • Seasonal shopping • Christmas • Christmas</span></div>
+        <div><strong>Oct–Dec</strong><span>Halloween • Holiday gifts • Seasonal shopping • Christmas archive</span></div>
       </div>
     </div>
   </section>
