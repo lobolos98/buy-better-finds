@@ -151,10 +151,18 @@ const links = [
             <div>
               <span class="link-eyebrow">SHOP SMARTER</span>
               <h2 id="latest-finds-title">Featured Finds & Partner Spotlights</h2>
-              <p>Discover selected products and partner brands. Check each offer page for current availability, promotion details, and terms before purchasing.</p>
+              <p>Explore partner brands and selected products across home, beauty, tech, coffee, creative supplies, and outdoor gear. Open a collection or check the offer details before you buy.</p>
             </div>
             <span class="latest-updated">EDITOR-SELECTED FINDS</span>
           </div>
+          <nav class="offer-category-nav" aria-label="Browse featured finds by category">
+            <a href="/categories/home-kitchen/">Home & Living</a>
+            <a href="/categories/beauty-personal-care/">Beauty & Wellness</a>
+            <a href="/categories/tech/">Tech & Accessories</a>
+            <a href="/categories/outdoor/">Outdoor & Recreation</a>
+            <a href="/categories/gifts-collectibles/">Creative & Gifts</a>
+            <a class="offer-category-all" href="/coupons/">All Offers <span aria-hidden="true">↗</span></a>
+          </nav>
           <div class="latest-finds-grid">
 <article class="latest-find-card">
               <a class="latest-find-image" href="https://www.awin1.com/cread.php?s=5139900&v=104549&q=591960&r=3119041" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="Explore ALORAIR crawlspace dehumidifiers and moisture-control products">
@@ -516,6 +524,12 @@ const links = [
   .latest-finds-heading h2{margin:5px 0;color:#10233f;font-size:27px;line-height:1.15;letter-spacing:-.025em}
   .latest-finds-heading p{max-width:620px;margin:6px 0 0;color:#64748b;font-size:12px;line-height:1.6}
   .latest-updated{flex:0 0 auto;padding:7px 10px;border-radius:999px;background:#fcebed;color:#a50e27;font-size:9px;font-weight:950;letter-spacing:.08em}
+  .offer-category-nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 17px;padding:12px;border:1px solid #e1e7ef;border-radius:10px;background:#fff}
+  .offer-category-nav a{display:inline-flex;align-items:center;gap:5px;padding:8px 11px;border:1px solid #e1e7ef;border-radius:999px;background:#f8fafc;color:#24364d;font-size:10px;font-weight:850;line-height:1.2;transition:border-color .18s ease,background .18s ease,color .18s ease}
+  .offer-category-nav a:hover{border-color:#c8102e;background:#fff5f6;color:#a50e27}
+  .offer-category-nav .offer-category-all{margin-left:auto;border-color:#c8102e;background:#c8102e;color:#fff}
+  .offer-category-nav .offer-category-all:hover{background:#a90d27;color:#fff}
+  .offer-category-nav .offer-category-all span{font-size:14px}
   .latest-finds-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:14px}
   .latest-find-card{display:flex;min-width:0;min-height:100%;flex-direction:column;overflow:hidden;border:1px solid #e1e7ef;border-radius:12px;background:#fff}
   /* Keep every deal card in normal grid flow; prevent an inherited first-card offset. */
@@ -646,7 +660,7 @@ const links = [
 .featured-reel-video-grid{grid-template-columns:minmax(0,1fr);gap:14px;padding:0 12px 12px}}
   @media(max-width:760px){.featured-reel{grid-template-columns:1fr;gap:16px;padding:16px}.featured-reel-copy h2{font-size:24px}.featured-reel-embed{max-width:320px}}
   @media(max-width:760px){.last-minute-gift-feature{grid-template-columns:1fr}.last-minute-gift-image,.last-minute-gift-image img{min-height:170px;max-height:210px}.last-minute-gift-copy{padding:18px}.last-minute-gift-copy h2{font-size:24px}.featured-reel{grid-template-columns:1fr;gap:16px;padding:16px}.featured-reel-copy h2{font-size:24px}.featured-reel-embed{max-width:340px}}
-  @media(max-width:760px){.latest-finds-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:760px){.offer-category-nav{gap:7px;padding:10px}.offer-category-nav a{font-size:9px;padding:7px 9px}.offer-category-nav .offer-category-all{margin-left:0}.latest-finds-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
   @media(max-width:600px){.latest-finds-grid{grid-template-columns:1fr}.latest-finds{padding:15px}.latest-finds-heading{align-items:flex-start;flex-direction:column;gap:9px}.latest-finds-heading h2{font-size:24px}.latest-find-image{aspect-ratio:16/9}.latest-find-copy{padding:14px}.latest-find-copy h3{font-size:16px}.latest-find-copy p{font-size:11px}}
   @media(max-width:900px){.brand-shortcut-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
   @media(max-width:900px){.link-list{grid-template-columns:repeat(2,minmax(0,1fr))}} 
