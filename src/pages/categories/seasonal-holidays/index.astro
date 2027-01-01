@@ -1,19 +1,33 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import januaryArt from '../../../../public/images/seasonal-january-card.svg?raw';
+import februaryArt from '../../../../public/images/seasonal-february-card.svg?raw';
+import marchArt from '../../../../public/images/seasonal-march-card.svg?raw';
+import aprilArt from '../../../../public/images/seasonal-april-card.svg?raw';
+import mayArt from '../../../../public/images/seasonal-may-card.svg?raw';
+import juneArt from '../../../../public/images/seasonal-june-card.svg?raw';
+import julyArt from '../../../../public/images/seasonal-july-card.svg?raw';
+import augustArt from '../../../../public/images/seasonal-august-card.svg?raw';
+import septemberArt from '../../../../public/images/seasonal-september-card.svg?raw';
+import octoberArt from '../../../../public/images/seasonal-october-card.svg?raw';
+import novemberArt from '../../../../public/images/seasonal-november-card.svg?raw';
+import decemberArt from '../../../../public/images/seasonal-december-card.svg?raw';
+
+const art = { january: januaryArt, february: februaryArt, march: marchArt, april: aprilArt, may: mayArt, june: juneArt, july: julyArt, august: augustArt, september: septemberArt, october: octoberArt, november: novemberArt, december: decemberArt };
 
 const months = [
-  { month: 'JANUARY', title: 'New Year & winter', text: 'New-year refresh, winter essentials and Valentine’s Day prep.', href: '/blog/valentines-day-gift-ideas-2027/', link: 'Shop Valentine’s gifts', image: '/images/seasonal-january-card.svg?v=20270101', alt: 'Illustrated winter reset with snow and a fresh start' },
-  { month: 'FEBRUARY', title: 'Valentine’s & early spring', text: 'Valentine’s Day, Galentine’s gifts and early spring inspiration.', href: '/blog/valentines-day-gift-ideas-2027/', link: 'Explore the gift guide', image: '/images/seasonal-february-card.svg?v=20270101', alt: 'Illustrated Valentine heart and gift box' },
-  { month: 'MARCH', title: 'St. Patrick’s Day & spring', text: 'Green outfits, festive decorations, party essentials and fresh spring finds.', href: '/blog/st-patricks-day-shopping-guide-2027/', link: 'Explore St. Patrick’s Day finds', image: '/images/seasonal-march-card.svg?v=20270101', alt: 'Illustrated green shamrock for St. Patrick’s Day' },
-  { month: 'APRIL', title: 'Easter & outdoor season', text: 'Easter, garden and patio finds, and spring celebrations.', href: '/categories/toys-games/', link: 'Explore Easter & family finds', image: '/images/seasonal-april-card.svg?v=20270101', alt: 'Illustrated pastel Easter egg and spring flowers' },
-  { month: 'MAY', title: 'Mother’s Day & graduation', text: 'Meaningful gifts, graduation celebrations and wedding season.', href: '/blog/personalized-gifts-that-tell-a-story/', link: 'Explore Mother’s Day gifts', image: '/images/seasonal-may-card.svg?v=20270101', alt: 'Illustrated Mother’s Day flower in bloom' },
-  { month: 'JUNE', title: 'Father’s Day & summer', text: 'Father’s Day gifts, travel essentials and outdoor living.', href: '/blog/personalized-gifts-that-tell-a-story/', link: 'Explore Father’s Day gifts', image: '/images/seasonal-june-card.svg?v=20270101', alt: 'Illustrated Father’s Day gift and outdoor theme' },
-  { month: 'JULY', title: 'Summer celebrations', text: 'Fourth of July, summer deals, travel and recreation.', href: '/categories/outdoor/', link: 'Shop summer finds', image: '/images/seasonal-july-card.svg?v=20270101', alt: 'Illustrated summer sun and ocean waves' },
-  { month: 'AUGUST', title: 'Back to school', text: 'School supplies, dorm essentials and learning tools.', href: '/categories/toys-games/', link: 'Browse family & learning finds', image: '/images/seasonal-august-card.svg?v=20270101', alt: 'Illustrated backpack, notebook and school supplies' },
-  { month: 'SEPTEMBER', title: 'Fall starts early', text: 'Fall refresh, Halloween prep and cozy home ideas.', href: '/categories/home-kitchen/', link: 'Shop home & living', image: '/images/seasonal-september-card.svg?v=20270101', alt: 'Illustrated autumn leaf for fall and harvest' },
-  { month: 'OCTOBER', title: 'Halloween & holiday prep', text: 'Halloween decor, costumes and early holiday gifts.', href: '/categories/seasonal-holidays/halloween/', link: 'Shop Halloween', image: '/images/seasonal-october-card.svg?v=20270101', alt: 'Illustrated Halloween jack-o-lantern' },
-  { month: 'NOVEMBER', title: 'Thanksgiving & gifting', text: 'Thanksgiving hosting, Black Friday and Christmas gifts.', href: '/categories/seasonal-holidays/holiday-gifts/', link: 'Browse holiday gifts', image: '/images/seasonal-november-card.svg?v=20270101', alt: 'Illustrated Thanksgiving harvest centerpiece' },
-  { month: 'DECEMBER', title: 'Christmas & year-end', text: 'Christmas, Hanukkah, last-minute gifts and New Year’s Eve.', href: '/categories/seasonal-holidays/christmas/', link: 'Shop the Christmas archive', image: '/images/seasonal-december-card.svg?v=20270101', alt: 'Illustrated Christmas tree, lights and holiday gifts' }
+  { month: 'JANUARY', title: 'New Year & winter', text: 'New-year refresh, winter essentials and Valentine’s Day prep.', href: '/blog/valentines-day-gift-ideas-2027/', link: 'Shop Valentine’s gifts', image: art.january, alt: 'Illustrated winter reset with snow and a fresh start' },
+  { month: 'FEBRUARY', title: 'Valentine’s & early spring', text: 'Valentine’s Day, Galentine’s gifts and early spring inspiration.', href: '/blog/valentines-day-gift-ideas-2027/', link: 'Explore the gift guide', image: art.february, alt: 'Illustrated Valentine heart and gift box' },
+  { month: 'MARCH', title: 'St. Patrick’s Day & spring', text: 'Green outfits, festive decorations, party essentials and fresh spring finds.', href: '/blog/st-patricks-day-shopping-guide-2027/', link: 'Explore St. Patrick’s Day finds', image: art.march, alt: 'Illustrated green shamrock for St. Patrick’s Day' },
+  { month: 'APRIL', title: 'Easter & outdoor season', text: 'Easter, garden and patio finds, and spring celebrations.', href: '/categories/toys-games/', link: 'Explore Easter & family finds', image: art.april, alt: 'Illustrated pastel Easter egg and spring flowers' },
+  { month: 'MAY', title: 'Mother’s Day & graduation', text: 'Meaningful gifts, graduation celebrations and wedding season.', href: '/blog/personalized-gifts-that-tell-a-story/', link: 'Explore Mother’s Day gifts', image: art.may, alt: 'Illustrated Mother’s Day flower in bloom' },
+  { month: 'JUNE', title: 'Father’s Day & summer', text: 'Father’s Day gifts, travel essentials and outdoor living.', href: '/blog/personalized-gifts-that-tell-a-story/', link: 'Explore Father’s Day gifts', image: art.june, alt: 'Illustrated Father’s Day gift and outdoor theme' },
+  { month: 'JULY', title: 'Summer celebrations', text: 'Fourth of July, summer deals, travel and recreation.', href: '/categories/outdoor/', link: 'Shop summer finds', image: art.july, alt: 'Illustrated summer sun and ocean waves' },
+  { month: 'AUGUST', title: 'Back to school', text: 'School supplies, dorm essentials and learning tools.', href: '/categories/toys-games/', link: 'Browse family & learning finds', image: art.august, alt: 'Illustrated backpack, notebook and school supplies' },
+  { month: 'SEPTEMBER', title: 'Fall starts early', text: 'Fall refresh, Halloween prep and cozy home ideas.', href: '/categories/home-kitchen/', link: 'Shop home & living', image: art.september, alt: 'Illustrated autumn leaf for fall and harvest' },
+  { month: 'OCTOBER', title: 'Halloween & holiday prep', text: 'Halloween decor, costumes and early holiday gifts.', href: '/categories/seasonal-holidays/halloween/', link: 'Shop Halloween', image: art.october, alt: 'Illustrated Halloween jack-o-lantern' },
+  { month: 'NOVEMBER', title: 'Thanksgiving & gifting', text: 'Thanksgiving hosting, Black Friday and Christmas gifts.', href: '/categories/seasonal-holidays/holiday-gifts/', link: 'Browse holiday gifts', image: art.november, alt: 'Illustrated Thanksgiving harvest centerpiece' },
+  { month: 'DECEMBER', title: 'Christmas & year-end', text: 'Christmas, Hanukkah, last-minute gifts and New Year’s Eve.', href: '/categories/seasonal-holidays/christmas/', link: 'Shop the Christmas archive', image: art.december, alt: 'Illustrated Christmas tree, lights and holiday gifts' }
 ];
 ---
 
@@ -22,7 +36,7 @@ const months = [
     <div class="container">
       <a class="featured-card" href="/blog/valentines-day-gift-ideas-2027/">
         <div class="featured-image">
-          <img src="/images/seasonal-february-card.svg?v=20270101" alt="Valentine’s Day illustration with a heart and gift box" fetchpriority="high" />
+          <img src={`data:image/svg+xml,${encodeURIComponent(februaryArt)}`} alt="Valentine’s Day illustration with a heart and gift box" fetchpriority="high" />
         </div>
         <div class="featured-copy">
           <span class="eyebrow">FEATURED · VALENTINE’S DAY 2027</span>
@@ -36,7 +50,7 @@ const months = [
       <div class="month-grid">
         {months.map((item) => (
           <a class="month-card" href={item.href}>
-            <div class="month-image"><img src={item.image} alt={item.alt} loading="lazy" /></div>
+            <div class="month-image"><img src={`data:image/svg+xml,${encodeURIComponent(item.image)}`} alt={item.alt} loading="lazy" /></div>
             <div class="month-copy">
               <span class="month-label">{item.month}</span>
               <h3>{item.title}</h3>
