@@ -109,6 +109,43 @@ const links = [
             <span class="finds-edit-stamp">GOOD FINDS.<br/>SMARTER CHOICES.</span>
           </span>
         </a>
+        <section class="shopping-categories" aria-labelledby="shopping-categories-title">
+          <div class="shopping-categories-heading">
+            <div>
+              <span class="link-eyebrow">FIND YOUR NEXT FAVORITE</span>
+              <h2 id="shopping-categories-title">Shop by interest</h2>
+              <p>Explore useful finds across the categories you love. Start with a department and browse the full collection.</p>
+            </div>
+            <a href="/categories/">View all categories ↗</a>
+          </div>
+          <div class="shopping-category-grid">
+            <a class="shopping-category-card" href="/categories/home-kitchen/">
+              <img src="https://eovrzjssbyp.exactdn.com/wp-content/uploads/2026/11/Brixton-Sage-Green-Kitchen-Cabinets-01.jpg" alt="Sage green kitchen cabinetry and home design" loading="lazy" />
+              <span><strong>Home & Living</strong><small>Kitchen, organization & home upgrades</small></span>
+            </a>
+            <a class="shopping-category-card" href="/categories/beauty-personal-care/">
+              <img src="https://www.awin1.com/cshow.php?s=5161720&v=100401&q=628896&r=3119041" alt="FliKEZE beauty and wellness technology feature" loading="lazy" />
+              <span><strong>Beauty & Personal Care</strong><small>Beauty tools, hair care & everyday essentials</small></span>
+            </a>
+            <a class="shopping-category-card" href="/categories/clothing-accessories/">
+              <img src="https://www.sunshinetienda.com/cdn/shop/files/sunshine-tienda-rainbow-colorblock-earrings-1220266770.jpg?v=1770771009&width=1920" alt="Colorful statement earrings from Sunshine Tienda" loading="lazy" />
+              <span><strong>Fashion & Accessories</strong><small>Clothing, jewelry, bags & more</small></span>
+            </a>
+            <a class="shopping-category-card" href="/categories/pet-care/">
+              <img src="https://meowant.com/cdn/shop/files/SC10_7333ba40-1a02-4439-a863-490ad7e1f0de.jpg?v=1796627589&width=1946" alt="MeoWant automatic cat litter box" loading="lazy" />
+              <span><strong>Pets</strong><small>Helpful finds for cats and dogs</small></span>
+            </a>
+            <a class="shopping-category-card" href="/categories/toys-games/">
+              <img src="https://www.lego.com/cdn/cs/set/assets/blt8a5b33fbe2efbe39/blt11ecdc92ea69a278-40872_Prod_en-gb.png?dpr=1&fit=bounds&format=jpg&height=1500&quality=80&width=1500" alt="LEGO City building set" loading="lazy" />
+              <span><strong>Family, Kids & Gifts</strong><small>Toys, games & thoughtful gift ideas</small></span>
+            </a>
+            <a class="shopping-category-card" href="/categories/outdoor/">
+              <img src="https://www.piscifun.com/cdn/shop/files/Frame7.jpg?v=1790064177&width=1200" alt="Piscifun fishing rod and reel combo" loading="lazy" />
+              <span><strong>Outdoor & Recreation</strong><small>Fishing, cycling & outdoor gear</small></span>
+            </a>
+          </div>
+        </section>
+
         <section class="latest-finds" id="latest-finds" aria-labelledby="latest-finds-title">
           <div class="latest-finds-heading">
             <div>
@@ -461,6 +498,19 @@ const links = [
   .hero-product-strip{display:none}
   .hero-product-strip img{width:54px;height:54px;padding:5px;border:1px solid #e2e8f0;border-radius:12px;background:#fff;object-fit:contain;box-shadow:0 5px 14px #10233f0d}
   .hero-product-strip span{color:#64748b;font-size:11px;font-weight:750}
+  .shopping-categories{margin:0 0 28px;padding:22px;border:1px solid #dce3eb;border-radius:15px;background:#fff;box-shadow:0 5px 16px #10233f08}
+  .shopping-categories-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:16px}
+  .shopping-categories-heading h2{margin:5px 0;color:#10233f;font-size:27px;line-height:1.15;letter-spacing:-.025em}
+  .shopping-categories-heading p{max-width:620px;margin:6px 0 0;color:#64748b;font-size:12px;line-height:1.6}
+  .shopping-categories-heading>a{flex:0 0 auto;color:#c8102e;font-size:11px;font-weight:900}
+  .shopping-category-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+  .shopping-category-card{display:flex;min-width:0;flex-direction:column;overflow:hidden;border:1px solid #e1e7ef;border-radius:11px;background:#fff;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+  .shopping-category-card:hover{transform:translateY(-3px);border-color:#c8102e;box-shadow:0 8px 20px #10233f12}
+  .shopping-category-card img{display:block;width:100%;height:150px;object-fit:cover;background:#f2f4f7}
+  .shopping-category-card span{display:flex;flex:1;flex-direction:column;gap:4px;padding:12px}
+  .shopping-category-card strong{color:#10233f;font-size:13px;line-height:1.25}
+  .shopping-category-card small{color:#64748b;font-size:10px;line-height:1.45}
+  .shopping-category-card:focus-visible{outline:3px solid #ef5368;outline-offset:3px}
   .latest-finds{margin:0 0 28px;padding:22px;border:1px solid #dce3eb;border-radius:15px;background:linear-gradient(145deg,#fff 0%,#f8fafc 100%);box-shadow:0 5px 16px #10233f08}
   .latest-finds-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:16px}
   .latest-finds-heading h2{margin:5px 0;color:#10233f;font-size:27px;line-height:1.15;letter-spacing:-.025em}
@@ -584,7 +634,16 @@ const links = [
   .disclosure{margin:20px 4px 0;color:#778394;font-size:10px;line-height:1.65;text-align:center}
   .contact{display:flex;justify-content:center;gap:10px;margin-top:11px;color:#94a3b8;font-size:10px}
   .contact a{color:#52647b;font-weight:750}
-  @media(max-width:760px){.featured-reel-video-grid{grid-template-columns:minmax(0,1fr);gap:14px;padding:0 12px 12px}}
+  @media(max-width:760px){
+    .shopping-categories{padding:15px;margin-bottom:20px}
+    .shopping-categories-heading{align-items:flex-start;flex-direction:column;gap:8px}
+    .shopping-categories-heading h2{font-size:23px}
+    .shopping-category-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+    .shopping-category-card img{height:112px}
+    .shopping-category-card span{padding:10px}
+    .shopping-category-card strong{font-size:12px}
+    .shopping-category-card small{font-size:9px}
+.featured-reel-video-grid{grid-template-columns:minmax(0,1fr);gap:14px;padding:0 12px 12px}}
   @media(max-width:760px){.featured-reel{grid-template-columns:1fr;gap:16px;padding:16px}.featured-reel-copy h2{font-size:24px}.featured-reel-embed{max-width:320px}}
   @media(max-width:760px){.last-minute-gift-feature{grid-template-columns:1fr}.last-minute-gift-image,.last-minute-gift-image img{min-height:170px;max-height:210px}.last-minute-gift-copy{padding:18px}.last-minute-gift-copy h2{font-size:24px}.featured-reel{grid-template-columns:1fr;gap:16px;padding:16px}.featured-reel-copy h2{font-size:24px}.featured-reel-embed{max-width:340px}}
   @media(max-width:760px){.latest-finds-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
