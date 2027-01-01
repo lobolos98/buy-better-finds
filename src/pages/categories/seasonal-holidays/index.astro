@@ -1,243 +1,79 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 
-const currentMonth = new Date().getMonth();
-const currentYear = new Date().getFullYear();
-const seasonalWindow = currentMonth >= 8 && currentMonth <= 10
-  ? { season: 'Fall', headline: 'Fall, Halloween & Christmas Shopping', intro: 'Shop the season in one place—from fall favorites and Halloween finds to Christmas gifts, festive home picks, and upcoming holiday deals.', events: ['Fall finds', 'Halloween favorites', 'Christmas gifts & decor', 'Seasonal shopping events'] }
-  : currentMonth >= 11 || currentMonth <= 1
-    ? { season: 'Winter', headline: 'Winter & Valentine’s Day Shopping', intro: 'Explore Valentine’s Day gift ideas early, alongside winter essentials, clearance opportunities and timely shopping finds.', events: ['Valentine’s Day gift guide', 'Gifts for partners, friends & family', 'Personalized keepsakes', 'Winter essentials'] }
-    : currentMonth >= 2 && currentMonth <= 4
-      ? { season: 'Spring', headline: 'Spring Deals & Holidays', intro: 'Follow seasonal refreshes, spring events, gifts, and products worth watching as the season changes.', events: ['Spring refresh', 'Easter', 'Mother’s Day', 'Memorial Day'] }
-      : { season: 'Summer', headline: 'Summer Deals & Shopping Events', intro: 'Track summer essentials, travel finds, outdoor gear, gifts, and major shopping events.', events: ['Summer essentials', 'Father’s Day', 'July 4th', 'Back to school'] };
-
-const hubs = [
-  {
-    featured: true,
-    title: 'Valentine’s Day Gift Guide',
-    text: 'Thoughtful gift ideas for partners, friends, family and yourself, including personalized keepsakes and useful finds.',
-    href: '/blog/valentines-day-gift-ideas-2027/',
-    image: 'https://sayaww.com/brand/press/say-aww-star-space-fireplace-1440.jpg?v=73513d98',
-    alt: 'Personalized star map poster for a meaningful date'
-  },
-  {
-    title: 'Easter & Spring Finds',
-    text: 'Explore Easter basket inspiration, spring gifts, family activities and seasonal refresh ideas.',
-    href: '/categories/toys-games/',
-    image: 'https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=85',
-    alt: 'Fresh spring flowers in soft seasonal colors'
-  },
-  {
-    title: 'Mother’s Day Gift Ideas',
-    text: 'Thoughtful personalized keepsakes and meaningful gift inspiration for moms and mother figures.',
-    href: '/blog/personalized-gifts-that-tell-a-story/',
-    image: 'https://sayaww.com/brand/press/say-aww-city-navy-new-york-leather-sofa-1440.jpg?v=92bc1c17',
-    alt: 'Personalized city map print as a keepsake gift'
-  },
-  {
-    title: 'Father’s Day Gift Ideas',
-    text: 'Personalized gifts and hobby-inspired ideas for dads and father figures.',
-    href: '/blog/personalized-gifts-that-tell-a-story/',
-    image: 'https://sayaww.com/brand/press/say-aww-golf-3d-fall-leather-sofa-1440.jpg?v=469026da',
-    alt: 'Personalized golf course map print'
-  },
-  {
-    title: 'Back-to-School Finds',
-    text: 'School-ready organization, learning tools, family essentials and ideas to prepare for a new school year.',
-    href: '/categories/toys-games/',
-    image: 'https://www.awin1.com/cshow.php?s=4140395&v=79880&q=540559&r=3119041',
-    alt: 'Goally learning tablet promotional image'
-  },
-  {
-    title: 'Halloween Finds',
-    text: 'Halloween finds and inspiration to help shoppers plan early, from decor to creative builds and seasonal displays.',
-    href: '/categories/seasonal-holidays/halloween/',
-    image: 'https://www.lego.com/cdn/cs/set/assets/blt8a5b33fbe2efbe39/blt11ecdc92ea69a278-40872_Prod_en-gb.png?dpr=1&fit=bounds&format=jpg&height=900&quality=80&width=900',
-    alt: 'LEGO Halloween Pumpkin Lantern'
-  },
-
-  {
-    title: 'Christmas 2026 Archive',
-    text: 'Revisit last season’s Christmas gift guides, stocking stuffers and holiday finds.',
-    href: '/categories/seasonal-holidays/christmas/',
-    image: 'https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=900&q=85',
-    alt: 'Christmas gifts wrapped with festive ribbons'
-  },
-  {
-    title: 'Trending Now',
-    text: 'Products and categories getting attention right now.',
-    href: '/trending/',
-    image: 'https://www.apple.com/v/airpods-5/b/images/overview/bento-gallery/bento_pair__c7i9mu5k2zee_xlarge.jpg',
-    alt: 'Apple AirPods wireless earbuds'
-  },
-  {
-    title: 'Seasonal Deals',
-    text: 'Timely price drops and shopping opportunities tied to the season.',
-    href: '/deals/',
-    image: 'https://www.lego.com/cdn/cs/set/assets/blt7770c776f7bec640/blt1970f5c3e7253491-40883_Prod_en-gb.png?dpr=1&fit=bounds&format=jpg&height=900&quality=80&width=900',
-    alt: 'LEGO Halloween Skull Candle seasonal product'
-  },
-  {
-    title: 'Holiday Gifts',
-    text: 'Gift ideas organized around the people and occasions shoppers care about.',
-    href: '/categories/seasonal-holidays/holiday-gifts/',
-    image: 'https://www.lego.com/cdn/cs/set/assets/blt44cb6bddbf544676/bltecc1c309cb684314-42698_Box1_v39_en-gb.png?dpr=1&fit=bounds&format=jpg&height=900&quality=80&width=900',
-    alt: 'LEGO Friends Advent Calendar 2026'
-  },
-  {
-    title: 'Major Shopping Events',
-    text: 'Prepare for high-interest events such as major seasonal shopping events.',
-    href: '/deals/',
-    image: 'https://www.lego.com/cdn/cs/set/assets/blta1405340d716cd20/21351_Prod.png?dpr=1&fit=bounds&format=jpg&height=900&quality=80&width=900',
-    alt: 'LEGO Disney Tim Burton’s The Nightmare Before Christmas'
-  }
+const months = [
+  { month: 'JANUARY', title: 'New Year & winter', text: 'New-year refresh, winter essentials and Valentine’s Day prep.', href: '/blog/valentines-day-gift-ideas-2027/', link: 'Shop Valentine’s gifts', image: 'https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=900&q=85', alt: 'Cozy winter home and seasonal decor' },
+  { month: 'FEBRUARY', title: 'Valentine’s & early spring', text: 'Valentine’s Day, Galentine’s gifts and early spring inspiration.', href: '/blog/valentines-day-gift-ideas-2027/', link: 'Explore the gift guide', image: 'https://sayaww.com/brand/press/say-aww-star-space-fireplace-1440.jpg?v=73513d98', alt: 'Personalized star map gift' },
+  { month: 'MARCH', title: 'Spring begins', text: 'Spring cleaning, garden prep and Easter shopping.', href: '/categories/home-kitchen/', link: 'Shop home & living', image: 'https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=85', alt: 'Fresh spring flowers' },
+  { month: 'APRIL', title: 'Easter & outdoor season', text: 'Easter, garden and patio finds, and spring celebrations.', href: '/categories/toys-games/', link: 'Explore Easter & family finds', image: 'https://images.unsplash.com/photo-1528825871115-3581a5387919?auto=format&fit=crop&w=900&q=85', alt: 'Spring seasonal celebration' },
+  { month: 'MAY', title: 'Mother’s Day & graduation', text: 'Meaningful gifts, graduation celebrations and wedding season.', href: '/blog/personalized-gifts-that-tell-a-story/', link: 'Explore Mother’s Day gifts', image: 'https://sayaww.com/brand/press/say-aww-city-navy-new-york-leather-sofa-1440.jpg?v=92bc1c17', alt: 'Personalized city map keepsake' },
+  { month: 'JUNE', title: 'Father’s Day & summer', text: 'Father’s Day gifts, travel essentials and outdoor living.', href: '/blog/personalized-gifts-that-tell-a-story/', link: 'Explore Father’s Day gifts', image: 'https://sayaww.com/brand/press/say-aww-golf-3d-fall-leather-sofa-1440.jpg?v=469026da', alt: 'Personalized golf course map gift' },
+  { month: 'JULY', title: 'Summer celebrations', text: 'Fourth of July, summer deals, travel and recreation.', href: '/categories/outdoor/', link: 'Shop summer finds', image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=85', alt: 'Sunny summer beach' },
+  { month: 'AUGUST', title: 'Back to school', text: 'School supplies, dorm essentials and learning tools.', href: '/categories/toys-games/', link: 'Browse family & learning finds', image: 'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=85', alt: 'Student studying at a desk' },
+  { month: 'SEPTEMBER', title: 'Fall starts early', text: 'Fall refresh, Halloween prep and cozy home ideas.', href: '/categories/home-kitchen/', link: 'Shop home & living', image: 'https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=85', alt: 'Warm autumn seasonal styling' },
+  { month: 'OCTOBER', title: 'Halloween & holiday prep', text: 'Halloween decor, costumes and early holiday gifts.', href: '/categories/seasonal-holidays/halloween/', link: 'Shop Halloween', image: 'https://www.lego.com/cdn/cs/set/assets/blt8a5b33fbe2efbe39/blt11ecdc92ea69a278-40872_Prod_en-gb.png?dpr=1&fit=bounds&format=jpg&height=900&quality=80&width=900', alt: 'LEGO Halloween pumpkin lantern' },
+  { month: 'NOVEMBER', title: 'Thanksgiving & gifting', text: 'Thanksgiving hosting, Black Friday and Christmas gifts.', href: '/categories/seasonal-holidays/holiday-gifts/', link: 'Browse holiday gifts', image: 'https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=900&q=85', alt: 'Festive wrapped holiday gifts' },
+  { month: 'DECEMBER', title: 'Christmas & year-end', text: 'Christmas, Hanukkah, last-minute gifts and New Year’s Eve.', href: '/categories/seasonal-holidays/christmas/', link: 'Shop the Christmas archive', image: 'https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=900&q=85', alt: 'Christmas tree and winter holiday decor' }
 ];
 ---
-<BaseLayout title="Seasonal & Holidays | Buy Better Finds" description="Shop every season all year with visual holiday collections, Valentine’s Day gift ideas, seasonal guides, and off-season shopping inspiration from Buy Better Finds.">
-  <section class="seasonal-hero">
-    <div class="container">
-      <div class="breadcrumbs"><a href="/">Home</a><span>/</span><a href="/categories/">Categories</a><span>/</span><strong>Seasonal & Holidays</strong></div>
-      <div class="hero-grid">
-        <div>
-          <div class="eyebrow">SHOP WHAT'S TIMELY</div>
-          <h1>{seasonalWindow.headline}</h1>
-          <p>{seasonalWindow.intro}</p>
-          <div class="season-tag"><span>{seasonalWindow.season} {currentYear}</span><strong>Updated as shopping trends change</strong></div>
-        </div>
-        <div class="season-card">
-          <span class="card-label">ON THE RADAR</span>
-          <h2>What we're watching</h2>
-          <ul>
-            {seasonalWindow.events.map((event) => <li><span>✓</span>{event}</li>)}
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <section class="section">
+<BaseLayout title="Seasonal & Holidays | Buy Better Finds" description="Shop every season all year with a featured Valentine’s Day gift guide and a visual 12-month shopping calendar from Buy Better Finds.">
+  <main class="seasonal-page">
     <div class="container">
-      <div class="section-head">
-        <div>
-          <div class="eyebrow">SEASONAL & HOLIDAYS</div>
-          <h2>Shop what matters now.</h2>
-          <p>This hub changes throughout the year so Buy Better Finds can surface timely shopping opportunities without changing the core product categories.</p>
+      <a class="featured-card" href="/blog/valentines-day-gift-ideas-2027/">
+        <div class="featured-image">
+          <img src="https://sayaww.com/brand/press/say-aww-star-space-fireplace-1440.jpg?v=73513d98" alt="Personalized star map gift for Valentine’s Day" fetchpriority="high" />
         </div>
-      </div>
-      <div class="hub-grid">
-        {hubs.map((hub) => (
-          <a class:list={['hub-card', hub.title === 'Valentine’s Day Gift Guide' && 'hub-card-featured']} href={hub.href}>
-            <div class="hub-image">
-              <img src={hub.image} alt={hub.alt} loading="lazy" />
-              {hub.featured && <span class="hub-feature-label">FEATURED · VALENTINE’S DAY 2027</span>}
-              <span class="hub-arrow">→</span>
-            </div>
-            <div class="hub-content">
-              <h3>{hub.title}</h3>
-              <p>{hub.text}</p>
-              <strong>{hub.featured ? 'Explore the Valentine’s Gift Guide →' : hub.title === 'Christmas 2026 Archive' ? 'Browse the Christmas archive →' : 'Explore →'}</strong>
+        <div class="featured-copy">
+          <span class="eyebrow">FEATURED · VALENTINE’S DAY 2027</span>
+          <h1>Valentine’s Day Gift Guide</h1>
+          <p>Thoughtful gift ideas for partners, friends, family and yourself.</p>
+          <strong>Explore the gift guide <span aria-hidden="true">→</span></strong>
+        </div>
+      </a>
+
+      <div class="months-heading"><span class="eyebrow">SHOP ALL YEAR</span><h2>Explore by month</h2></div>
+      <div class="month-grid">
+        {months.map((item) => (
+          <a class="month-card" href={item.href}>
+            <div class="month-image"><img src={item.image} alt={item.alt} loading="lazy" /></div>
+            <div class="month-copy">
+              <span class="month-label">{item.month}</span>
+              <h3>{item.title}</h3>
+              <p>{item.text}</p>
+              <strong>{item.link} <span aria-hidden="true">→</span></strong>
             </div>
           </a>
         ))}
       </div>
     </div>
-  </section>
-
-  <section class="section calendar-section">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <div class="eyebrow">YEAR-ROUND SHOPPING CALENDAR</div>
-          <h2>Shop every season, all year.</h2>
-          <p>Use the calendar to plan ahead, discover ideas outside the current season, and return for seasonal deals whenever retailers refresh their inventory.</p>
-        </div>
-      </div>
-      <div class="calendar-intro">
-        <div><strong>Shop ahead. Shop off-season.</strong><span>Every occasion stays here year-round. Browse early for better planning, revisit past-season pages for ideas, and watch for deals when retailers clear seasonal inventory.</span></div>
-        <a href="/categories/seasonal-holidays/christmas/">Explore the Christmas archive →</a>
-      </div>
-      <div class="calendar-grid" id="seasonal-calendar">
-        <article><span class="month">JANUARY</span><strong>New Year & winter</strong><p>New-year refresh • Winter essentials • Valentine’s Day prep</p><a href="/blog/valentines-day-gift-ideas-2027/">Shop Valentine’s gifts →</a></article>
-        <article><span class="month">FEBRUARY</span><strong>Valentine’s & early spring</strong><p>Valentine’s Day • Galentine’s • Early spring refresh</p><a href="/blog/valentines-day-gift-ideas-2027/">Explore the gift guide →</a></article>
-        <article><span class="month">MARCH</span><strong>Spring begins</strong><p>Spring cleaning • Garden prep • Easter shopping</p><a href="/categories/home-kitchen/">Shop home & living →</a></article>
-        <article><span class="month">APRIL</span><strong>Easter & outdoor season</strong><p>Easter • Garden and patio • Spring celebrations</p><a href="/categories/toys-games/">Explore Easter & family finds →</a></article>
-        <article><span class="month">MAY</span><strong>Mother’s Day & graduation</strong><p>Mother’s Day • Graduation • Wedding season</p><a href="/blog/personalized-gifts-that-tell-a-story/">Explore Mother’s Day gifts →</a></article>
-        <article><span class="month">JUNE</span><strong>Father’s Day & summer</strong><p>Father’s Day • Travel • Outdoor living</p><a href="/blog/personalized-gifts-that-tell-a-story/">Explore Father’s Day gifts →</a></article>
-        <article><span class="month">JULY</span><strong>Summer celebrations</strong><p>Fourth of July • Summer deals • Travel and recreation</p><a href="/categories/outdoor/">Shop summer finds →</a></article>
-        <article><span class="month">AUGUST</span><strong>Back to school</strong><p>School supplies • Dorm and home essentials • Late-summer deals</p><a href="/categories/toys-games/">Browse family & learning finds →</a></article>
-        <article><span class="month">SEPTEMBER</span><strong>Fall starts early</strong><p>Fall refresh • Halloween prep • Cozy home ideas</p><a href="/categories/home-kitchen/">Shop home & living →</a></article>
-        <article><span class="month">OCTOBER</span><strong>Halloween & holiday prep</strong><p>Halloween • Costumes and decor • Early holiday gifts</p><a href="/categories/seasonal-holidays/halloween/">Shop Halloween →</a></article>
-        <article><span class="month">NOVEMBER</span><strong>Thanksgiving & gifting</strong><p>Thanksgiving • Black Friday and Cyber Monday • Christmas gifts</p><a href="/categories/seasonal-holidays/holiday-gifts/">Browse holiday gifts →</a></article>
-        <article><span class="month">DECEMBER</span><strong>Christmas & year-end</strong><p>Christmas • Hanukkah • Last-minute gifts • New Year’s Eve</p><a href="/categories/seasonal-holidays/christmas/">Shop the Christmas archive →</a></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="bottom-cta">
-        <div><div class="eyebrow light">KEEP SHOPPING</div><h2>Explore our core categories.</h2><p>Seasonal trends change, but our product categories stay organized so you can compare products year-round.</p></div>
-        <a class="btn primary" href="/categories/">View all categories →</a>
-      </div>
-    </div>
-  </section>
+  </main>
 </BaseLayout>
 
 <style>
-  .seasonal-hero{background:radial-gradient(ellipse at 85% 10%,#f8e8cf 0%,transparent 34%),linear-gradient(120deg,#fff9ed 0%,#f4f8ef 55%,#fff1e9 100%);color:#173e2c;padding:24px 0 58px;border-bottom:1px solid #ead9c6}
-  .breadcrumbs{display:flex;gap:10px;align-items:center;margin-bottom:38px;color:#718476;font-size:13px}
-  .breadcrumbs a{color:#587462;text-decoration:none}
-  .breadcrumbs strong{color:#173e2c}
-  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:54px;align-items:center}
-  .seasonal-hero h1{color:#173e2c;font-size:clamp(42px,6vw,68px);line-height:1.02;margin:10px 0 18px;max-width:820px}
-  .seasonal-hero p{color:#526b5b;font-size:18px;line-height:1.65;max-width:700px;margin:0}
-  .season-tag{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:25px}
-  .season-tag span{background:#c8102e;color:#fff;border-radius:999px;padding:8px 12px;font-size:11px;font-weight:900;letter-spacing:.08em}
-  .season-tag strong{color:#9a4b2f;font-size:12px}
-  .season-card{background:#fff;color:#173e2c;border:1px solid #e7d7c2;border-radius:18px;padding:28px;box-shadow:0 18px 45px #6b4c2a18}
-  .card-label{font-size:10px;letter-spacing:.14em;font-weight:900;color:#c8102e}
-  .season-card h2{font-size:28px;margin:8px 0 18px}
-  .season-card ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
-  .season-card li{display:flex;gap:10px;align-items:center;font-size:14px;font-weight:700}
-  .season-card li span{color:#c8102e;font-weight:900}
-  .section-head{max-width:820px;margin-bottom:28px}
-  .section-head h2{margin:7px 0 10px}
-  .section-head p{color:#64748b;line-height:1.65;margin:0}
-  .hub-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-  .hub-card{display:block;overflow:hidden;border:1px solid #d9e2ec;border-radius:16px;background:#fff;box-shadow:0 8px 25px #10233f0a;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}
-  .hub-card:hover{transform:translateY(-4px);box-shadow:0 18px 35px #10233f18}
-  .hub-card-featured{grid-column:span 2;order:-1;border-color:#c8dced;background:linear-gradient(135deg,#f5faff,#fff7f5);box-shadow:0 12px 32px #10233f12}
-  .hub-card-featured .hub-image{aspect-ratio:2.05/1}
-  .hub-card-featured .hub-image img{object-position:center 52%}
-  .hub-feature-label{position:absolute;left:16px;top:16px;z-index:1;padding:9px 12px;border-radius:999px;background:#fff;color:#c8102e;font-size:10px;font-weight:900;letter-spacing:.1em;box-shadow:0 5px 18px #10233f20}
-  .hub-card-featured .hub-content{padding:22px 24px 24px}
-  .hub-card-featured h3{font-size:24px}
-  .hub-card-featured strong{display:inline-block;background:#c8102e;color:#fff;padding:11px 14px;border-radius:3px}
-  .hub-image{position:relative;aspect-ratio:1/1;background:#f8fafc;overflow:hidden}
-  .hub-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .3s ease}
-  .hub-card:hover .hub-image img{transform:scale(1.04)}
-  .hub-arrow{position:absolute;top:14px;right:14px;width:36px;height:36px;display:grid;place-items:center;border-radius:50%;background:#fff;color:#c8102e;font-size:20px;font-weight:900;box-shadow:0 5px 18px #10233f22}
-  .hub-content{padding:20px 21px 22px}
-  .hub-card h3{color:#10233f;font-size:18px;line-height:1.2;margin:0 0 8px}
-  .hub-card p{color:#64748b;font-size:13px;line-height:1.6;margin:0 0 15px}
-  .hub-card strong{color:#003087;font-size:12px}
-  .calendar-section{background:#f8fafc}
-  .calendar-intro{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:20px 22px;margin:0 0 18px;border:1px solid #d9e2ec;border-radius:14px;background:#fff}
-  .calendar-intro strong{display:block;color:#10233f;font-size:17px;margin-bottom:5px}
-  .calendar-intro span{display:block;color:#64748b;font-size:13px;line-height:1.6;max-width:760px}
-  .calendar-intro a{color:#c8102e;font-size:12px;font-weight:900;text-decoration:none;white-space:nowrap}
-  .calendar-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-  .calendar-grid article{min-width:0;background:#fff;border:1px solid #d9e2ec;border-radius:14px;padding:20px;display:flex;flex-direction:column;align-items:flex-start;box-shadow:0 6px 18px #10233f08}
-  .calendar-grid .month{display:block;color:#c8102e;font-size:10px;font-weight:900;letter-spacing:.13em;margin-bottom:10px}
-  .calendar-grid strong{display:block;color:#10233f;font-size:17px;line-height:1.3;margin-bottom:8px}
-  .calendar-grid p{color:#64748b;font-size:12px;line-height:1.65;margin:0 0 15px}
-  .calendar-grid a{color:#003087;font-size:11px;font-weight:900;text-decoration:none;margin-top:auto}
-  .calendar-grid a:hover,.calendar-intro a:hover{text-decoration:underline}
-  .bottom-cta{padding:34px;border-radius:20px;background:#0f172a;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:30px}
-  .bottom-cta h2{color:#fff;margin:7px 0 8px}
-  .bottom-cta p{color:#cbd5e1;max-width:700px;line-height:1.6;margin:0}
-  .bottom-cta .btn{white-space:nowrap}
-  @media(max-width:1100px){.hub-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-  @media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hub-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hub-card-featured{grid-column:span 2}.calendar-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.calendar-intro{align-items:flex-start;flex-direction:column}}
-  @media(max-width:560px){.hub-grid,.calendar-grid{grid-template-columns:1fr}.hub-card-featured{grid-column:span 1}.hub-card-featured .hub-image{aspect-ratio:1.25/1}.hub-card-featured .hub-content{padding:18px 19px 20px}.hub-card-featured h3{font-size:22px}.hub-content{padding:18px 19px 20px}.hub-card h3{font-size:19px}.hub-card p{font-size:13px}.hub-card strong{font-size:12px}.seasonal-hero{padding-bottom:42px}.seasonal-hero h1{font-size:43px}.seasonal-hero p{font-size:16px}.season-card{padding:22px}.bottom-cta{flex-direction:column;align-items:flex-start}.bottom-cta .btn{width:100%;text-align:center}}
+  .seasonal-page{padding:28px 0 64px;background:#fff}
+  .featured-card{display:grid;grid-template-columns:1.12fr .88fr;min-height:330px;overflow:hidden;border:1px solid #e2d8d1;border-radius:18px;background:#fff8f6;text-decoration:none;box-shadow:0 12px 32px #10233f10}
+  .featured-image{min-height:330px;background:#f5e7e4}
+  .featured-image img{display:block;width:100%;height:100%;min-height:330px;object-fit:cover}
+  .featured-copy{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:clamp(26px,5vw,58px)}
+  .eyebrow{color:#c8102e;font-size:10px;font-weight:900;letter-spacing:.14em}
+  .featured-copy h1{color:#10233f;font-size:clamp(30px,4vw,48px);line-height:1.08;margin:14px 0 12px}
+  .featured-copy p{color:#64748b;font-size:15px;line-height:1.65;margin:0 0 22px;max-width:440px}
+  .featured-copy strong{display:inline-block;background:#c8102e;color:#fff;padding:12px 16px;border-radius:3px;font-size:13px}
+  .months-heading{margin:38px 0 18px}
+  .months-heading h2{color:#10233f;font-size:28px;margin:6px 0 0}
+  .month-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+  .month-card{display:flex;flex-direction:column;overflow:hidden;border:1px solid #dce3eb;border-radius:15px;background:#fff;text-decoration:none;box-shadow:0 7px 22px #10233f0a;transition:transform .2s ease,box-shadow .2s ease}
+  .month-card:hover{transform:translateY(-3px);box-shadow:0 15px 30px #10233f16}
+  .month-image{aspect-ratio:16/10;overflow:hidden;background:#f1f5f9}
+  .month-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .3s ease}
+  .month-card:hover .month-image img{transform:scale(1.035)}
+  .month-copy{display:flex;flex:1;flex-direction:column;align-items:flex-start;padding:17px 19px 19px}
+  .month-label{color:#c8102e;font-size:10px;font-weight:900;letter-spacing:.14em}
+  .month-copy h3{color:#10233f;font-size:18px;line-height:1.25;margin:7px 0}
+  .month-copy p{color:#64748b;font-size:13px;line-height:1.55;margin:0 0 16px}
+  .month-copy strong{color:#003087;font-size:12px;margin-top:auto}
+  .month-copy strong span{color:#c8102e}
+  @media(max-width:900px){.month-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.featured-card{grid-template-columns:1fr 1fr}}
+  @media(max-width:600px){.seasonal-page{padding:16px 0 42px}.featured-card{grid-template-columns:1fr}.featured-image,.featured-image img{min-height:0;height:auto;aspect-ratio:16/10}.featured-copy{padding:22px}.featured-copy h1{font-size:30px}.months-heading{margin:30px 0 15px}.months-heading h2{font-size:25px}.month-grid{grid-template-columns:1fr;gap:14px}.month-image{aspect-ratio:16/9}.month-copy{padding:16px 17px 18px}}
 </style>
