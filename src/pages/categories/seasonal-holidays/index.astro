@@ -118,15 +118,27 @@ const hubs = [
       <div class="section-head">
         <div>
           <div class="eyebrow">YEAR-ROUND SHOPPING CALENDAR</div>
-          <h2>What's coming next.</h2>
-          <p>We'll use this structure to rotate content ahead of the moments when shoppers are most likely to be looking for deals and gifts.</p>
+          <h2>Shop every season, all year.</h2>
+          <p>Use the calendar to plan ahead, discover ideas outside the current season, and return for seasonal deals whenever retailers refresh their inventory.</p>
         </div>
       </div>
-      <div class="calendar-grid">
-        <div><strong>Jan–Mar</strong><span>New Year • Valentine’s • Winter clearance • Spring refresh</span></div>
-        <div><strong>Apr–Jun</strong><span>Easter • Mother’s Day • Father’s Day • Memorial Day • Summer</span></div>
-        <div><strong>Jul–Sep</strong><span>July 4th • Summer deals • Back to school • Fall prep</span></div>
-        <div><strong>Oct–Dec</strong><span>Halloween • Holiday gifts • Seasonal shopping • Christmas archive</span></div>
+      <div class="calendar-intro">
+        <div><strong>Shop ahead. Shop off-season.</strong><span>Every occasion stays here year-round. Browse early for better planning, revisit past-season pages for ideas, and watch for deals when retailers clear seasonal inventory.</span></div>
+        <a href="/categories/seasonal-holidays/christmas/">Explore the Christmas archive →</a>
+      </div>
+      <div class="calendar-grid" id="seasonal-calendar">
+        <article><span class="month">JANUARY</span><strong>New Year & winter</strong><p>New-year refresh • Winter essentials • Valentine’s Day prep</p><a href="/blog/valentines-day-gift-ideas-2027/">Shop Valentine’s gifts →</a></article>
+        <article><span class="month">FEBRUARY</span><strong>Valentine’s & early spring</strong><p>Valentine’s Day • Galentine’s • Early spring refresh</p><a href="/blog/valentines-day-gift-ideas-2027/">Explore the gift guide →</a></article>
+        <article><span class="month">MARCH</span><strong>Spring begins</strong><p>Spring cleaning • Garden prep • Easter shopping</p><a href="/categories/home-kitchen/">Shop home & living →</a></article>
+        <article><span class="month">APRIL</span><strong>Easter & outdoor season</strong><p>Easter • Garden and patio • Spring celebrations</p><a href="/categories/outdoor/">Shop outdoor finds →</a></article>
+        <article><span class="month">MAY</span><strong>Mother’s Day & graduation</strong><p>Mother’s Day • Graduation • Wedding season</p><a href="/categories/toys-games/">Explore gifts →</a></article>
+        <article><span class="month">JUNE</span><strong>Father’s Day & summer</strong><p>Father’s Day • Travel • Outdoor living</p><a href="/categories/outdoor/">Shop outdoor finds →</a></article>
+        <article><span class="month">JULY</span><strong>Summer celebrations</strong><p>Fourth of July • Summer deals • Travel and recreation</p><a href="/categories/outdoor/">Shop summer finds →</a></article>
+        <article><span class="month">AUGUST</span><strong>Back to school</strong><p>School supplies • Dorm and home essentials • Late-summer deals</p><a href="/categories/toys-games/">Browse family finds →</a></article>
+        <article><span class="month">SEPTEMBER</span><strong>Fall starts early</strong><p>Fall refresh • Halloween prep • Cozy home ideas</p><a href="/categories/home-kitchen/">Shop home & living →</a></article>
+        <article><span class="month">OCTOBER</span><strong>Halloween & holiday prep</strong><p>Halloween • Costumes and decor • Early holiday gifts</p><a href="/categories/seasonal-holidays/halloween/">Shop Halloween →</a></article>
+        <article><span class="month">NOVEMBER</span><strong>Thanksgiving & gifting</strong><p>Thanksgiving • Black Friday and Cyber Monday • Christmas gifts</p><a href="/categories/seasonal-holidays/holiday-gifts/">Browse holiday gifts →</a></article>
+        <article><span class="month">DECEMBER</span><strong>Christmas & year-end</strong><p>Christmas • Hanukkah • Last-minute gifts • New Year’s Eve</p><a href="/categories/seasonal-holidays/christmas/">Shop the Christmas archive →</a></article>
       </div>
     </div>
   </section>
@@ -180,15 +192,22 @@ const hubs = [
   .hub-card p{color:#64748b;font-size:13px;line-height:1.6;margin:0 0 15px}
   .hub-card strong{color:#003087;font-size:12px}
   .calendar-section{background:#f8fafc}
-  .calendar-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#d9e2ec;border:1px solid #d9e2ec;border-radius:16px;overflow:hidden}
-  .calendar-grid div{background:#fff;padding:24px}
-  .calendar-grid strong{display:block;color:#10233f;font-size:18px;margin-bottom:9px}
-  .calendar-grid span{display:block;color:#64748b;font-size:13px;line-height:1.6}
+  .calendar-intro{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:20px 22px;margin:0 0 18px;border:1px solid #d9e2ec;border-radius:14px;background:#fff}
+  .calendar-intro strong{display:block;color:#10233f;font-size:17px;margin-bottom:5px}
+  .calendar-intro span{display:block;color:#64748b;font-size:13px;line-height:1.6;max-width:760px}
+  .calendar-intro a{color:#c8102e;font-size:12px;font-weight:900;text-decoration:none;white-space:nowrap}
+  .calendar-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+  .calendar-grid article{min-width:0;background:#fff;border:1px solid #d9e2ec;border-radius:14px;padding:20px;display:flex;flex-direction:column;align-items:flex-start;box-shadow:0 6px 18px #10233f08}
+  .calendar-grid .month{display:block;color:#c8102e;font-size:10px;font-weight:900;letter-spacing:.13em;margin-bottom:10px}
+  .calendar-grid strong{display:block;color:#10233f;font-size:17px;line-height:1.3;margin-bottom:8px}
+  .calendar-grid p{color:#64748b;font-size:12px;line-height:1.65;margin:0 0 15px}
+  .calendar-grid a{color:#003087;font-size:11px;font-weight:900;text-decoration:none;margin-top:auto}
+  .calendar-grid a:hover,.calendar-intro a:hover{text-decoration:underline}
   .bottom-cta{padding:34px;border-radius:20px;background:#0f172a;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:30px}
   .bottom-cta h2{color:#fff;margin:7px 0 8px}
   .bottom-cta p{color:#cbd5e1;max-width:700px;line-height:1.6;margin:0}
   .bottom-cta .btn{white-space:nowrap}
   @media(max-width:1100px){.hub-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-  @media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hub-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hub-card-featured{grid-column:span 2}.calendar-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hub-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hub-card-featured{grid-column:span 2}.calendar-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.calendar-intro{align-items:flex-start;flex-direction:column}}
   @media(max-width:560px){.hub-grid,.calendar-grid{grid-template-columns:1fr}.hub-card-featured{grid-column:span 1}.hub-card-featured .hub-image{aspect-ratio:1.25/1}.hub-card-featured .hub-content{padding:18px 19px 20px}.hub-card-featured h3{font-size:22px}.hub-content{padding:18px 19px 20px}.hub-card h3{font-size:19px}.hub-card p{font-size:13px}.hub-card strong{font-size:12px}.seasonal-hero{padding-bottom:42px}.seasonal-hero h1{font-size:43px}.seasonal-hero p{font-size:16px}.season-card{padding:22px}.bottom-cta{flex-direction:column;align-items:flex-start}.bottom-cta .btn{width:100%;text-align:center}}
 </style>
