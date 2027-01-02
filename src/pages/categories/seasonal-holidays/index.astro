@@ -35,9 +35,7 @@ const months = [
   <main class="seasonal-page">
     <div class="container">
       <a class="featured-card" href="/blog/valentines-day-gift-ideas-2027/">
-        <div class="featured-image">
-          <img src={art.february} alt="Valentine’s Day illustration with a heart and gift box" fetchpriority="high" />
-        </div>
+        <div class="featured-image" role="img" aria-label="Valentine’s Day illustration with a heart and gift box" set:html={decodeURIComponent(art.february.slice("data:image/svg+xml,".length))}></div>
         <div class="featured-copy">
           <span class="eyebrow">FEATURED · VALENTINE’S DAY 2027</span>
           <h1>Valentine’s Day Gift Guide</h1>
@@ -50,7 +48,7 @@ const months = [
       <div class="month-grid">
         {months.map((item) => (
           <a class="month-card" href={item.href}>
-            <div class="month-image"><img src={item.image} alt={item.alt} loading="lazy" /></div>
+            <div class="month-image" role="img" aria-label={item.alt} set:html={decodeURIComponent(item.image.slice("data:image/svg+xml,".length))}></div>
             <div class="month-copy">
               <span class="month-label">{item.month}</span>
               <h3>{item.title}</h3>
@@ -68,7 +66,7 @@ const months = [
   .seasonal-page{padding:28px 0 64px;background:#fff}
   .featured-card{display:grid;grid-template-columns:1.12fr .88fr;min-height:330px;overflow:hidden;border:1px solid #e2d8d1;border-radius:18px;background:#fff8f6;text-decoration:none;box-shadow:0 12px 32px #10233f10}
   .featured-image{min-height:330px;background:#f5e7e4}
-  .featured-image img{display:block;width:100%;height:100%;min-height:330px;object-fit:cover}
+  .featured-image svg{display:block;width:100%;height:100%;min-height:330px;object-fit:cover}
   .featured-copy{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:clamp(26px,5vw,58px)}
   .eyebrow{color:#c8102e;font-size:10px;font-weight:900;letter-spacing:.14em}
   .featured-copy h1{color:#10233f;font-size:clamp(30px,4vw,48px);line-height:1.08;margin:14px 0 12px}
@@ -80,8 +78,8 @@ const months = [
   .month-card{display:flex;flex-direction:column;overflow:hidden;border:1px solid #dce3eb;border-radius:15px;background:#fff;text-decoration:none;box-shadow:0 7px 22px #10233f0a;transition:transform .2s ease,box-shadow .2s ease}
   .month-card:hover{transform:translateY(-3px);box-shadow:0 15px 30px #10233f16}
   .month-image{aspect-ratio:16/10;overflow:hidden;background:#f1f5f9}
-  .month-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .3s ease}
-  .month-card:hover .month-image img{transform:scale(1.035)}
+  .month-image svg{display:block;width:100%;height:100%;object-fit:cover;transition:transform .3s ease}
+  .month-card:hover .month-image svg{transform:scale(1.035)}
   .month-copy{display:flex;flex:1;flex-direction:column;align-items:flex-start;padding:17px 19px 19px}
   .month-label{color:#c8102e;font-size:10px;font-weight:900;letter-spacing:.14em}
   .month-copy h3{color:#10233f;font-size:18px;line-height:1.25;margin:7px 0}
@@ -89,5 +87,5 @@ const months = [
   .month-copy strong{color:#003087;font-size:12px;margin-top:auto}
   .month-copy strong span{color:#c8102e}
   @media(max-width:900px){.month-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.featured-card{grid-template-columns:1fr 1fr}}
-  @media(max-width:600px){.seasonal-page{padding:16px 0 42px}.featured-card{grid-template-columns:1fr}.featured-image,.featured-image img{min-height:0;height:auto;aspect-ratio:16/10}.featured-copy{padding:22px}.featured-copy h1{font-size:30px}.months-heading{margin:30px 0 15px}.months-heading h2{font-size:25px}.month-grid{grid-template-columns:1fr;gap:14px}.month-image{aspect-ratio:16/9}.month-copy{padding:16px 17px 18px}}
+  @media(max-width:600px){.seasonal-page{padding:16px 0 42px}.featured-card{grid-template-columns:1fr}.featured-image,.featured-image svg{min-height:0;height:auto;aspect-ratio:16/10}.featured-copy{padding:22px}.featured-copy h1{font-size:30px}.months-heading{margin:30px 0 15px}.months-heading h2{font-size:25px}.month-grid{grid-template-columns:1fr;gap:14px}.month-image{aspect-ratio:16/9}.month-copy{padding:16px 17px 18px}}
 </style>
