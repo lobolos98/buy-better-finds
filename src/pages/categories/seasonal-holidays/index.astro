@@ -1,19 +1,19 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
-import januaryArt from '../../../assets/seasonal-january-card.svg';
-import februaryArt from '../../../assets/seasonal-february-card.svg';
-import marchArt from '../../../assets/seasonal-march-card.svg';
-import aprilArt from '../../../assets/seasonal-april-card.svg';
-import mayArt from '../../../assets/seasonal-may-card.svg';
-import juneArt from '../../../assets/seasonal-june-card.svg';
-import julyArt from '../../../assets/seasonal-july-card.svg';
-import augustArt from '../../../assets/seasonal-august-card.svg';
-import septemberArt from '../../../assets/seasonal-september-card.svg';
-import octoberArt from '../../../assets/seasonal-october-card.svg';
-import novemberArt from '../../../assets/seasonal-november-card.svg';
-import decemberArt from '../../../assets/seasonal-december-card.svg';
-
-const art = { january: januaryArt, february: februaryArt, march: marchArt, april: aprilArt, may: mayArt, june: juneArt, july: julyArt, august: augustArt, september: septemberArt, october: octoberArt, november: novemberArt, december: decemberArt };
+const art = {
+  january: '/images/seasonal-january-card.svg',
+  february: '/images/seasonal-february-card.svg',
+  march: '/images/seasonal-march-card.svg',
+  april: '/images/seasonal-april-card.svg',
+  may: '/images/seasonal-may-card.svg',
+  june: '/images/seasonal-june-card.svg',
+  july: '/images/seasonal-july-card.svg',
+  august: '/images/seasonal-august-card.svg',
+  september: '/images/seasonal-september-card.svg',
+  october: '/images/seasonal-october-card.svg',
+  november: '/images/seasonal-november-card.svg',
+  december: '/images/seasonal-december-card.svg'
+};
 
 const months = [
   { month: 'JANUARY', title: 'New Year & winter', text: 'New-year refresh, winter essentials and Valentine’s Day prep.', href: '/blog/valentines-day-gift-ideas-2027/', link: 'Shop Valentine’s gifts', image: art.january, alt: 'Illustrated winter reset with snow and a fresh start' },
@@ -36,7 +36,7 @@ const months = [
     <div class="container">
       <a class="featured-card" href="/blog/valentines-day-gift-ideas-2027/">
         <div class="featured-image">
-          <img src={februaryArt} alt="Valentine’s Day illustration with a heart and gift box" fetchpriority="high" />
+          <img src="/images/seasonal-february-card.svg" alt="Valentine’s Day illustration with a heart and gift box" fetchpriority="high" />
         </div>
         <div class="featured-copy">
           <span class="eyebrow">FEATURED · VALENTINE’S DAY 2027</span>
