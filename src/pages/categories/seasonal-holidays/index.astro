@@ -1,17 +1,17 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
-import januaryArt from '../../../assets/seasonal-january-card.svg?raw';
-import februaryArt from '../../../assets/seasonal-february-card.svg?raw';
-import marchArt from '../../../assets/seasonal-march-card.svg?raw';
-import aprilArt from '../../../assets/seasonal-april-card.svg?raw';
-import mayArt from '../../../assets/seasonal-may-card.svg?raw';
-import juneArt from '../../../assets/seasonal-june-card.svg?raw';
-import julyArt from '../../../assets/seasonal-july-card.svg?raw';
-import augustArt from '../../../assets/seasonal-august-card.svg?raw';
-import septemberArt from '../../../assets/seasonal-september-card.svg?raw';
-import octoberArt from '../../../assets/seasonal-october-card.svg?raw';
-import novemberArt from '../../../assets/seasonal-november-card.svg?raw';
-import decemberArt from '../../../assets/seasonal-december-card.svg?raw';
+import januaryArt from '../../../assets/seasonal-january-card.svg';
+import februaryArt from '../../../assets/seasonal-february-card.svg';
+import marchArt from '../../../assets/seasonal-march-card.svg';
+import aprilArt from '../../../assets/seasonal-april-card.svg';
+import mayArt from '../../../assets/seasonal-may-card.svg';
+import juneArt from '../../../assets/seasonal-june-card.svg';
+import julyArt from '../../../assets/seasonal-july-card.svg';
+import augustArt from '../../../assets/seasonal-august-card.svg';
+import septemberArt from '../../../assets/seasonal-september-card.svg';
+import octoberArt from '../../../assets/seasonal-october-card.svg';
+import novemberArt from '../../../assets/seasonal-november-card.svg';
+import decemberArt from '../../../assets/seasonal-december-card.svg';
 
 const art = { january: januaryArt, february: februaryArt, march: marchArt, april: aprilArt, may: mayArt, june: juneArt, july: julyArt, august: augustArt, september: septemberArt, october: octoberArt, november: novemberArt, december: decemberArt };
 
@@ -36,7 +36,7 @@ const months = [
     <div class="container">
       <a class="featured-card" href="/blog/valentines-day-gift-ideas-2027/">
         <div class="featured-image">
-          <img src={`data:image/svg+xml,${encodeURIComponent(februaryArt)}`} alt="Valentine’s Day illustration with a heart and gift box" fetchpriority="high" />
+          <img src={februaryArt} alt="Valentine’s Day illustration with a heart and gift box" fetchpriority="high" />
         </div>
         <div class="featured-copy">
           <span class="eyebrow">FEATURED · VALENTINE’S DAY 2027</span>
@@ -50,7 +50,7 @@ const months = [
       <div class="month-grid">
         {months.map((item) => (
           <a class="month-card" href={item.href}>
-            <div class="month-image"><img src={`data:image/svg+xml,${encodeURIComponent(item.image)}`} alt={item.alt} loading="lazy" /></div>
+            <div class="month-image"><img src={item.image} alt={item.alt} loading="lazy" /></div>
             <div class="month-copy">
               <span class="month-label">{item.month}</span>
               <h3>{item.title}</h3>
